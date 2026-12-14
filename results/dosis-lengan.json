@@ -1,0 +1,136 @@
+{
+  "per_lengan": {
+    "m-ensemble": {
+      "sumber_sigma": "sebaran 4 anggota",
+      "anotasi": "asli",
+      "lewat_jepitan_log_var": false,
+      "n_jalan": 5,
+      "galat_landmark_px": [
+        56.525873074057316,
+        0.0
+      ],
+      "rho_sudut_utama": [
+        -0.21897719087635054,
+        0.007108659447886806
+      ]
+    },
+    "p-resnet": {
+      "sumber_sigma": "kepala hetero",
+      "anotasi": "asli",
+      "lewat_jepitan_log_var": true,
+      "n_jalan": 5,
+      "galat_landmark_px": [
+        58.14737340205767,
+        1.977921202278021
+      ],
+      "rho_sudut_utama": [
+        -0.21617286914765907,
+        0.07676283314232493
+      ]
+    },
+    "dasar": {
+      "sumber_sigma": "kepala hetero",
+      "anotasi": "asli",
+      "lewat_jepitan_log_var": true,
+      "n_jalan": 5,
+      "galat_landmark_px": [
+        60.599842883833205,
+        1.527766052716199
+      ],
+      "rho_sudut_utama": [
+        -0.039769507803121246,
+        0.05184502896476731
+      ]
+    },
+    "plafon": {
+      "sumber_sigma": "kepala hetero",
+      "anotasi": "asli",
+      "lewat_jepitan_log_var": true,
+      "n_jalan": 5,
+      "galat_landmark_px": [
+        60.975182687741174,
+        2.190635992888749
+      ],
+      "rho_sudut_utama": [
+        -0.02150300120048019,
+        0.04710699447950468
+      ]
+    },
+    "m-dropout": {
+      "sumber_sigma": "MC dropout",
+      "anotasi": "asli",
+      "lewat_jepitan_log_var": false,
+      "n_jalan": 5,
+      "galat_landmark_px": [
+        62.47507433516482,
+        2.151687676179254
+      ],
+      "rho_sudut_utama": [
+        -0.034064825930372154,
+        0.17029384114837415
+      ]
+    },
+    "m-kurasi": {
+      "sumber_sigma": "kepala hetero",
+      "anotasi": "terkurasi",
+      "lewat_jepitan_log_var": true,
+      "n_jalan": 5,
+      "galat_landmark_px": [
+        44.34573038946752,
+        0.6568102602836099
+      ],
+      "rho_sudut_utama": [
+        0.1082641056422569,
+        0.08109579558401678
+      ]
+    }
+  },
+  "catatan": {
+    "selisih_rho_lengan_bebas_jepitan": 0.18491236494597837
+  },
+  "dosis_tingkat_lengan": {
+    "lengan": [
+      "m-ensemble",
+      "p-resnet",
+      "dasar",
+      "plafon",
+      "m-dropout"
+    ],
+    "n": 5,
+    "spearman": 0.8999999999999998,
+    "p": 0.08333333333333333,
+    "cara_p": "eksak dua sisi, 120 permutasi; satu sisi 0.0417",
+    "pearson": 0.92446172576814,
+    "p_pearson": 0.02463777033968083
+  },
+  "dosis_tingkat_jalan": {
+    "n": 25,
+    "spearman": 0.6333311591261407,
+    "p": 0.0006778835688708782,
+    "catatan": "p optimistis"
+  },
+  "saingan_saturasi_lantai": {
+    "lengan": [
+      "p-resnet",
+      "dasar",
+      "plafon",
+      "m-kurasi"
+    ],
+    "frac_bawah_lantai": [
+      0.015323529411764705,
+      0.09455882352941176,
+      0.1721764705882353,
+      0.6212058823529412
+    ],
+    "lawan_rho": {
+      "spearman": 1.0,
+      "p": 0.08333333333333333,
+      "cara_p": "eksak dua sisi, 24 permutasi; satu sisi 0.0417"
+    },
+    "lawan_galat_landmark": {
+      "spearman": -0.19999999999999998,
+      "p": 0.9166666666666666,
+      "cara_p": "eksak dua sisi, 24 permutasi; satu sisi 0.4583"
+    }
+  }
+}

@@ -1,0 +1,705 @@
+{
+ "catatan": "eksploratif, sesudah X3",
+ "lengan": {
+  "dasar": {
+   "1.0": {
+    "rho_keparahan": {
+     "rasio_tau_pilih": {
+      "T": -0.2892,
+      "ci95": [
+       -0.3866,
+       -0.1776
+      ]
+     },
+     "frac_top3": {
+      "T": -0.7117,
+      "ci95": [
+       -0.7625,
+       -0.6414
+      ]
+     },
+     "sd_mc": {
+      "T": -0.5063,
+      "ci95": [
+       -0.5926,
+       -0.3937
+      ]
+     },
+     "ganti": {
+      "T": -0.7235,
+      "ci95": [
+       -0.7701,
+       -0.6587
+      ]
+     },
+     "inflasi": {
+      "T": -0.7096,
+      "ci95": [
+       -0.7626,
+       -0.6324
+      ]
+     }
+    },
+    "rho_sd_mc_galat": {
+     "T": -0.1035,
+     "ci95": [
+      -0.2019,
+      -0.0063
+     ]
+    },
+    "tertil": {
+     "ringan": {
+      "rasio_tau_pilih": 1.713,
+      "frac_top3": 0.661,
+      "sd_mc": 10.635,
+      "ganti": 0.955,
+      "inflasi": 24.283
+     },
+     "sedang": {
+      "rasio_tau_pilih": 1.871,
+      "frac_top3": 0.526,
+      "sd_mc": 9.302,
+      "ganti": 0.912,
+      "inflasi": 18.15
+     },
+     "berat": {
+      "rasio_tau_pilih": 1.359,
+      "frac_top3": 0.315,
+      "sd_mc": 7.468,
+      "ganti": 0.846,
+      "inflasi": 11.695
+     }
+    }
+   },
+   "0.4": {
+    "rho_keparahan": {
+     "rasio_tau_pilih": {
+      "T": -0.3941,
+      "ci95": [
+       -0.4769,
+       -0.2978
+      ]
+     },
+     "frac_top3": {
+      "T": -0.6831,
+      "ci95": [
+       -0.7353,
+       -0.6172
+      ]
+     },
+     "sd_mc": {
+      "T": -0.3747,
+      "ci95": [
+       -0.4741,
+       -0.2617
+      ]
+     },
+     "ganti": {
+      "T": -0.6911,
+      "ci95": [
+       -0.7412,
+       -0.6271
+      ]
+     },
+     "inflasi": {
+      "T": -0.6737,
+      "ci95": [
+       -0.7254,
+       -0.6043
+      ]
+     }
+    },
+    "rho_sd_mc_galat": {
+     "T": -0.0985,
+     "ci95": [
+      -0.1937,
+      -0.0083
+     ]
+    },
+    "tertil": {
+     "ringan": {
+      "rasio_tau_pilih": 1.503,
+      "frac_top3": 0.542,
+      "sd_mc": 5.435,
+      "ganti": 0.841,
+      "inflasi": 7.051
+     },
+     "sedang": {
+      "rasio_tau_pilih": 1.544,
+      "frac_top3": 0.338,
+      "sd_mc": 4.713,
+      "ganti": 0.725,
+      "inflasi": 5.087
+     },
+     "berat": {
+      "rasio_tau_pilih": 1.116,
+      "frac_top3": 0.148,
+      "sd_mc": 3.657,
+      "ganti": 0.611,
+      "inflasi": 2.678
+     }
+    }
+   }
+  },
+  "plafon": {
+   "1.0": {
+    "rho_keparahan": {
+     "rasio_tau_pilih": {
+      "T": -0.2739,
+      "ci95": [
+       -0.3715,
+       -0.1562
+      ]
+     },
+     "frac_top3": {
+      "T": -0.722,
+      "ci95": [
+       -0.7705,
+       -0.6515
+      ]
+     },
+     "sd_mc": {
+      "T": -0.4464,
+      "ci95": [
+       -0.5427,
+       -0.328
+      ]
+     },
+     "ganti": {
+      "T": -0.7067,
+      "ci95": [
+       -0.7551,
+       -0.6382
+      ]
+     },
+     "inflasi": {
+      "T": -0.6606,
+      "ci95": [
+       -0.7195,
+       -0.5792
+      ]
+     }
+    },
+    "rho_sd_mc_galat": {
+     "T": -0.054,
+     "ci95": [
+      -0.1461,
+      0.0381
+     ]
+    },
+    "tertil": {
+     "ringan": {
+      "rasio_tau_pilih": 1.637,
+      "frac_top3": 0.644,
+      "sd_mc": 9.763,
+      "ganti": 0.939,
+      "inflasi": 19.737
+     },
+     "sedang": {
+      "rasio_tau_pilih": 2.307,
+      "frac_top3": 0.477,
+      "sd_mc": 8.55,
+      "ganti": 0.888,
+      "inflasi": 14.974
+     },
+     "berat": {
+      "rasio_tau_pilih": 1.302,
+      "frac_top3": 0.262,
+      "sd_mc": 6.839,
+      "ganti": 0.812,
+      "inflasi": 9.154
+     }
+    }
+   },
+   "0.4": {
+    "rho_keparahan": {
+     "rasio_tau_pilih": {
+      "T": -0.3524,
+      "ci95": [
+       -0.4395,
+       -0.2501
+      ]
+     },
+     "frac_top3": {
+      "T": -0.6682,
+      "ci95": [
+       -0.7199,
+       -0.6013
+      ]
+     },
+     "sd_mc": {
+      "T": -0.3452,
+      "ci95": [
+       -0.4484,
+       -0.2285
+      ]
+     },
+     "ganti": {
+      "T": -0.6231,
+      "ci95": [
+       -0.6785,
+       -0.5527
+      ]
+     },
+     "inflasi": {
+      "T": -0.6153,
+      "ci95": [
+       -0.6749,
+       -0.537
+      ]
+     }
+    },
+    "rho_sd_mc_galat": {
+     "T": -0.0192,
+     "ci95": [
+      -0.1116,
+      0.0711
+     ]
+    },
+    "tertil": {
+     "ringan": {
+      "rasio_tau_pilih": 1.412,
+      "frac_top3": 0.516,
+      "sd_mc": 4.751,
+      "ganti": 0.791,
+      "inflasi": 5.323
+     },
+     "sedang": {
+      "rasio_tau_pilih": 1.985,
+      "frac_top3": 0.298,
+      "sd_mc": 4.237,
+      "ganti": 0.679,
+      "inflasi": 4.149
+     },
+     "berat": {
+      "rasio_tau_pilih": 1.093,
+      "frac_top3": 0.124,
+      "sd_mc": 3.25,
+      "ganti": 0.556,
+      "inflasi": 1.959
+     }
+    }
+   }
+  },
+  "p-resnet": {
+   "1.0": {
+    "rho_keparahan": {
+     "rasio_tau_pilih": {
+      "T": -0.2961,
+      "ci95": [
+       -0.4023,
+       -0.168
+      ]
+     },
+     "frac_top3": {
+      "T": -0.6264,
+      "ci95": [
+       -0.6941,
+       -0.5385
+      ]
+     },
+     "sd_mc": {
+      "T": -0.6052,
+      "ci95": [
+       -0.6936,
+       -0.4857
+      ]
+     },
+     "ganti": {
+      "T": -0.7228,
+      "ci95": [
+       -0.7668,
+       -0.6597
+      ]
+     },
+     "inflasi": {
+      "T": -0.6682,
+      "ci95": [
+       -0.7333,
+       -0.5751
+      ]
+     }
+    },
+    "rho_sd_mc_galat": {
+     "T": -0.1857,
+     "ci95": [
+      -0.2803,
+      -0.0907
+     ]
+    },
+    "tertil": {
+     "ringan": {
+      "rasio_tau_pilih": 2.951,
+      "frac_top3": 0.768,
+      "sd_mc": 13.897,
+      "ganti": 0.972,
+      "inflasi": 30.072
+     },
+     "sedang": {
+      "rasio_tau_pilih": 3.164,
+      "frac_top3": 0.662,
+      "sd_mc": 12.197,
+      "ganti": 0.94,
+      "inflasi": 22.876
+     },
+     "berat": {
+      "rasio_tau_pilih": 2.149,
+      "frac_top3": 0.5,
+      "sd_mc": 9.229,
+      "ganti": 0.885,
+      "inflasi": 14.926
+     }
+    }
+   },
+   "0.4": {
+    "rho_keparahan": {
+     "rasio_tau_pilih": {
+      "T": -0.4023,
+      "ci95": [
+       -0.496,
+       -0.2908
+      ]
+     },
+     "frac_top3": {
+      "T": -0.5655,
+      "ci95": [
+       -0.6383,
+       -0.4818
+      ]
+     },
+     "sd_mc": {
+      "T": -0.44,
+      "ci95": [
+       -0.5351,
+       -0.3251
+      ]
+     },
+     "ganti": {
+      "T": -0.7073,
+      "ci95": [
+       -0.7523,
+       -0.645
+      ]
+     },
+     "inflasi": {
+      "T": -0.6211,
+      "ci95": [
+       -0.688,
+       -0.5336
+      ]
+     }
+    },
+    "rho_sd_mc_galat": {
+     "T": -0.1362,
+     "ci95": [
+      -0.2327,
+      -0.0365
+     ]
+    },
+    "tertil": {
+     "ringan": {
+      "rasio_tau_pilih": 2.584,
+      "frac_top3": 0.669,
+      "sd_mc": 7.963,
+      "ganti": 0.892,
+      "inflasi": 10.269
+     },
+     "sedang": {
+      "rasio_tau_pilih": 2.515,
+      "frac_top3": 0.482,
+      "sd_mc": 6.999,
+      "ganti": 0.789,
+      "inflasi": 7.333
+     },
+     "berat": {
+      "rasio_tau_pilih": 1.577,
+      "frac_top3": 0.331,
+      "sd_mc": 4.923,
+      "ganti": 0.663,
+      "inflasi": 3.858
+     }
+    }
+   }
+  },
+  "m-dropout": {
+   "1.0": {
+    "rho_keparahan": {
+     "rasio_tau_pilih": {
+      "T": -0.3271,
+      "ci95": [
+       -0.4127,
+       -0.2275
+      ]
+     },
+     "frac_top3": {
+      "T": -0.7299,
+      "ci95": [
+       -0.7847,
+       -0.6577
+      ]
+     },
+     "sd_mc": {
+      "T": -0.1198,
+      "ci95": [
+       -0.2391,
+       0.0075
+      ]
+     },
+     "ganti": {
+      "T": -0.734,
+      "ci95": [
+       -0.7869,
+       -0.659
+      ]
+     },
+     "inflasi": {
+      "T": -0.6717,
+      "ci95": [
+       -0.7388,
+       -0.5813
+      ]
+     }
+    },
+    "rho_sd_mc_galat": {
+     "T": -0.0184,
+     "ci95": [
+      -0.1288,
+      0.0828
+     ]
+    },
+    "tertil": {
+     "ringan": {
+      "rasio_tau_pilih": 1.143,
+      "frac_top3": 0.471,
+      "sd_mc": 5.101,
+      "ganti": 0.916,
+      "inflasi": 9.807
+     },
+     "sedang": {
+      "rasio_tau_pilih": 1.113,
+      "frac_top3": 0.203,
+      "sd_mc": 4.788,
+      "ganti": 0.814,
+      "inflasi": 6.322
+     },
+     "berat": {
+      "rasio_tau_pilih": 1.05,
+      "frac_top3": 0.11,
+      "sd_mc": 4.743,
+      "ganti": 0.736,
+      "inflasi": 4.716
+     }
+    }
+   },
+   "0.4": {
+    "rho_keparahan": {
+     "rasio_tau_pilih": {
+      "T": -0.2692,
+      "ci95": [
+       -0.3497,
+       -0.1808
+      ]
+     },
+     "frac_top3": {
+      "T": -0.6696,
+      "ci95": [
+       -0.7347,
+       -0.591
+      ]
+     },
+     "sd_mc": {
+      "T": -0.0349,
+      "ci95": [
+       -0.156,
+       0.0878
+      ]
+     },
+     "ganti": {
+      "T": -0.5901,
+      "ci95": [
+       -0.6611,
+       -0.5012
+      ]
+     },
+     "inflasi": {
+      "T": -0.5666,
+      "ci95": [
+       -0.6422,
+       -0.4713
+      ]
+     }
+    },
+    "rho_sd_mc_galat": {
+     "T": -0.017,
+     "ci95": [
+      -0.1283,
+      0.0895
+     ]
+    },
+    "tertil": {
+     "ringan": {
+      "rasio_tau_pilih": 1.067,
+      "frac_top3": 0.353,
+      "sd_mc": 2.309,
+      "ganti": 0.736,
+      "inflasi": 2.311
+     },
+     "sedang": {
+      "rasio_tau_pilih": 1.035,
+      "frac_top3": 0.081,
+      "sd_mc": 2.18,
+      "ganti": 0.553,
+      "inflasi": 1.309
+     },
+     "berat": {
+      "rasio_tau_pilih": 1.008,
+      "frac_top3": 0.049,
+      "sd_mc": 2.216,
+      "ganti": 0.461,
+      "inflasi": 0.961
+     }
+    }
+   }
+  },
+  "m-ensemble": {
+   "1.0": {
+    "rho_keparahan": {
+     "rasio_tau_pilih": {
+      "T": -0.3517,
+      "ci95": [
+       -0.4967,
+       -0.188
+      ]
+     },
+     "frac_top3": {
+      "T": -0.7506,
+      "ci95": [
+       -0.8059,
+       -0.6707
+      ]
+     },
+     "sd_mc": {
+      "T": -0.6318,
+      "ci95": [
+       -0.7178,
+       -0.5165
+      ]
+     },
+     "ganti": {
+      "T": -0.7594,
+      "ci95": [
+       -0.8304,
+       -0.6653
+      ]
+     },
+     "inflasi": {
+      "T": -0.7486,
+      "ci95": [
+       -0.7999,
+       -0.6762
+      ]
+     }
+    },
+    "rho_sd_mc_galat": {
+     "T": -0.2522,
+     "ci95": [
+      -0.3907,
+      -0.0986
+     ]
+    },
+    "tertil": {
+     "ringan": {
+      "rasio_tau_pilih": 1.691,
+      "frac_top3": 0.697,
+      "sd_mc": 12.568,
+      "ganti": 0.982,
+      "inflasi": 38.48
+     },
+     "sedang": {
+      "rasio_tau_pilih": 1.878,
+      "frac_top3": 0.598,
+      "sd_mc": 10.919,
+      "ganti": 0.964,
+      "inflasi": 28.269
+     },
+     "berat": {
+      "rasio_tau_pilih": 1.341,
+      "frac_top3": 0.397,
+      "sd_mc": 8.979,
+      "ganti": 0.922,
+      "inflasi": 19.184
+     }
+    }
+   },
+   "0.4": {
+    "rho_keparahan": {
+     "rasio_tau_pilih": {
+      "T": -0.474,
+      "ci95": [
+       -0.6123,
+       -0.318
+      ]
+     },
+     "frac_top3": {
+      "T": -0.7179,
+      "ci95": [
+       -0.7903,
+       -0.621
+      ]
+     },
+     "sd_mc": {
+      "T": -0.4309,
+      "ci95": [
+       -0.5331,
+       -0.3165
+      ]
+     },
+     "ganti": {
+      "T": -0.805,
+      "ci95": [
+       -0.85,
+       -0.7425
+      ]
+     },
+     "inflasi": {
+      "T": -0.7309,
+      "ci95": [
+       -0.7828,
+       -0.6596
+      ]
+     }
+    },
+    "rho_sd_mc_galat": {
+     "T": -0.2357,
+     "ci95": [
+      -0.3801,
+      -0.0847
+     ]
+    },
+    "tertil": {
+     "ringan": {
+      "rasio_tau_pilih": 1.583,
+      "frac_top3": 0.622,
+      "sd_mc": 7.172,
+      "ganti": 0.94,
+      "inflasi": 13.017
+     },
+     "sedang": {
+      "rasio_tau_pilih": 1.657,
+      "frac_top3": 0.438,
+      "sd_mc": 6.123,
+      "ganti": 0.856,
+      "inflasi": 8.689
+     },
+     "berat": {
+      "rasio_tau_pilih": 1.145,
+      "frac_top3": 0.222,
+      "sd_mc": 4.981,
+      "ganti": 0.76,
+      "inflasi": 5.185
+     }
+    }
+   }
+  }
+ }
+}

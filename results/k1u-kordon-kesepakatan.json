@@ -1,0 +1,15 @@
+{
+ "putaran": "k1u",
+ "tak_lengkap": 3,
+ "kordon_gt90": 0,
+ "n_uji": 475,
+ "selisih_utama": {
+  "median_abs": 0.0,
+  "rerata": -0.07,
+  "sd": 1.09,
+  "maks_abs": 9.97,
+  "gt5": 10,
+  "gt10": 0
+ },
+ "spearman_ac_kordon": 0.998
+}

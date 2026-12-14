@@ -1,0 +1,407 @@
+{
+  "log_var_min": -10.0,
+  "log_var_maks": 4.0,
+  "per_bobot": [
+    {
+      "nama": "dasar-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -11.056694030761719,
+      "log_var_maks": -1.7923448085784912,
+      "log_var_median": -9.603516578674316,
+      "frac_bawah_lantai": 0.3585294117647059,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "dasar-seed1.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.5026216506958,
+      "log_var_maks": -2.4167838096618652,
+      "log_var_median": -9.08206558227539,
+      "frac_bawah_lantai": 0.06794117647058824,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "dasar-seed2.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.41507339477539,
+      "log_var_maks": -3.354423761367798,
+      "log_var_median": -9.079107284545898,
+      "frac_bawah_lantai": 0.04632352941176471,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "dasar-seed3.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -9.750545501708984,
+      "log_var_maks": -1.8298389911651611,
+      "log_var_median": -8.497294425964355,
+      "frac_bawah_lantai": 0.0,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "dasar-seed4.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -9.510676383972168,
+      "log_var_maks": -2.296109914779663,
+      "log_var_median": -8.276217460632324,
+      "frac_bawah_lantai": 0.0,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "m-kurasi-seed0.pt",
+      "anotasi": "terkurasi",
+      "n_koordinat": 6800,
+      "log_var_min": -11.082834243774414,
+      "log_var_maks": -7.386623382568359,
+      "log_var_median": -9.708648681640625,
+      "frac_bawah_lantai": 0.3786764705882353,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "m-kurasi-seed1.pt",
+      "anotasi": "terkurasi",
+      "n_koordinat": 6800,
+      "log_var_min": -11.694368362426758,
+      "log_var_maks": -7.324370384216309,
+      "log_var_median": -10.257166862487793,
+      "frac_bawah_lantai": 0.6130882352941176,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "m-kurasi-seed2.pt",
+      "anotasi": "terkurasi",
+      "n_koordinat": 6800,
+      "log_var_min": -11.241311073303223,
+      "log_var_maks": -7.415751934051514,
+      "log_var_median": -10.070318222045898,
+      "frac_bawah_lantai": 0.5241176470588236,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "m-kurasi-seed3.pt",
+      "anotasi": "terkurasi",
+      "n_koordinat": 6800,
+      "log_var_min": -11.699304580688477,
+      "log_var_maks": -7.687193393707275,
+      "log_var_median": -10.609404563903809,
+      "frac_bawah_lantai": 0.8014705882352942,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "m-kurasi-seed4.pt",
+      "anotasi": "terkurasi",
+      "n_koordinat": 6800,
+      "log_var_min": -11.586641311645508,
+      "log_var_maks": -7.78971004486084,
+      "log_var_median": -10.514764785766602,
+      "frac_bawah_lantai": 0.7886764705882353,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "p-resnet-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.329742431640625,
+      "log_var_maks": -2.988255739212036,
+      "log_var_median": -9.072006225585938,
+      "frac_bawah_lantai": 0.03823529411764706,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "p-resnet-seed1.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.267419815063477,
+      "log_var_maks": -2.9857959747314453,
+      "log_var_median": -8.865320205688477,
+      "frac_bawah_lantai": 0.01661764705882353,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "p-resnet-seed2.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.188682556152344,
+      "log_var_maks": -2.9317984580993652,
+      "log_var_median": -8.873587608337402,
+      "frac_bawah_lantai": 0.005,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "p-resnet-seed3.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.049310684204102,
+      "log_var_maks": -3.6856443881988525,
+      "log_var_median": -8.740540504455566,
+      "frac_bawah_lantai": 0.001176470588235294,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "p-resnet-seed4.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.238956451416016,
+      "log_var_maks": -3.8163580894470215,
+      "log_var_median": -8.927728652954102,
+      "frac_bawah_lantai": 0.015588235294117648,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "plafon-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -11.301563262939453,
+      "log_var_maks": -1.238861083984375,
+      "log_var_median": -9.611076354980469,
+      "frac_bawah_lantai": 0.39279411764705885,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "plafon-seed1.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -11.171411514282227,
+      "log_var_maks": -1.2538681030273438,
+      "log_var_median": -9.760160446166992,
+      "frac_bawah_lantai": 0.40705882352941175,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "plafon-seed2.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.361664772033691,
+      "log_var_maks": -3.076923370361328,
+      "log_var_median": -8.850945472717285,
+      "frac_bawah_lantai": 0.020294117647058824,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "plafon-seed3.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.492742538452148,
+      "log_var_maks": -0.9589974880218506,
+      "log_var_median": -8.951189041137695,
+      "frac_bawah_lantai": 0.04073529411764706,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "plafon-seed4.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -9.827142715454102,
+      "log_var_maks": -2.5349020957946777,
+      "log_var_median": -8.443017959594727,
+      "frac_bawah_lantai": 0.0,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "ulang00-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -11.301876068115234,
+      "log_var_maks": -4.159749507904053,
+      "log_var_median": -9.619819641113281,
+      "frac_bawah_lantai": 0.3982352941176471,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "ulang01-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.586766242980957,
+      "log_var_maks": -3.9072790145874023,
+      "log_var_median": -9.062464714050293,
+      "frac_bawah_lantai": 0.08308823529411764,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "ulang02-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -11.774908065795898,
+      "log_var_maks": -3.4221582412719727,
+      "log_var_median": -10.803655624389648,
+      "frac_bawah_lantai": 0.8642647058823529,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "ulang03-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.893714904785156,
+      "log_var_maks": -1.8223600387573242,
+      "log_var_median": -9.639196395874023,
+      "frac_bawah_lantai": 0.3377941176470588,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "ulang04-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -11.173566818237305,
+      "log_var_maks": -3.905695676803589,
+      "log_var_median": -10.200927734375,
+      "frac_bawah_lantai": 0.6085294117647059,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "ulang05-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -10.996517181396484,
+      "log_var_maks": -1.6736323833465576,
+      "log_var_median": -9.644177436828613,
+      "frac_bawah_lantai": 0.37,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "ulang06-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -9.664548873901367,
+      "log_var_maks": -4.161188125610352,
+      "log_var_median": -8.62868595123291,
+      "frac_bawah_lantai": 0.0,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "ulang07-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -9.763426780700684,
+      "log_var_maks": -5.089047431945801,
+      "log_var_median": -8.493658065795898,
+      "frac_bawah_lantai": 0.0,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "ulang08-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -8.979621887207031,
+      "log_var_maks": -3.7340872287750244,
+      "log_var_median": -8.1048583984375,
+      "frac_bawah_lantai": 0.0,
+      "frac_atas_plafon": 0.0
+    },
+    {
+      "nama": "ulang09-seed0.pt",
+      "anotasi": "asli",
+      "n_koordinat": 6800,
+      "log_var_min": -11.894586563110352,
+      "log_var_maks": -4.7172532081604,
+      "log_var_median": -10.581192016601562,
+      "frac_bawah_lantai": 0.7904411764705882,
+      "frac_atas_plafon": 0.0
+    }
+  ],
+  "per_lengan": {
+    "dasar": {
+      "n_bobot": 5,
+      "frac_bawah_lantai_rerata": 0.09455882352941176,
+      "frac_bawah_lantai_min": 0.0,
+      "frac_bawah_lantai_maks": 0.3585294117647059,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "m-kurasi": {
+      "n_bobot": 5,
+      "frac_bawah_lantai_rerata": 0.6212058823529412,
+      "frac_bawah_lantai_min": 0.3786764705882353,
+      "frac_bawah_lantai_maks": 0.8014705882352942,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "p-resnet": {
+      "n_bobot": 5,
+      "frac_bawah_lantai_rerata": 0.015323529411764705,
+      "frac_bawah_lantai_min": 0.001176470588235294,
+      "frac_bawah_lantai_maks": 0.03823529411764706,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "plafon": {
+      "n_bobot": 5,
+      "frac_bawah_lantai_rerata": 0.1721764705882353,
+      "frac_bawah_lantai_min": 0.0,
+      "frac_bawah_lantai_maks": 0.40705882352941175,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "ulang00": {
+      "n_bobot": 1,
+      "frac_bawah_lantai_rerata": 0.3982352941176471,
+      "frac_bawah_lantai_min": 0.3982352941176471,
+      "frac_bawah_lantai_maks": 0.3982352941176471,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "ulang01": {
+      "n_bobot": 1,
+      "frac_bawah_lantai_rerata": 0.08308823529411764,
+      "frac_bawah_lantai_min": 0.08308823529411764,
+      "frac_bawah_lantai_maks": 0.08308823529411764,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "ulang02": {
+      "n_bobot": 1,
+      "frac_bawah_lantai_rerata": 0.8642647058823529,
+      "frac_bawah_lantai_min": 0.8642647058823529,
+      "frac_bawah_lantai_maks": 0.8642647058823529,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "ulang03": {
+      "n_bobot": 1,
+      "frac_bawah_lantai_rerata": 0.3377941176470588,
+      "frac_bawah_lantai_min": 0.3377941176470588,
+      "frac_bawah_lantai_maks": 0.3377941176470588,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "ulang04": {
+      "n_bobot": 1,
+      "frac_bawah_lantai_rerata": 0.6085294117647059,
+      "frac_bawah_lantai_min": 0.6085294117647059,
+      "frac_bawah_lantai_maks": 0.6085294117647059,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "ulang05": {
+      "n_bobot": 1,
+      "frac_bawah_lantai_rerata": 0.37,
+      "frac_bawah_lantai_min": 0.37,
+      "frac_bawah_lantai_maks": 0.37,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "ulang06": {
+      "n_bobot": 1,
+      "frac_bawah_lantai_rerata": 0.0,
+      "frac_bawah_lantai_min": 0.0,
+      "frac_bawah_lantai_maks": 0.0,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "ulang07": {
+      "n_bobot": 1,
+      "frac_bawah_lantai_rerata": 0.0,
+      "frac_bawah_lantai_min": 0.0,
+      "frac_bawah_lantai_maks": 0.0,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "ulang08": {
+      "n_bobot": 1,
+      "frac_bawah_lantai_rerata": 0.0,
+      "frac_bawah_lantai_min": 0.0,
+      "frac_bawah_lantai_maks": 0.0,
+      "frac_atas_plafon_rerata": 0.0
+    },
+    "ulang09": {
+      "n_bobot": 1,
+      "frac_bawah_lantai_rerata": 0.7904411764705882,
+      "frac_bawah_lantai_min": 0.7904411764705882,
+      "frac_bawah_lantai_maks": 0.7904411764705882,
+      "frac_atas_plafon_rerata": 0.0
+    }
+  },
+  "dilewati": []
+}

@@ -1,0 +1,28 @@
+parameter: backbone 927,008 | leher 73,984 | kepala 417,928 | TOTAL 1,418,920
+latih 298 | validasi 33 | uji 50 | perangkat cuda
+epoch   0  latih 0.008187  validasi 0.007447  terbaik 0.007447 (ep 0)
+epoch  10  latih 0.001144  validasi 0.002975  terbaik 0.002975 (ep 10)
+epoch  20  latih 0.000639  validasi 0.002196  terbaik 0.002139 (ep 19)
+epoch  30  latih 0.000427  validasi 0.002241  terbaik 0.001959 (ep 27)
+epoch  40  latih 0.000396  validasi 0.002098  terbaik 0.001959 (ep 27)
+epoch  50  latih 0.000282  validasi 0.002121  terbaik 0.001931 (ep 44)
+epoch  60  latih 0.000228  validasi 0.002097  terbaik 0.001931 (ep 44)
+epoch  70  latih 0.000223  validasi 0.002073  terbaik 0.001907 (ep 67)
+epoch  80  latih 0.000183  validasi 0.001857  terbaik 0.001857 (ep 80)
+epoch  90  latih 0.000144  validasi 0.002011  terbaik 0.001857 (ep 80)
+epoch 100  latih 0.000155  validasi 0.001856  terbaik 0.001854 (ep 95)
+epoch 110  latih 0.000154  validasi 0.001833  terbaik 0.001831 (ep 109)
+epoch 120  latih 0.000257  validasi 0.001861  terbaik 0.001829 (ep 113)
+epoch 130  latih 0.000106  validasi 0.001922  terbaik 0.001829 (ep 113)
+epoch 140  latih 0.000107  validasi 0.001901  terbaik 0.001829 (ep 113)
+epoch 150  latih 0.000084  validasi 0.001886  terbaik 0.001829 (ep 113)
+berhenti dini pada epoch 153 (terbaik 113)
+
+  galat_landmark_px    64.2276
+  mae_utama            6.7686
+  mae_atas             7.2126
+  mae_bawah            7.2259
+  mae_gabungan         7.0690
+  smape                18.0960
+
+tersimpan: C:\Users\ridho\project\skoliosis\results\t3\seed4.json

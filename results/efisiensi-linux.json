@@ -1,0 +1,54 @@
+{
+  "mesin": {
+    "prosesor": "x86_64",
+    "sistem": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "torch": "2.11.0+cu128"
+  },
+  "masukan": [
+    1,
+    1,
+    1024,
+    384
+  ],
+  "heteroskedastik": true,
+  "parameter": {
+    "backbone": 927008,
+    "leher": 73984,
+    "kepala": 835856,
+    "total": 1836848
+  },
+  "flops": 912441344,
+  "gflops": 0.912441344,
+  "konvensi": "1 MAC = 2 FLOPs (torch.utils.flop_counter)",
+  "latensi_jaringan": [
+    {
+      "utas": 1,
+      "rerata_ms": 19.10700001026271,
+      "sd_ms": 1.5525742059561396,
+      "median_ms": 18.901170493336394,
+      "p95_ms": 21.929951147467364,
+      "ulangan": 100
+    },
+    {
+      "utas": 4,
+      "rerata_ms": 13.293188967218157,
+      "sd_ms": 0.18627725018358668,
+      "median_ms": 13.271354488097131,
+      "p95_ms": 13.546705002954695,
+      "ulangan": 100
+    }
+  ],
+  "latensi_praproses": {
+    "rerata_ms": 4.043409859878011,
+    "citra": "2000 x 750",
+    "clahe_clip": 2.0,
+    "clahe_petak": [
+      8,
+      8
+    ]
+  },
+  "latensi_perambatan": {
+    "cuplikan": 1000,
+    "rerata_ms": 6.848854650161229
+  }
+}

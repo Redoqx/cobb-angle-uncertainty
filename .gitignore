@@ -1,0 +1,59 @@
+# kredensial
+.env
+
+# data mentah — jangan pernah di-commit.
+# Garis miring awal WAJIB: pola "data/" tanpa itu cocok dengan direktori
+# bernama data di kedalaman mana pun, sehingga src/data/ ikut terabaikan dan
+# modul pemuat tidak pernah masuk riwayat.
+/data/
+!/data/.gitkeep
+
+# artefak run
+# Yang diabaikan hanyalah BOBOT dan log; berkas hasil JSON justru disimpan,
+# karena itulah bukti di balik tiap angka di naskah dan ukurannya kecil.
+# Jangan menulis "results/" lalu "!results/": negasi itu membatalkan
+# pengabaian atas direktori itu sendiri, sehingga seluruh isinya ikut
+# tertelusuri dan bobot model 7 MB per seed masuk riwayat tanpa ada yang
+# sadar. Pola itu pernah ada di repositori ini dan sudah diperbaiki.
+/results/**/*.pt
+/results/**/*.pth
+/results/**/*.ckpt
+/logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# berkas kunci Office (muncul saat berkas sedang dibuka)
+~$*
+
+# citra contoh presentasi — radiograf hasil render, JANGAN di-commit.
+# Naskah menyatakan kami tidak meredistribusikan AASCE maupun anotasi
+# Kordon, dan repo ini akan dibuka untuk umum. PNG-nya
+# tetap ada di disk untuk presentasi dan bisa dibangkitkan ulang dengan
+# `python scripts/contoh_kualitas.py`; yang masuk riwayat hanya INDEX.md.
+/results/contoh-kualitas/**/*.png
+/results/contoh-kualitas/*.png
+
+# jejak sesi R (muncul saat RStudio/R dijalankan di docs/)
+.Rhistory
+
+# cache prediksi E1 (mu/sigma per citra) -- dibangkitkan ulang oleh
+# scripts/e1_cache_prediksi.py, tidak perlu masuk riwayat
+/results/e1-cache/
+
+# figur contoh naskah diagnosis memuat piksel radiograf AASCE -- jangan
+# di-commit; bangkitkan ulang dengan scripts/figures_contoh_radiograf.py
+/results/figur/dx-contoh.*
+
+# berkas lain yang memuat piksel radiograf AASCE -- tetap di disk, dibangkitkan
+# ulang oleh explore_data.py, contoh_kualitas.py, figures_kualitatif.py, dan
+# build_slides.py. Daftar yang sama dipakai scripts/siapkan_repo_publik.sh
+/results/eda/03-overlay-*.png
+/results/eda/06-kasus-275E-penomoran.png
+/results/figur/contoh-kualitas.*
+/results/figur/kualitatif.*
+/results/presentasi-skoliosis*.pptx
+
+# salinan publik dan arsip rilis -- repo git terpisah, dibangun ulang oleh
+# scripts/siapkan_publish.sh; tidak pernah masuk riwayat repo privat ini
+/publish/

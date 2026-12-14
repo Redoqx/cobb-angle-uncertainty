@@ -1,0 +1,40 @@
+{
+  "seed": 12,
+  "anotasi": "asli",
+  "galat_landmark_px": 70.77455960423883,
+  "smape": 19.589599471403588,
+  "epoch_terbaik": 51,
+  "pemanasan": 30,
+  "rugi_validasi_terbaik": 0.002025775641386369,
+  "detik": 393.665354155004,
+  "parameter": {
+    "backbone": 927008,
+    "leher": 73984,
+    "kepala": 835856,
+    "total": 1836848
+  },
+  "gagal": [],
+  "mae_utama": 7.670318794520144,
+  "mae_atas": 9.601265854396372,
+  "mae_bawah": 9.970603128625463,
+  "mae_gabungan": 9.080729259180659,
+  "dropout": 0.0,
+  "rugi": "nll",
+  "log_var_maks": 4.0,
+  "split": "configs/split-k1u/split-k4.yaml",
+  "backbone": "mobilenet_v3_small",
+  "kepala": "global",
+  "petak": [
+    8,
+    3
+  ],
+  "log_var_min": -10.0,
+  "sigma_plafon_kanvas_px": 7.38905609893065,
+  "spearman_per_titik": 0.33291941226035227,
+  "p_per_titik": 5.463957051451068e-167,
+  "spearman_per_citra": 0.5909854423292273,
+  "p_per_citra": 2.8849742554301604e-10,
+  "sigma_kanvas_rerata": 12.87390093825844,
+  "sigma_kanvas_min": 8.223517383131714,
+  "sigma_kanvas_maks": 40.659766919419724
+}

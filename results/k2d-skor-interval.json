@@ -1,0 +1,3516 @@
+{
+ "asli": {
+  "n_uji": 478,
+  "0.1": {
+   "dasar": {
+    "konstan": {
+     "skor_interval": [
+      47.03,
+      [
+       40.13,
+       55.89
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      32.6,
+      [
+       28.17,
+       35.21
+      ]
+     ],
+     "cakupan_sama": 0.9059
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      46.76,
+      [
+       41.79,
+       55.98
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      33.72,
+      [
+       30.17,
+       37.08
+      ]
+     ],
+     "cakupan_sama": 0.9054,
+     "skor_interval-konstan": {
+      "T": -0.27,
+      "ci90": [
+       -1.6,
+       2.72
+      ],
+      "ci95": [
+       -2.2,
+       3.12
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.12,
+      "ci90": [
+       0.53,
+       2.93
+      ],
+      "ci95": [
+       0.29,
+       3.14
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      45.38,
+      [
+       40.37,
+       54.53
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      33.4,
+      [
+       29.67,
+       36.84
+      ]
+     ],
+     "cakupan_sama": 0.9054,
+     "skor_interval-konstan": {
+      "T": -1.65,
+      "ci90": [
+       -3.74,
+       1.37
+      ],
+      "ci95": [
+       -4.36,
+       1.65
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 0.8,
+      "ci90": [
+       -0.03,
+       2.7
+      ],
+      "ci95": [
+       -0.35,
+       2.91
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      47.06,
+      [
+       43.12,
+       53.11
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      36.01,
+      [
+       32.48,
+       38.99
+      ]
+     ],
+     "cakupan_sama": 0.905,
+     "skor_interval-konstan": {
+      "T": 0.03,
+      "ci90": [
+       -3.43,
+       3.88
+      ],
+      "ci95": [
+       -4.18,
+       4.35
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 3.41,
+      "ci90": [
+       1.71,
+       5.91
+      ],
+      "ci95": [
+       1.34,
+       6.3
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      52.25,
+      [
+       43.28,
+       64.05
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      36.65,
+      [
+       31.04,
+       40.88
+      ]
+     ],
+     "cakupan_sama": 0.9054,
+     "skor_interval-konstan": {
+      "T": 5.22,
+      "ci90": [
+       1.08,
+       10.13
+      ],
+      "ci95": [
+       0.42,
+       11.0
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.05,
+      "ci90": [
+       1.97,
+       6.71
+      ],
+      "ci95": [
+       1.54,
+       7.13
+      ]
+     }
+    }
+   },
+   "plafon": {
+    "konstan": {
+     "skor_interval": [
+      48.89,
+      [
+       40.36,
+       57.71
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      32.8,
+      [
+       28.04,
+       35.88
+      ]
+     ],
+     "cakupan_sama": 0.9059
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      51.0,
+      [
+       43.78,
+       59.71
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      35.12,
+      [
+       30.71,
+       38.94
+      ]
+     ],
+     "cakupan_sama": 0.9045,
+     "skor_interval-konstan": {
+      "T": 2.11,
+      "ci90": [
+       -0.47,
+       4.67
+      ],
+      "ci95": [
+       -0.97,
+       5.03
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 2.31,
+      "ci90": [
+       1.38,
+       4.27
+      ],
+      "ci95": [
+       1.07,
+       4.54
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      47.15,
+      [
+       40.31,
+       56.51
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      33.59,
+      [
+       29.22,
+       36.83
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": -1.74,
+      "ci90": [
+       -3.84,
+       1.04
+      ],
+      "ci95": [
+       -4.43,
+       1.42
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 0.79,
+      "ci90": [
+       -0.34,
+       2.41
+      ],
+      "ci95": [
+       -0.64,
+       2.62
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      49.01,
+      [
+       44.0,
+       55.19
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      35.88,
+      [
+       32.43,
+       39.64
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": 0.12,
+      "ci90": [
+       -3.51,
+       4.73
+      ],
+      "ci95": [
+       -4.32,
+       5.46
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 3.08,
+      "ci90": [
+       1.56,
+       6.14
+      ],
+      "ci95": [
+       1.14,
+       6.54
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      53.21,
+      [
+       43.25,
+       66.26
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      37.86,
+      [
+       30.44,
+       42.32
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": 4.32,
+      "ci90": [
+       0.05,
+       10.05
+      ],
+      "ci95": [
+       -0.44,
+       10.99
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.06,
+      "ci90": [
+       1.57,
+       7.42
+      ],
+      "ci95": [
+       1.05,
+       7.97
+      ]
+     }
+    }
+   },
+   "p-resnet": {
+    "konstan": {
+     "skor_interval": [
+      47.53,
+      [
+       38.91,
+       60.3
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      32.1,
+      [
+       26.4,
+       35.81
+      ]
+     ],
+     "cakupan_sama": 0.9059
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      49.03,
+      [
+       42.15,
+       60.71
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      34.27,
+      [
+       29.7,
+       38.22
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": 1.51,
+      "ci90": [
+       -2.23,
+       6.18
+      ],
+      "ci95": [
+       -2.94,
+       7.18
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 2.17,
+      "ci90": [
+       -0.03,
+       5.11
+      ],
+      "ci95": [
+       -0.54,
+       5.59
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      44.07,
+      [
+       37.68,
+       54.54
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      30.96,
+      [
+       27.18,
+       35.0
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": -3.46,
+      "ci90": [
+       -6.74,
+       -0.15
+      ],
+      "ci95": [
+       -7.48,
+       0.41
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": -1.15,
+      "ci90": [
+       -2.81,
+       1.77
+      ],
+      "ci95": [
+       -3.21,
+       2.17
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      49.77,
+      [
+       43.73,
+       57.29
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      36.28,
+      [
+       31.64,
+       40.37
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": 2.25,
+      "ci90": [
+       -4.81,
+       7.59
+      ],
+      "ci95": [
+       -6.31,
+       8.39
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.18,
+      "ci90": [
+       1.28,
+       7.93
+      ],
+      "ci95": [
+       0.59,
+       8.54
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      51.68,
+      [
+       40.81,
+       68.04
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      34.19,
+      [
+       28.63,
+       43.03
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": 4.16,
+      "ci90": [
+       -0.81,
+       10.29
+      ],
+      "ci95": [
+       -1.53,
+       11.56
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 2.08,
+      "ci90": [
+       -0.47,
+       8.56
+      ],
+      "ci95": [
+       -1.25,
+       9.45
+      ]
+     }
+    }
+   },
+   "m-dropout": {
+    "konstan": {
+     "skor_interval": [
+      51.24,
+      [
+       43.33,
+       60.36
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      35.66,
+      [
+       29.99,
+       38.21
+      ]
+     ],
+     "cakupan_sama": 0.9059
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      50.77,
+      [
+       43.89,
+       59.79
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      36.51,
+      [
+       31.01,
+       39.81
+      ]
+     ],
+     "cakupan_sama": 0.9045,
+     "skor_interval-konstan": {
+      "T": -0.47,
+      "ci90": [
+       -2.21,
+       1.58
+      ],
+      "ci95": [
+       -2.6,
+       1.9
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 0.85,
+      "ci90": [
+       -0.18,
+       2.55
+      ],
+      "ci95": [
+       -0.48,
+       2.81
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      50.37,
+      [
+       44.07,
+       59.97
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      37.43,
+      [
+       31.28,
+       40.45
+      ]
+     ],
+     "cakupan_sama": 0.9045,
+     "skor_interval-konstan": {
+      "T": -0.87,
+      "ci90": [
+       -2.42,
+       1.97
+      ],
+      "ci95": [
+       -2.85,
+       2.37
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.78,
+      "ci90": [
+       0.05,
+       3.33
+      ],
+      "ci95": [
+       -0.31,
+       3.62
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      50.05,
+      [
+       45.46,
+       57.08
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      37.42,
+      [
+       32.3,
+       40.92
+      ]
+     ],
+     "cakupan_sama": 0.9052,
+     "skor_interval-konstan": {
+      "T": -1.19,
+      "ci90": [
+       -4.33,
+       3.07
+      ],
+      "ci95": [
+       -5.0,
+       3.55
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.76,
+      "ci90": [
+       0.2,
+       4.54
+      ],
+      "ci95": [
+       -0.22,
+       4.97
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      58.82,
+      [
+       48.89,
+       71.17
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      41.26,
+      [
+       33.43,
+       44.92
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": 7.58,
+      "ci90": [
+       3.06,
+       12.88
+      ],
+      "ci95": [
+       2.45,
+       14.04
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.6,
+      "ci90": [
+       2.22,
+       8.22
+      ],
+      "ci95": [
+       1.62,
+       8.8
+      ]
+     }
+    }
+   },
+   "m-ensemble": {
+    "konstan": {
+     "skor_interval": [
+      48.34,
+      [
+       39.45,
+       57.98
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      31.16,
+      [
+       26.26,
+       34.64
+      ]
+     ],
+     "cakupan_sama": 0.9059
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      46.54,
+      [
+       39.56,
+       55.82
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      30.81,
+      [
+       27.32,
+       35.63
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": -1.8,
+      "ci90": [
+       -3.94,
+       1.71
+      ],
+      "ci95": [
+       -4.55,
+       2.28
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": -0.35,
+      "ci90": [
+       -1.84,
+       2.48
+      ],
+      "ci95": [
+       -2.26,
+       2.86
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      46.11,
+      [
+       39.37,
+       58.42
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      32.85,
+      [
+       27.26,
+       36.73
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": -2.23,
+      "ci90": [
+       -4.3,
+       3.35
+      ],
+      "ci95": [
+       -5.12,
+       3.92
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.69,
+      "ci90": [
+       -1.48,
+       3.44
+      ],
+      "ci95": [
+       -1.92,
+       4.0
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      46.16,
+      [
+       41.28,
+       53.07
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      35.03,
+      [
+       29.7,
+       39.36
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": -2.18,
+      "ci90": [
+       -6.66,
+       3.56
+      ],
+      "ci95": [
+       -7.63,
+       4.27
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 3.87,
+      "ci90": [
+       0.48,
+       7.08
+      ],
+      "ci95": [
+       -0.14,
+       7.81
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      54.42,
+      [
+       43.92,
+       67.09
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      38.38,
+      [
+       29.78,
+       42.44
+      ]
+     ],
+     "cakupan_sama": 0.9059,
+     "skor_interval-konstan": {
+      "T": 6.08,
+      "ci90": [
+       0.95,
+       12.28
+      ],
+      "ci95": [
+       -0.08,
+       13.44
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 7.22,
+      "ci90": [
+       1.99,
+       9.17
+      ],
+      "ci95": [
+       1.33,
+       9.72
+      ]
+     }
+    }
+   }
+  },
+  "0.05": {
+   "dasar": {
+    "konstan": {
+     "skor_interval": [
+      56.49,
+      [
+       48.05,
+       67.85
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      39.54,
+      [
+       34.72,
+       42.96
+      ]
+     ],
+     "cakupan_sama": 0.9582
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      58.2,
+      [
+       49.71,
+       67.21
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      41.74,
+      [
+       36.92,
+       44.62
+      ]
+     ],
+     "cakupan_sama": 0.9577,
+     "skor_interval-konstan": {
+      "T": 1.71,
+      "ci90": [
+       -2.82,
+       4.27
+      ],
+      "ci95": [
+       -3.66,
+       4.82
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 2.2,
+      "ci90": [
+       0.09,
+       3.91
+      ],
+      "ci95": [
+       -0.34,
+       4.26
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      55.81,
+      [
+       47.18,
+       65.54
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      40.97,
+      [
+       35.95,
+       43.28
+      ]
+     ],
+     "cakupan_sama": 0.9573,
+     "skor_interval-konstan": {
+      "T": -0.68,
+      "ci90": [
+       -5.94,
+       2.89
+      ],
+      "ci95": [
+       -6.93,
+       3.67
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.43,
+      "ci90": [
+       -1.28,
+       3.02
+      ],
+      "ci95": [
+       -1.8,
+       3.34
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      53.58,
+      [
+       49.59,
+       60.99
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      44.18,
+      [
+       38.99,
+       46.55
+      ]
+     ],
+     "cakupan_sama": 0.9573,
+     "skor_interval-konstan": {
+      "T": -2.91,
+      "ci90": [
+       -7.95,
+       2.8
+      ],
+      "ci95": [
+       -9.23,
+       3.53
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.64,
+      "ci90": [
+       1.22,
+       6.47
+      ],
+      "ci95": [
+       0.7,
+       6.94
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      68.0,
+      [
+       53.84,
+       82.21
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      46.85,
+      [
+       39.82,
+       50.57
+      ]
+     ],
+     "cakupan_sama": 0.9577,
+     "skor_interval-konstan": {
+      "T": 11.51,
+      "ci90": [
+       2.69,
+       17.73
+      ],
+      "ci95": [
+       1.44,
+       19.25
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 7.31,
+      "ci90": [
+       2.98,
+       9.85
+      ],
+      "ci95": [
+       2.38,
+       10.47
+      ]
+     }
+    }
+   },
+   "plafon": {
+    "konstan": {
+     "skor_interval": [
+      56.84,
+      [
+       48.7,
+       71.25
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      40.33,
+      [
+       34.96,
+       43.47
+      ]
+     ],
+     "cakupan_sama": 0.9582
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      59.46,
+      [
+       50.71,
+       71.57
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      45.44,
+      [
+       38.8,
+       47.43
+      ]
+     ],
+     "cakupan_sama": 0.9575,
+     "skor_interval-konstan": {
+      "T": 2.61,
+      "ci90": [
+       -2.9,
+       5.37
+      ],
+      "ci95": [
+       -3.7,
+       6.18
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.11,
+      "ci90": [
+       1.66,
+       6.35
+      ],
+      "ci95": [
+       1.18,
+       6.72
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      55.19,
+      [
+       46.73,
+       68.44
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      41.02,
+      [
+       35.56,
+       43.85
+      ]
+     ],
+     "cakupan_sama": 0.9575,
+     "skor_interval-konstan": {
+      "T": -1.65,
+      "ci90": [
+       -7.21,
+       1.95
+      ],
+      "ci95": [
+       -8.29,
+       2.88
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 0.69,
+      "ci90": [
+       -1.75,
+       2.67
+      ],
+      "ci95": [
+       -2.21,
+       3.02
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      56.84,
+      [
+       51.78,
+       64.72
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      45.89,
+      [
+       40.08,
+       48.72
+      ]
+     ],
+     "cakupan_sama": 0.9582,
+     "skor_interval-konstan": {
+      "T": -0.0,
+      "ci90": [
+       -6.9,
+       4.2
+      ],
+      "ci95": [
+       -8.26,
+       5.16
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.56,
+      "ci90": [
+       1.84,
+       8.22
+      ],
+      "ci95": [
+       1.16,
+       8.84
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      68.0,
+      [
+       52.98,
+       85.09
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      47.33,
+      [
+       39.75,
+       51.21
+      ]
+     ],
+     "cakupan_sama": 0.9582,
+     "skor_interval-konstan": {
+      "T": 11.15,
+      "ci90": [
+       0.6,
+       17.89
+      ],
+      "ci95": [
+       -0.74,
+       19.76
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 6.99,
+      "ci90": [
+       2.75,
+       10.23
+      ],
+      "ci95": [
+       2.03,
+       10.88
+      ]
+     }
+    }
+   },
+   "p-resnet": {
+    "konstan": {
+     "skor_interval": [
+      55.85,
+      [
+       45.8,
+       73.74
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      40.34,
+      [
+       32.97,
+       43.84
+      ]
+     ],
+     "cakupan_sama": 0.9582
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      59.85,
+      [
+       51.27,
+       75.2
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      44.26,
+      [
+       36.58,
+       48.37
+      ]
+     ],
+     "cakupan_sama": 0.9582,
+     "skor_interval-konstan": {
+      "T": 3.99,
+      "ci90": [
+       -5.72,
+       12.51
+      ],
+      "ci95": [
+       -8.05,
+       14.41
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 3.92,
+      "ci90": [
+       -0.03,
+       7.68
+      ],
+      "ci95": [
+       -0.72,
+       8.56
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      51.83,
+      [
+       42.64,
+       65.83
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      38.26,
+      [
+       32.49,
+       42.62
+      ]
+     ],
+     "cakupan_sama": 0.9561,
+     "skor_interval-konstan": {
+      "T": -4.02,
+      "ci90": [
+       -11.49,
+       1.79
+      ],
+      "ci95": [
+       -13.04,
+       3.17
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": -2.09,
+      "ci90": [
+       -4.25,
+       1.51
+      ],
+      "ci95": [
+       -4.67,
+       2.07
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      56.83,
+      [
+       52.01,
+       68.67
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      44.28,
+      [
+       38.28,
+       50.58
+      ]
+     ],
+     "cakupan_sama": 0.9582,
+     "skor_interval-konstan": {
+      "T": 0.98,
+      "ci90": [
+       -8.97,
+       10.55
+      ],
+      "ci95": [
+       -11.76,
+       11.66
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 3.93,
+      "ci90": [
+       0.84,
+       10.81
+      ],
+      "ci95": [
+       -0.16,
+       11.99
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      69.4,
+      [
+       50.98,
+       90.07
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      48.44,
+      [
+       37.3,
+       53.63
+      ]
+     ],
+     "cakupan_sama": 0.9561,
+     "skor_interval-konstan": {
+      "T": 13.55,
+      "ci90": [
+       1.11,
+       23.74
+      ],
+      "ci95": [
+       -0.43,
+       26.46
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 8.1,
+      "ci90": [
+       1.58,
+       12.44
+      ],
+      "ci95": [
+       0.49,
+       13.58
+      ]
+     }
+    }
+   },
+   "m-dropout": {
+    "konstan": {
+     "skor_interval": [
+      59.45,
+      [
+       51.35,
+       72.39
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      42.71,
+      [
+       37.15,
+       46.54
+      ]
+     ],
+     "cakupan_sama": 0.9582
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      59.87,
+      [
+       51.34,
+       70.61
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      43.75,
+      [
+       38.1,
+       46.52
+      ]
+     ],
+     "cakupan_sama": 0.9575,
+     "skor_interval-konstan": {
+      "T": 0.42,
+      "ci90": [
+       -3.95,
+       2.68
+      ],
+      "ci95": [
+       -4.71,
+       3.33
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.04,
+      "ci90": [
+       -1.23,
+       2.42
+      ],
+      "ci95": [
+       -1.71,
+       2.68
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      60.49,
+      [
+       51.58,
+       71.84
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      44.49,
+      [
+       38.77,
+       47.31
+      ]
+     ],
+     "cakupan_sama": 0.9582,
+     "skor_interval-konstan": {
+      "T": 1.04,
+      "ci90": [
+       -4.4,
+       4.27
+      ],
+      "ci95": [
+       -5.38,
+       5.29
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.78,
+      "ci90": [
+       -0.86,
+       3.57
+      ],
+      "ci95": [
+       -1.41,
+       3.89
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      58.02,
+      [
+       52.96,
+       67.23
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      47.12,
+      [
+       40.53,
+       49.97
+      ]
+     ],
+     "cakupan_sama": 0.9575,
+     "skor_interval-konstan": {
+      "T": -1.43,
+      "ci90": [
+       -6.91,
+       3.33
+      ],
+      "ci95": [
+       -8.17,
+       4.06
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.41,
+      "ci90": [
+       0.77,
+       6.17
+      ],
+      "ci95": [
+       0.24,
+       6.68
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      76.27,
+      [
+       61.26,
+       90.54
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      52.04,
+      [
+       43.76,
+       55.63
+      ]
+     ],
+     "cakupan_sama": 0.9575,
+     "skor_interval-konstan": {
+      "T": 16.83,
+      "ci90": [
+       5.81,
+       22.17
+      ],
+      "ci95": [
+       4.42,
+       23.93
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 9.33,
+      "ci90": [
+       4.08,
+       11.67
+      ],
+      "ci95": [
+       3.42,
+       12.35
+      ]
+     }
+    }
+   },
+   "m-ensemble": {
+    "konstan": {
+     "skor_interval": [
+      57.09,
+      [
+       47.18,
+       70.72
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      38.86,
+      [
+       32.96,
+       42.61
+      ]
+     ],
+     "cakupan_sama": 0.9582
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      54.74,
+      [
+       46.25,
+       64.71
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      39.95,
+      [
+       33.3,
+       43.29
+      ]
+     ],
+     "cakupan_sama": 0.954,
+     "skor_interval-konstan": {
+      "T": -2.34,
+      "ci90": [
+       -7.84,
+       1.25
+      ],
+      "ci95": [
+       -8.97,
+       2.02
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.09,
+      "ci90": [
+       -1.82,
+       3.06
+      ],
+      "ci95": [
+       -2.41,
+       3.6
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      56.84,
+      [
+       45.83,
+       70.73
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      40.61,
+      [
+       33.3,
+       44.02
+      ]
+     ],
+     "cakupan_sama": 0.9582,
+     "skor_interval-konstan": {
+      "T": -0.25,
+      "ci90": [
+       -8.02,
+       6.1
+      ],
+      "ci95": [
+       -9.17,
+       7.69
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.75,
+      "ci90": [
+       -2.08,
+       4.3
+      ],
+      "ci95": [
+       -2.88,
+       4.82
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      52.01,
+      [
+       46.62,
+       60.36
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      43.88,
+      [
+       37.23,
+       46.51
+      ]
+     ],
+     "cakupan_sama": 0.9561,
+     "skor_interval-konstan": {
+      "T": -5.08,
+      "ci90": [
+       -12.66,
+       1.98
+      ],
+      "ci95": [
+       -14.63,
+       3.06
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.02,
+      "ci90": [
+       0.64,
+       8.04
+      ],
+      "ci95": [
+       -0.12,
+       8.74
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      70.1,
+      [
+       54.27,
+       87.26
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      44.83,
+      [
+       38.78,
+       51.42
+      ]
+     ],
+     "cakupan_sama": 0.9582,
+     "skor_interval-konstan": {
+      "T": 13.01,
+      "ci90": [
+       1.95,
+       20.51
+      ],
+      "ci95": [
+       0.35,
+       22.78
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.98,
+      "ci90": [
+       3.21,
+       11.08
+      ],
+      "ci95": [
+       2.45,
+       11.87
+      ]
+     }
+    }
+   }
+  }
+ },
+ "bersih_pasien20": {
+  "n_uji": 426,
+  "0.1": {
+   "dasar": {
+    "konstan": {
+     "skor_interval": [
+      48.82,
+      [
+       41.08,
+       58.42
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      33.1,
+      [
+       28.71,
+       36.45
+      ]
+     ],
+     "cakupan_sama": 0.9038
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      48.49,
+      [
+       42.68,
+       58.14
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      34.54,
+      [
+       30.59,
+       38.26
+      ]
+     ],
+     "cakupan_sama": 0.9033,
+     "skor_interval-konstan": {
+      "T": -0.33,
+      "ci90": [
+       -2.18,
+       2.34
+      ],
+      "ci95": [
+       -2.7,
+       2.69
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.44,
+      "ci90": [
+       0.35,
+       3.02
+      ],
+      "ci95": [
+       0.07,
+       3.29
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      46.83,
+      [
+       41.18,
+       56.46
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      33.89,
+      [
+       30.1,
+       37.86
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": -1.99,
+      "ci90": [
+       -4.55,
+       1.25
+      ],
+      "ci95": [
+       -5.21,
+       1.65
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 0.78,
+      "ci90": [
+       -0.34,
+       2.72
+      ],
+      "ci95": [
+       -0.64,
+       2.98
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      48.08,
+      [
+       43.82,
+       54.74
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      36.05,
+      [
+       32.78,
+       39.94
+      ]
+     ],
+     "cakupan_sama": 0.9033,
+     "skor_interval-konstan": {
+      "T": -0.74,
+      "ci90": [
+       -4.56,
+       3.49
+      ],
+      "ci95": [
+       -5.46,
+       4.07
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 2.95,
+      "ci90": [
+       1.26,
+       5.67
+      ],
+      "ci95": [
+       0.87,
+       6.13
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      54.35,
+      [
+       43.99,
+       66.89
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      37.4,
+      [
+       31.43,
+       41.84
+      ]
+     ],
+     "cakupan_sama": 0.9028,
+     "skor_interval-konstan": {
+      "T": 5.53,
+      "ci90": [
+       0.77,
+       10.86
+      ],
+      "ci95": [
+       0.02,
+       11.81
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.3,
+      "ci90": [
+       1.65,
+       6.49
+      ],
+      "ci95": [
+       1.25,
+       6.93
+      ]
+     }
+    }
+   },
+   "plafon": {
+    "konstan": {
+     "skor_interval": [
+      50.68,
+      [
+       41.83,
+       60.48
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      33.44,
+      [
+       28.99,
+       37.32
+      ]
+     ],
+     "cakupan_sama": 0.9038
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      52.06,
+      [
+       45.14,
+       62.21
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      36.57,
+      [
+       31.82,
+       41.09
+      ]
+     ],
+     "cakupan_sama": 0.903,
+     "skor_interval-konstan": {
+      "T": 1.37,
+      "ci90": [
+       -0.86,
+       4.68
+      ],
+      "ci95": [
+       -1.46,
+       5.19
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 3.12,
+      "ci90": [
+       1.51,
+       4.91
+      ],
+      "ci95": [
+       1.26,
+       5.29
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      49.47,
+      [
+       41.81,
+       58.69
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      34.39,
+      [
+       30.04,
+       38.38
+      ]
+     ],
+     "cakupan_sama": 0.903,
+     "skor_interval-konstan": {
+      "T": -1.21,
+      "ci90": [
+       -4.4,
+       1.27
+      ],
+      "ci95": [
+       -5.08,
+       1.69
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 0.95,
+      "ci90": [
+       -0.53,
+       2.41
+      ],
+      "ci95": [
+       -0.87,
+       2.73
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      50.46,
+      [
+       45.29,
+       57.05
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      36.69,
+      [
+       33.03,
+       40.95
+      ]
+     ],
+     "cakupan_sama": 0.903,
+     "skor_interval-konstan": {
+      "T": -0.23,
+      "ci90": [
+       -4.28,
+       4.41
+      ],
+      "ci95": [
+       -5.04,
+       4.99
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 3.25,
+      "ci90": [
+       1.24,
+       6.03
+      ],
+      "ci95": [
+       0.81,
+       6.55
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      55.15,
+      [
+       44.01,
+       69.27
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      38.47,
+      [
+       30.82,
+       43.2
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": 4.47,
+      "ci90": [
+       -0.54,
+       10.53
+      ],
+      "ci95": [
+       -1.25,
+       11.46
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.03,
+      "ci90": [
+       1.02,
+       6.99
+      ],
+      "ci95": [
+       0.59,
+       7.58
+      ]
+     }
+    }
+   },
+   "p-resnet": {
+    "konstan": {
+     "skor_interval": [
+      49.14,
+      [
+       40.14,
+       62.14
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      32.85,
+      [
+       27.21,
+       37.31
+      ]
+     ],
+     "cakupan_sama": 0.9038
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      52.32,
+      [
+       43.77,
+       62.93
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      35.49,
+      [
+       30.85,
+       40.31
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": 3.18,
+      "ci90": [
+       -2.57,
+       6.93
+      ],
+      "ci95": [
+       -3.52,
+       8.06
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 2.64,
+      "ci90": [
+       0.37,
+       5.63
+      ],
+      "ci95": [
+       -0.07,
+       6.15
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      46.74,
+      [
+       38.55,
+       55.9
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      31.72,
+      [
+       28.01,
+       36.41
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": -2.4,
+      "ci90": [
+       -7.31,
+       -0.04
+      ],
+      "ci95": [
+       -8.06,
+       0.6
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": -1.13,
+      "ci90": [
+       -3.0,
+       1.83
+      ],
+      "ci95": [
+       -3.54,
+       2.23
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      51.79,
+      [
+       44.83,
+       59.98
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      37.37,
+      [
+       32.7,
+       42.34
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": 2.65,
+      "ci90": [
+       -5.39,
+       8.09
+      ],
+      "ci95": [
+       -7.1,
+       9.13
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.52,
+      "ci90": [
+       1.42,
+       8.72
+      ],
+      "ci95": [
+       0.84,
+       9.52
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      53.44,
+      [
+       41.48,
+       70.55
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      34.54,
+      [
+       29.11,
+       44.14
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": 4.3,
+      "ci90": [
+       -1.41,
+       11.53
+      ],
+      "ci95": [
+       -2.38,
+       12.94
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.69,
+      "ci90": [
+       -0.91,
+       8.65
+      ],
+      "ci95": [
+       -1.71,
+       9.62
+      ]
+     }
+    }
+   },
+   "m-dropout": {
+    "konstan": {
+     "skor_interval": [
+      52.84,
+      [
+       44.57,
+       62.99
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      36.26,
+      [
+       30.97,
+       39.67
+      ]
+     ],
+     "cakupan_sama": 0.9038
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      52.2,
+      [
+       44.85,
+       61.96
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      37.76,
+      [
+       31.64,
+       41.2
+      ]
+     ],
+     "cakupan_sama": 0.903,
+     "skor_interval-konstan": {
+      "T": -0.64,
+      "ci90": [
+       -2.59,
+       1.73
+      ],
+      "ci95": [
+       -3.09,
+       2.12
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.51,
+      "ci90": [
+       -0.35,
+       2.6
+      ],
+      "ci95": [
+       -0.65,
+       2.85
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      52.03,
+      [
+       45.03,
+       62.28
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      38.56,
+      [
+       32.03,
+       41.92
+      ]
+     ],
+     "cakupan_sama": 0.903,
+     "skor_interval-konstan": {
+      "T": -0.81,
+      "ci90": [
+       -2.88,
+       2.17
+      ],
+      "ci95": [
+       -3.45,
+       2.64
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 2.31,
+      "ci90": [
+       -0.14,
+       3.47
+      ],
+      "ci95": [
+       -0.47,
+       3.71
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      51.39,
+      [
+       46.48,
+       59.05
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      38.23,
+      [
+       33.25,
+       42.67
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": -1.45,
+      "ci90": [
+       -4.83,
+       3.1
+      ],
+      "ci95": [
+       -5.66,
+       3.74
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.97,
+      "ci90": [
+       0.14,
+       4.66
+      ],
+      "ci95": [
+       -0.24,
+       5.08
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      60.86,
+      [
+       49.95,
+       73.85
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      41.65,
+      [
+       34.26,
+       46.17
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": 8.02,
+      "ci90": [
+       3.02,
+       13.98
+      ],
+      "ci95": [
+       2.16,
+       15.03
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.4,
+      "ci90": [
+       1.92,
+       8.19
+      ],
+      "ci95": [
+       1.31,
+       8.73
+      ]
+     }
+    }
+   },
+   "m-ensemble": {
+    "konstan": {
+     "skor_interval": [
+      50.98,
+      [
+       40.59,
+       60.53
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      31.67,
+      [
+       27.17,
+       36.07
+      ]
+     ],
+     "cakupan_sama": 0.9038
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      48.53,
+      [
+       40.97,
+       58.53
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      31.72,
+      [
+       28.3,
+       37.71
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": -2.45,
+      "ci90": [
+       -4.17,
+       1.87
+      ],
+      "ci95": [
+       -4.98,
+       2.4
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 0.04,
+      "ci90": [
+       -1.63,
+       2.95
+      ],
+      "ci95": [
+       -2.04,
+       3.39
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      49.66,
+      [
+       40.48,
+       60.49
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      34.1,
+      [
+       28.09,
+       38.42
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": -1.32,
+      "ci90": [
+       -4.81,
+       3.44
+      ],
+      "ci95": [
+       -5.6,
+       4.21
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 2.43,
+      "ci90": [
+       -1.32,
+       4.0
+      ],
+      "ci95": [
+       -1.86,
+       4.46
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      47.58,
+      [
+       42.65,
+       55.26
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      36.73,
+      [
+       30.62,
+       40.83
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": -3.39,
+      "ci90": [
+       -7.24,
+       3.55
+      ],
+      "ci95": [
+       -8.38,
+       4.32
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.06,
+      "ci90": [
+       0.38,
+       7.34
+      ],
+      "ci95": [
+       -0.29,
+       8.2
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      57.08,
+      [
+       45.25,
+       69.73
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      38.61,
+      [
+       30.53,
+       43.02
+      ]
+     ],
+     "cakupan_sama": 0.9038,
+     "skor_interval-konstan": {
+      "T": 6.1,
+      "ci90": [
+       0.55,
+       13.02
+      ],
+      "ci95": [
+       -0.39,
+       14.14
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 6.93,
+      "ci90": [
+       1.71,
+       8.76
+      ],
+      "ci95": [
+       1.04,
+       9.41
+      ]
+     }
+    }
+   }
+  },
+  "0.05": {
+   "dasar": {
+    "konstan": {
+     "skor_interval": [
+      58.47,
+      [
+       49.41,
+       71.29
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      39.58,
+      [
+       35.53,
+       44.46
+      ]
+     ],
+     "cakupan_sama": 0.9531
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      58.84,
+      [
+       50.68,
+       69.42
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      41.83,
+      [
+       37.8,
+       46.18
+      ]
+     ],
+     "cakupan_sama": 0.9526,
+     "skor_interval-konstan": {
+      "T": 0.38,
+      "ci90": [
+       -3.67,
+       4.34
+      ],
+      "ci95": [
+       -4.61,
+       4.97
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 2.26,
+      "ci90": [
+       -0.15,
+       3.98
+      ],
+      "ci95": [
+       -0.56,
+       4.31
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      57.04,
+      [
+       47.91,
+       67.49
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      41.02,
+      [
+       36.38,
+       44.5
+      ]
+     ],
+     "cakupan_sama": 0.9521,
+     "skor_interval-konstan": {
+      "T": -1.42,
+      "ci90": [
+       -6.74,
+       3.08
+      ],
+      "ci95": [
+       -7.97,
+       4.13
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.45,
+      "ci90": [
+       -1.64,
+       2.81
+      ],
+      "ci95": [
+       -2.19,
+       3.16
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      54.36,
+      [
+       50.45,
+       62.65
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      44.03,
+      [
+       39.56,
+       47.41
+      ]
+     ],
+     "cakupan_sama": 0.9526,
+     "skor_interval-konstan": {
+      "T": -4.1,
+      "ci90": [
+       -9.71,
+       2.45
+      ],
+      "ci95": [
+       -11.28,
+       3.36
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.46,
+      "ci90": [
+       0.63,
+       5.85
+      ],
+      "ci95": [
+       0.25,
+       6.29
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      69.37,
+      [
+       54.81,
+       84.29
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      46.17,
+      [
+       40.24,
+       51.12
+      ]
+     ],
+     "cakupan_sama": 0.9526,
+     "skor_interval-konstan": {
+      "T": 10.9,
+      "ci90": [
+       2.1,
+       18.56
+      ],
+      "ci95": [
+       0.71,
+       20.18
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 6.59,
+      "ci90": [
+       2.47,
+       9.48
+      ],
+      "ci95": [
+       1.79,
+       10.18
+      ]
+     }
+    }
+   },
+   "plafon": {
+    "konstan": {
+     "skor_interval": [
+      59.39,
+      [
+       50.4,
+       75.03
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      40.49,
+      [
+       35.89,
+       45.15
+      ]
+     ],
+     "cakupan_sama": 0.9531
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      62.56,
+      [
+       52.67,
+       75.05
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      45.37,
+      [
+       40.02,
+       48.61
+      ]
+     ],
+     "cakupan_sama": 0.9523,
+     "skor_interval-konstan": {
+      "T": 3.18,
+      "ci90": [
+       -3.24,
+       6.13
+      ],
+      "ci95": [
+       -4.22,
+       6.92
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.88,
+      "ci90": [
+       1.58,
+       6.44
+      ],
+      "ci95": [
+       1.05,
+       6.84
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      57.89,
+      [
+       48.29,
+       71.24
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      41.04,
+      [
+       36.51,
+       45.15
+      ]
+     ],
+     "cakupan_sama": 0.9523,
+     "skor_interval-konstan": {
+      "T": -1.49,
+      "ci90": [
+       -7.89,
+       2.4
+      ],
+      "ci95": [
+       -8.76,
+       3.25
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 0.55,
+      "ci90": [
+       -2.07,
+       2.79
+      ],
+      "ci95": [
+       -2.59,
+       3.21
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      58.48,
+      [
+       53.35,
+       67.52
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      46.11,
+      [
+       40.88,
+       50.01
+      ]
+     ],
+     "cakupan_sama": 0.9531,
+     "skor_interval-konstan": {
+      "T": -0.91,
+      "ci90": [
+       -8.27,
+       4.68
+      ],
+      "ci95": [
+       -9.89,
+       5.59
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.62,
+      "ci90": [
+       1.67,
+       8.13
+      ],
+      "ci95": [
+       1.06,
+       8.86
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      69.51,
+      [
+       54.09,
+       88.6
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      46.63,
+      [
+       39.81,
+       51.87
+      ]
+     ],
+     "cakupan_sama": 0.9531,
+     "skor_interval-konstan": {
+      "T": 10.12,
+      "ci90": [
+       -0.75,
+       19.06
+      ],
+      "ci95": [
+       -2.51,
+       21.01
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 6.14,
+      "ci90": [
+       1.94,
+       9.66
+      ],
+      "ci95": [
+       1.09,
+       10.41
+      ]
+     }
+    }
+   },
+   "p-resnet": {
+    "konstan": {
+     "skor_interval": [
+      57.19,
+      [
+       47.07,
+       75.23
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      40.34,
+      [
+       33.77,
+       44.88
+      ]
+     ],
+     "cakupan_sama": 0.9531
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      60.85,
+      [
+       52.37,
+       75.91
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      44.65,
+      [
+       37.83,
+       50.4
+      ]
+     ],
+     "cakupan_sama": 0.9531,
+     "skor_interval-konstan": {
+      "T": 3.66,
+      "ci90": [
+       -7.16,
+       12.17
+      ],
+      "ci95": [
+       -10.29,
+       13.8
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.31,
+      "ci90": [
+       0.54,
+       8.8
+      ],
+      "ci95": [
+       -0.1,
+       9.68
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      53.47,
+      [
+       43.54,
+       67.65
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      38.45,
+      [
+       33.29,
+       43.85
+      ]
+     ],
+     "cakupan_sama": 0.9507,
+     "skor_interval-konstan": {
+      "T": -3.72,
+      "ci90": [
+       -11.69,
+       2.98
+      ],
+      "ci95": [
+       -13.95,
+       4.33
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": -1.9,
+      "ci90": [
+       -4.14,
+       1.85
+      ],
+      "ci95": [
+       -4.65,
+       2.32
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      59.26,
+      [
+       53.45,
+       71.4
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      45.01,
+      [
+       39.53,
+       53.06
+      ]
+     ],
+     "cakupan_sama": 0.9531,
+     "skor_interval-konstan": {
+      "T": 2.07,
+      "ci90": [
+       -9.12,
+       11.83
+      ],
+      "ci95": [
+       -12.82,
+       13.56
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.67,
+      "ci90": [
+       1.4,
+       12.05
+      ],
+      "ci95": [
+       0.69,
+       13.45
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      70.24,
+      [
+       51.27,
+       93.41
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      47.85,
+      [
+       37.76,
+       54.46
+      ]
+     ],
+     "cakupan_sama": 0.9507,
+     "skor_interval-konstan": {
+      "T": 13.04,
+      "ci90": [
+       0.6,
+       26.13
+      ],
+      "ci95": [
+       -1.38,
+       28.81
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 7.51,
+      "ci90": [
+       1.28,
+       12.57
+      ],
+      "ci95": [
+       0.03,
+       13.72
+      ]
+     }
+    }
+   },
+   "m-dropout": {
+    "konstan": {
+     "skor_interval": [
+      61.01,
+      [
+       52.53,
+       74.96
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      42.73,
+      [
+       38.07,
+       48.24
+      ]
+     ],
+     "cakupan_sama": 0.9531
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      61.39,
+      [
+       52.49,
+       72.53
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      43.75,
+      [
+       38.81,
+       47.9
+      ]
+     ],
+     "cakupan_sama": 0.9523,
+     "skor_interval-konstan": {
+      "T": 0.37,
+      "ci90": [
+       -4.45,
+       3.18
+      ],
+      "ci95": [
+       -5.34,
+       3.81
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.01,
+      "ci90": [
+       -1.68,
+       2.41
+      ],
+      "ci95": [
+       -2.15,
+       2.74
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      62.14,
+      [
+       52.8,
+       74.23
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      44.77,
+      [
+       39.52,
+       48.65
+      ]
+     ],
+     "cakupan_sama": 0.9531,
+     "skor_interval-konstan": {
+      "T": 1.13,
+      "ci90": [
+       -5.15,
+       4.82
+      ],
+      "ci95": [
+       -6.09,
+       5.93
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 2.04,
+      "ci90": [
+       -1.06,
+       3.67
+      ],
+      "ci95": [
+       -1.58,
+       4.06
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      59.46,
+      [
+       54.12,
+       69.24
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      46.62,
+      [
+       41.46,
+       51.62
+      ]
+     ],
+     "cakupan_sama": 0.9523,
+     "skor_interval-konstan": {
+      "T": -1.55,
+      "ci90": [
+       -7.65,
+       3.87
+      ],
+      "ci95": [
+       -9.16,
+       4.76
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 3.89,
+      "ci90": [
+       0.61,
+       6.23
+      ],
+      "ci95": [
+       -0.02,
+       6.77
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      77.92,
+      [
+       62.24,
+       94.04
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      51.4,
+      [
+       44.61,
+       56.45
+      ]
+     ],
+     "cakupan_sama": 0.9523,
+     "skor_interval-konstan": {
+      "T": 16.91,
+      "ci90": [
+       5.1,
+       23.66
+      ],
+      "ci95": [
+       3.61,
+       25.59
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 8.67,
+      "ci90": [
+       3.78,
+       11.37
+      ],
+      "ci95": [
+       3.07,
+       12.2
+      ]
+     }
+    }
+   },
+   "m-ensemble": {
+    "konstan": {
+     "skor_interval": [
+      58.99,
+      [
+       48.57,
+       74.78
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      38.98,
+      [
+       33.94,
+       44.06
+      ]
+     ],
+     "cakupan_sama": 0.9531
+    },
+    "ternormalisasi": {
+     "skor_interval": [
+      56.36,
+      [
+       47.77,
+       68.08
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      40.39,
+      [
+       34.67,
+       45.2
+      ]
+     ],
+     "cakupan_sama": 0.9507,
+     "skor_interval-konstan": {
+      "T": -2.63,
+      "ci90": [
+       -8.38,
+       2.13
+      ],
+      "ci95": [
+       -10.17,
+       3.44
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.41,
+      "ci90": [
+       -1.48,
+       3.68
+      ],
+      "ci95": [
+       -1.98,
+       4.3
+      ]
+     }
+    },
+    "pasangan_tetap": {
+     "skor_interval": [
+      58.53,
+      [
+       47.05,
+       73.55
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      40.96,
+      [
+       34.37,
+       45.39
+      ]
+     ],
+     "cakupan_sama": 0.9531,
+     "skor_interval-konstan": {
+      "T": -0.46,
+      "ci90": [
+       -8.34,
+       7.56
+      ],
+      "ci95": [
+       -9.86,
+       9.28
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 1.97,
+      "ci90": [
+       -2.12,
+       4.68
+      ],
+      "ci95": [
+       -2.94,
+       5.25
+      ]
+     }
+    },
+    "deviasi": {
+     "skor_interval": [
+      53.1,
+      [
+       47.89,
+       63.3
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      43.72,
+      [
+       37.95,
+       47.94
+      ]
+     ],
+     "cakupan_sama": 0.9507,
+     "skor_interval-konstan": {
+      "T": -5.89,
+      "ci90": [
+       -14.05,
+       2.43
+      ],
+      "ci95": [
+       -16.3,
+       3.65
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 4.74,
+      "ci90": [
+       0.47,
+       8.02
+      ],
+      "ci95": [
+       -0.22,
+       8.82
+      ]
+     }
+    },
+    "keparahan": {
+     "skor_interval": [
+      71.4,
+      [
+       55.35,
+       88.66
+      ]
+     ],
+     "lebar_cakupan_sama": [
+      44.32,
+      [
+       39.23,
+       51.92
+      ]
+     ],
+     "cakupan_sama": 0.9531,
+     "skor_interval-konstan": {
+      "T": 12.41,
+      "ci90": [
+       0.67,
+       21.21
+      ],
+      "ci95": [
+       -1.09,
+       23.91
+      ]
+     },
+     "lebar_cakupan_sama-konstan": {
+      "T": 5.34,
+      "ci90": [
+       2.48,
+       10.67
+      ],
+      "ci95": [
+       1.62,
+       11.53
+      ]
+     }
+    }
+   }
+  }
+ }
+}

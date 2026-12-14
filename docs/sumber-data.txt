@@ -1,0 +1,54 @@
+SUMBER DATA PROYEK ESTIMASI SUDUT COBB
+======================================
+Format kolom:  NAMA DATASET | URL | CATATAN
+Status diverifikasi pada 2026-09-07. Reproduksi: bash scripts/download_data.sh
+Tidak ada token/kredensial yang dibutuhkan untuk ketiga sumber utama.
+
+
+== SUMBER UTAMA (dipakai) ==
+
+AASCE MICCAI 2019 (mirror Kaggle) | https://www.kaggle.com/datasets/wahyurahmaniar/aasce-miccai-2019-x-ray-dataset | Sumber citra yang benar-benar dipakai. Unduhan anonim, tanpa token. Berisi 481 citra latih + train_txt/ (angles.csv, filenames.csv, landmarks.csv, landmarks.mat). Mirror tidak resmi, sudah divalidasi terhadap statistik dataset asli dan terhadap 481 nama berkas anotasi Zenodo (cocok 1:1). TIDAK berisi 128 citra uji resmi.
+
+Anotasi terkurasi Kordon dkk. (Zenodo) | https://doi.org/10.5281/zenodo.4413665 | Dataset ketiga. Perbaikan label noise anotasi asli AASCE. 5 berkas, kelima MD5 cocok dengan rekaman Zenodo. Berisi ann_train (481 XML) + ann_test (128 XML) + correction_train.csv (481 baris) + correction_test.csv (127 baris) + correction.xlsx. Format XML, satu berkas per citra, urutan titik kiri-atas, kanan-atas, kanan-bawah, kiri-bawah. PERHATIAN: urutan sudut BERBEDA dari landmarks.csv asli, lihat docs/landmark-format.md.
+
+Spinal-AI2024 | https://github.com/Ernestchenchen/Spinal-AI2024 | Dataset pelengkap, citra hasil bangkitan (sintetis). 5 subset x 4000 = 20.000 citra JPG, disimpan langsung di repo (bukan Git LFS), ~1,2 GB. Anotasi COCO JSON dalam dua arsip zip. Clone dengan --depth 1. TIDAK ADA berkas LICENSE di repo -- status hak pakai belum jelas (TODO).
+
+
+== SUMBER RESMI (tidak dapat dipakai) ==
+
+SpineWeb Dataset 16 (sumber asli AASCE) | http://spineweb.digitalimaginggroup.ca | OFFLINE. Domain gagal resolve DNS saat dicek 2026-09-07. Ini sumber resmi dataset AASCE; seluruh literatur merujuk ke sini. Karena mati, mirror Kaggle di atas yang dipakai.
+
+AASCE 2019 Grand Challenge | https://aasce19.grand-challenge.org | Halaman masih hidup, tetapi hanya mengarahkan unduhan ke SpineWeb yang sudah offline. Tidak menyediakan berkas sendiri. Tidak ada rute unduh yang berfungsi dari sini.
+
+
+== SUMBER PENDUKUNG (kode dan rujukan) ==
+
+Kode evaluasi sudut Cobb resmi | https://raw.githubusercontent.com/yijingru/Vertebra-Landmark-Detection/master/cobb_evaluate.py | Alih bahasa dari versi MATLAB panitia MICCAI (keterangan ada di kepala berkasnya). Menjadi acuan implementasi src/geometry/cobb.py. Dipakai untuk memvalidasi konversi landmark -> sudut.
+
+Daftar anomali data | docs/anomali-data.md | Path lengkap tiap berkas anomali: 11 citra selisih sudut, 3 citra GT mustahil, 3 citra vertebra <17, 1 citra tanpa GT, 1 XML tanpa penilaian kualitas.
+
+Daftar pustaka proyek | docs/references.bib | 27 entri, 23 ber-DOI dan seluruhnya sudah diverifikasi resolve. BibTeX diambil lewat content negotiation CrossRef, bukan diketik ulang.
+
+
+== CATATAN PENTING ==
+
+1. Split uji resmi (128 citra) TIDAK tersedia di mana pun. Anotasinya ada
+   (ann_test, 128 XML) tetapi citranya tidak. Konsekuensi: pakai Consistent
+   Split (431 latih / 50 uji) dari train set, dan JANGAN membandingkan angka
+   dengan paper yang memakai Official Split.
+
+2. correction_test.csv berisi 127 baris sedangkan ann_test berisi 128 XML.
+   TERTUTUP: selisihnya tepat 'sunhl-1th-28-Feb-2017-239 C AP.xml', yang punya
+   anotasi tetapi tanpa penilaian kualitas. Sebaran kualitas uji berjumlah 127.
+
+3. Cobb_spinal-AI2024-train_gt.txt berisi 15.999 baris, bukan 16.000. Satu-
+   satunya citra tanpa baris GT: Spinal-AI2024-subset3/008152.jpg. Total baris
+   GT latih+uji 19.999 untuk 20.000 citra; tidak ada baris yatim maupun nama
+   duplikat antar subset. Loader berbasis indeks akan menggeser SELURUH label
+   sesudahnya -- cocokkan berdasarkan nama berkas.
+
+4. Rekaman Zenodo punya metadata lisensi yang saling bertentangan: BibTeX
+   DataCite menyebut "Restricted Access", sedangkan API Zenodo menyebut
+   access_right "open" (TODO: konfirmasi ke penulis sebelum publikasi).
+
+5. Seluruh isi data/ tidak di-commit (lihat .gitignore). Ukuran total ~1,3 GB.

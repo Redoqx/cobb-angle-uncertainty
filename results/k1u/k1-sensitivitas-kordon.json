@@ -1,0 +1,591 @@
+{
+ "varian": {
+  "asli": {
+   "uji": {
+    "H1": {
+     "dasar": {
+      "T": 0.2942,
+      "simultan95": [
+       0.1941,
+       0.3944
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     },
+     "plafon": {
+      "T": 0.2726,
+      "simultan95": [
+       0.179,
+       0.3663
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     },
+     "p-resnet": {
+      "T": 0.3462,
+      "simultan95": [
+       0.235,
+       0.4575
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     },
+     "m-dropout": {
+      "T": 0.1809,
+      "simultan95": [
+       0.0778,
+       0.284
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     },
+     "m-ensemble": {
+      "T": 0.2793,
+      "simultan95": [
+       0.1768,
+       0.3818
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     }
+    },
+    "H2": {
+     "dasar": {
+      "T": 0.2077,
+      "simultan95": [
+       0.109,
+       0.3064
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     },
+     "plafon": {
+      "T": 0.2265,
+      "simultan95": [
+       0.1159,
+       0.3371
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     },
+     "p-resnet": {
+      "T": 0.2817,
+      "simultan95": [
+       0.1467,
+       0.4166
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     },
+     "m-dropout": {
+      "T": 0.1267,
+      "simultan95": [
+       0.0316,
+       0.2218
+      ],
+      "p": 0.0007498125468632841,
+      "p_holm25": 0.00825
+     },
+     "m-ensemble": {
+      "T": 0.1897,
+      "simultan95": [
+       0.0573,
+       0.3221
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     }
+    },
+    "H3": {
+     "dasar": {
+      "T": 0.3238,
+      "simultan95": [
+       0.2282,
+       0.4194
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     },
+     "plafon": {
+      "T": 0.26,
+      "simultan95": [
+       0.1581,
+       0.3618
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     },
+     "p-resnet": {
+      "T": 0.694,
+      "simultan95": [
+       0.6309,
+       0.7571
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     },
+     "m-dropout": {
+      "T": 0.0625,
+      "simultan95": [
+       -0.0485,
+       0.1735
+      ],
+      "p": 0.07948012996750813,
+      "p_holm25": 0.23844
+     },
+     "m-ensemble": {
+      "T": 0.4101,
+      "simultan95": [
+       0.3227,
+       0.4975
+      ],
+      "p": 0.00024993751562109475,
+      "p_holm25": 0.00625
+     }
+    },
+    "H4": {
+     "dasar": {
+      "T": 7.6845,
+      "simultan95": [
+       -1.4676,
+       16.8366
+      ],
+      "p": 0.02699325168707823,
+      "p_holm25": 0.12872
+     },
+     "plafon": {
+      "T": 4.5393,
+      "simultan95": [
+       -0.5406,
+       9.6191
+      ],
+      "p": 0.0049987503124218945,
+      "p_holm25": 0.03999
+     },
+     "p-resnet": {
+      "T": 7.6945,
+      "simultan95": [
+       0.0112,
+       15.3777
+      ],
+      "p": 0.015996000999750064,
+      "p_holm25": 0.09598
+     },
+     "m-dropout": {
+      "T": 1.2872,
+      "simultan95": [
+       -2.0456,
+       4.62
+      ],
+      "p": 0.11422144463884029,
+      "p_holm25": 0.23844
+     },
+     "m-ensemble": {
+      "T": 4.4426,
+      "simultan95": [
+       -3.9145,
+       12.7996
+      ],
+      "p": 0.08847788052986753,
+      "p_holm25": 0.23844
+     }
+    },
+    "H5": {
+     "dasar": {
+      "T": 0.1513,
+      "simultan95": [
+       0.0413,
+       0.2614
+      ],
+      "p": 0.0004998750312421895,
+      "p_holm25": 0.00625
+     },
+     "plafon": {
+      "T": 0.141,
+      "simultan95": [
+       0.0266,
+       0.2553
+      ],
+      "p": 0.0012496875781054736,
+      "p_holm25": 0.0125
+     },
+     "p-resnet": {
+      "T": 0.136,
+      "simultan95": [
+       0.0218,
+       0.2501
+      ],
+      "p": 0.0017495626093476631,
+      "p_holm25": 0.01575
+     },
+     "m-dropout": {
+      "T": 0.118,
+      "simultan95": [
+       -0.0017,
+       0.2378
+      ],
+      "p": 0.00899775056235941,
+      "p_holm25": 0.06298
+     },
+     "m-ensemble": {
+      "T": 0.1126,
+      "simultan95": [
+       -0.0226,
+       0.2477
+      ],
+      "p": 0.025743564108972758,
+      "p_holm25": 0.12872
+     }
+    }
+   },
+   "lolos": {
+    "H1": 5,
+    "H2": 5,
+    "H3": 4,
+    "H4": 1,
+    "H5": 3
+   },
+   "rincian": {
+    "dasar": {
+     "benchmark": 0.2368,
+     "galat_mc": 0.0019,
+     "rentang_tarikan": [
+      0.1559,
+      0.3234
+     ],
+     "rho_off": -0.0575,
+     "MAE": 7.824,
+     "cakupan90": {
+      "konstan": 0.9095,
+      "ternormalisasi": 0.9141,
+      "pasangan_tetap": 0.9128,
+      "deviasi": 0.9091,
+      "keparahan": 0.9145
+     },
+     "keparahan-konstan": [
+      4.52,
+      [
+       0.9,
+       8.78
+      ]
+     ],
+     "rho_off_simultan95": [
+      -0.1485,
+      0.0336
+     ],
+     "rho_off_ci95": [
+      -0.1242,
+      0.0202
+     ]
+    },
+    "plafon": {
+     "benchmark": 0.2244,
+     "galat_mc": 0.0026,
+     "rentang_tarikan": [
+      0.141,
+      0.3096
+     ],
+     "rho_off": -0.0482,
+     "MAE": 7.826,
+     "cakupan90": {
+      "konstan": 0.913,
+      "ternormalisasi": 0.913,
+      "pasangan_tetap": 0.9137,
+      "deviasi": 0.9081,
+      "keparahan": 0.9116
+     },
+     "keparahan-konstan": [
+      4.55,
+      [
+       1.09,
+       9.23
+      ]
+     ],
+     "rho_off_simultan95": [
+      -0.1348,
+      0.0384
+     ],
+     "rho_off_ci95": [
+      -0.1105,
+      0.0244
+     ]
+    },
+    "p-resnet": {
+     "benchmark": 0.2543,
+     "galat_mc": 0.0024,
+     "rentang_tarikan": [
+      0.1713,
+      0.3445
+     ],
+     "rho_off": -0.0919,
+     "MAE": 7.271,
+     "cakupan90": {
+      "konstan": 0.9102,
+      "ternormalisasi": 0.9214,
+      "pasangan_tetap": 0.9067,
+      "deviasi": 0.9249,
+      "keparahan": 0.9046
+     },
+     "keparahan-konstan": [
+      3.4,
+      [
+       -0.42,
+       9.53
+      ]
+     ],
+     "rho_off_simultan95": [
+      -0.1958,
+      0.0119
+     ],
+     "rho_off_ci95": [
+      -0.1702,
+      -0.0084
+     ]
+    },
+    "m-dropout": {
+     "benchmark": 0.1464,
+     "galat_mc": 0.0025,
+     "rentang_tarikan": [
+      0.0619,
+      0.2229
+     ],
+     "rho_off": -0.0345,
+     "MAE": 8.427,
+     "cakupan90": {
+      "konstan": 0.9095,
+      "ternormalisasi": 0.9032,
+      "pasangan_tetap": 0.9053,
+      "deviasi": 0.9018,
+      "keparahan": 0.8961
+     },
+     "keparahan-konstan": [
+      5.51,
+      [
+       1.78,
+       11.99
+      ]
+     ],
+     "rho_off_simultan95": [
+      -0.1358,
+      0.0669
+     ],
+     "rho_off_ci95": [
+      -0.116,
+      0.0457
+     ]
+    },
+    "m-ensemble": {
+     "benchmark": 0.2101,
+     "galat_mc": 0.0027,
+     "rentang_tarikan": [
+      0.1118,
+      0.2927
+     ],
+     "rho_off": -0.0692,
+     "MAE": 7.479,
+     "cakupan90": {
+      "konstan": 0.9088,
+      "ternormalisasi": 0.9179,
+      "pasangan_tetap": 0.9081,
+      "deviasi": 0.9088,
+      "keparahan": 0.9109
+     },
+     "keparahan-konstan": [
+      5.93,
+      [
+       1.53,
+       12.18
+      ]
+     ],
+     "rho_off_simultan95": [
+      -0.1688,
+      0.0304
+     ],
+     "rho_off_ci95": [
+      -0.1415,
+      0.0143
+     ]
+    }
+   },
+   "n_uji": 475,
+   "n_per_lipatan": [
+    94,
+    96,
+    93,
+    97,
+    95
+   ],
+   "n_kalibrasi": [
+    96,
+    93,
+    97,
+    95,
+    94
+   ],
+   "n_kelompok_uji": 218,
+   "R": 100,
+   "sekunder": {
+    "dasar": {
+     "donor": [
+      0.096,
+      [
+       0.0168,
+       0.1717
+      ]
+     ],
+     "donor-bebas": [
+      0.154,
+      [
+       0.0915,
+       0.2092
+      ]
+     ],
+     "bias_berat": -7.37,
+     "bias_ringan": 1.63,
+     "cakupan90_berat": {
+      "konstan": 0.808,
+      "ternormalisasi": 0.813,
+      "pasangan_tetap": 0.824,
+      "deviasi": 0.784,
+      "keparahan": 0.885
+     },
+     "cakupan90_ringan": {
+      "konstan": 0.986,
+      "ternormalisasi": 0.996,
+      "pasangan_tetap": 0.992,
+      "deviasi": 0.994,
+      "keparahan": 0.948
+     }
+    },
+    "plafon": {
+     "donor": [
+      0.118,
+      [
+       0.0421,
+       0.193
+      ]
+     ],
+     "donor-bebas": [
+      0.166,
+      [
+       0.1006,
+       0.2229
+      ]
+     ],
+     "bias_berat": -7.3,
+     "bias_ringan": 1.25,
+     "cakupan90_berat": {
+      "konstan": 0.808,
+      "ternormalisasi": 0.808,
+      "pasangan_tetap": 0.827,
+      "deviasi": 0.774,
+      "keparahan": 0.892
+     },
+     "cakupan90_ringan": {
+      "konstan": 0.99,
+      "ternormalisasi": 0.994,
+      "pasangan_tetap": 0.985,
+      "deviasi": 0.983,
+      "keparahan": 0.941
+     }
+    },
+    "p-resnet": {
+     "donor": [
+      0.093,
+      [
+       0.0056,
+       0.1777
+      ]
+     ],
+     "donor-bebas": [
+      0.185,
+      [
+       0.0719,
+       0.2986
+      ]
+     ],
+     "bias_berat": -6.88,
+     "bias_ringan": 1.14,
+     "cakupan90_berat": {
+      "konstan": 0.821,
+      "ternormalisasi": 0.8,
+      "pasangan_tetap": 0.84,
+      "deviasi": 0.797,
+      "keparahan": 0.89
+     },
+     "cakupan90_ringan": {
+      "konstan": 0.977,
+      "ternormalisasi": 0.998,
+      "pasangan_tetap": 0.971,
+      "deviasi": 0.998,
+      "keparahan": 0.925
+     }
+    },
+    "m-dropout": {
+     "donor": [
+      0.049,
+      [
+       -0.0329,
+       0.1297
+      ]
+     ],
+     "donor-bebas": [
+      0.084,
+      [
+       0.0011,
+       0.1607
+      ]
+     ],
+     "bias_berat": -9.94,
+     "bias_ringan": -0.41,
+     "cakupan90_berat": {
+      "konstan": 0.778,
+      "ternormalisasi": 0.772,
+      "pasangan_tetap": 0.783,
+      "deviasi": 0.734,
+      "keparahan": 0.852
+     },
+     "cakupan90_ringan": {
+      "konstan": 0.994,
+      "ternormalisasi": 0.996,
+      "pasangan_tetap": 0.996,
+      "deviasi": 0.996,
+      "keparahan": 0.943
+     }
+    },
+    "m-ensemble": {
+     "donor": [
+      0.009,
+      [
+       -0.0827,
+       0.0979
+      ]
+     ],
+     "donor-bebas": [
+      0.078,
+      [
+       -0.006,
+       0.1591
+      ]
+     ],
+     "bias_berat": -8.44,
+     "bias_ringan": -1.06,
+     "cakupan90_berat": {
+      "konstan": 0.804,
+      "ternormalisasi": 0.806,
+      "pasangan_tetap": 0.825,
+      "deviasi": 0.757,
+      "keparahan": 0.888
+     },
+     "cakupan90_ringan": {
+      "konstan": 0.99,
+      "ternormalisasi": 0.998,
+      "pasangan_tetap": 0.983,
+      "deviasi": 0.996,
+      "keparahan": 0.943
+     }
+    }
+   }
+  }
+ }
+}

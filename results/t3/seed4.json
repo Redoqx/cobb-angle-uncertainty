@@ -1,0 +1,20 @@
+{
+  "rugi": 0.0013272257149219513,
+  "mae_utama": 6.768572989058177,
+  "mae_atas": 7.2126397049488995,
+  "mae_bawah": 7.2259320219070275,
+  "mae_gabungan": 7.069048238638035,
+  "smape": 18.096029506994004,
+  "galat_landmark_px": 64.22756837449744,
+  "gagal": [],
+  "seed": 4,
+  "epoch_terbaik": 113,
+  "rugi_validasi_terbaik": 0.0018291273260150444,
+  "detik": 581.6916209999472,
+  "parameter": {
+    "backbone": 927008,
+    "leher": 73984,
+    "kepala": 417928,
+    "total": 1418920
+  }
+}

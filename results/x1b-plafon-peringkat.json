@@ -1,0 +1,855 @@
+{
+ "catatan": "eksploratif, dirancang sesudah X1 dilihat",
+ "lengan": {
+  "dasar": {
+   "uji": {
+    "plafon_kalibrasi_sempurna_sd_mc": {
+     "rerata": 0.3029,
+     "p2_5_p97_5": [
+      0.1818,
+      0.4097
+     ]
+    },
+    "plafon_kalibrasi_sempurna_sd_tetap_hat": {
+     "rerata": 0.2463,
+     "p2_5_p97_5": [
+      0.1295,
+      0.3657
+     ]
+    },
+    "cv_sd_mc": 0.304,
+    "rho_sd_mc_galat": {
+     "T": -0.0398,
+     "ci95": [
+      -0.2147,
+      0.1225
+     ]
+    },
+    "tetap": {
+     "rho_hat": {
+      "T": 0.0833,
+      "ci95": [
+       -0.1018,
+       0.2486
+      ]
+     },
+     "rho_oracle_8titik": {
+      "T": 0.1822,
+      "ci95": [
+       0.0221,
+       0.3327
+      ]
+     },
+     "plafon_oracle_8titik": {
+      "rerata": 0.4258,
+      "p2_5_p97_5": [
+       0.324,
+       0.5243
+      ]
+     }
+    },
+    "dekomposisi": {
+     "frac_pasangan_beda": 0.844,
+     "var_kemiringan": 86.078,
+     "var_pemilihan": 27.072,
+     "var_total_signed": 68.167,
+     "rerata_pemilihan": -5.617,
+     "rho_abs_kemiringan_galat": {
+      "T": 0.4268,
+      "ci95": [
+       0.2628,
+       0.5746
+      ]
+     },
+     "rho_abs_pemilihan_galat": {
+      "T": 0.0394,
+      "ci95": [
+       -0.0948,
+       0.1687
+      ]
+     },
+     "rho_sd_mc_abs_kemiringan": {
+      "T": 0.1673,
+      "ci95": [
+       -0.0095,
+       0.3186
+      ]
+     },
+     "rho_sd_mc_abs_pemilihan": {
+      "T": 0.1758,
+      "ci95": [
+       0.0166,
+       0.3232
+      ]
+     },
+     "selisih_acuan_hitung_vs_csv_median": 0.002,
+     "selisih_acuan_hitung_vs_csv_p95": 0.006
+    }
+   },
+   "gabung": {
+    "plafon_kalibrasi_sempurna_sd_mc": {
+     "rerata": 0.3021,
+     "p2_5_p97_5": [
+      0.2342,
+      0.3679
+     ]
+    },
+    "plafon_kalibrasi_sempurna_sd_tetap_hat": {
+     "rerata": 0.2338,
+     "p2_5_p97_5": [
+      0.1651,
+      0.3017
+     ]
+    },
+    "cv_sd_mc": 0.319,
+    "rho_sd_mc_galat": {
+     "T": -0.1035,
+     "ci95": [
+      -0.2019,
+      -0.0063
+     ]
+    },
+    "tetap": {
+     "rho_hat": {
+      "T": 0.15,
+      "ci95": [
+       0.0581,
+       0.2326
+      ]
+     },
+     "rho_oracle_8titik": {
+      "T": 0.2172,
+      "ci95": [
+       0.1156,
+       0.311
+      ]
+     },
+     "plafon_oracle_8titik": {
+      "rerata": 0.4228,
+      "p2_5_p97_5": [
+       0.3644,
+       0.4779
+      ]
+     }
+    },
+    "dekomposisi": {
+     "frac_pasangan_beda": 0.8667,
+     "var_kemiringan": 97.171,
+     "var_pemilihan": 33.119,
+     "var_total_signed": 74.513,
+     "rerata_pemilihan": -5.861,
+     "rho_abs_kemiringan_galat": {
+      "T": 0.4451,
+      "ci95": [
+       0.3552,
+       0.5244
+      ]
+     },
+     "rho_abs_pemilihan_galat": {
+      "T": 0.0358,
+      "ci95": [
+       -0.0477,
+       0.1191
+      ]
+     },
+     "rho_sd_mc_abs_kemiringan": {
+      "T": 0.1468,
+      "ci95": [
+       0.044,
+       0.2412
+      ]
+     },
+     "rho_sd_mc_abs_pemilihan": {
+      "T": 0.195,
+      "ci95": [
+       0.0864,
+       0.2901
+      ]
+     },
+     "selisih_acuan_hitung_vs_csv_median": 0.002,
+     "selisih_acuan_hitung_vs_csv_p95": 0.006
+    }
+   }
+  },
+  "plafon": {
+   "uji": {
+    "plafon_kalibrasi_sempurna_sd_mc": {
+     "rerata": 0.3322,
+     "p2_5_p97_5": [
+      0.2178,
+      0.4379
+     ]
+    },
+    "plafon_kalibrasi_sempurna_sd_tetap_hat": {
+     "rerata": 0.2513,
+     "p2_5_p97_5": [
+      0.1269,
+      0.3703
+     ]
+    },
+    "cv_sd_mc": 0.337,
+    "rho_sd_mc_galat": {
+     "T": -0.0215,
+     "ci95": [
+      -0.1715,
+      0.1176
+     ]
+    },
+    "tetap": {
+     "rho_hat": {
+      "T": 0.2157,
+      "ci95": [
+       0.0141,
+       0.4044
+      ]
+     },
+     "rho_oracle_8titik": {
+      "T": 0.2557,
+      "ci95": [
+       0.0689,
+       0.4255
+      ]
+     },
+     "plafon_oracle_8titik": {
+      "rerata": 0.4259,
+      "p2_5_p97_5": [
+       0.3242,
+       0.5241
+      ]
+     }
+    },
+    "dekomposisi": {
+     "frac_pasangan_beda": 0.884,
+     "var_kemiringan": 93.197,
+     "var_pemilihan": 32.552,
+     "var_total_signed": 75.567,
+     "rerata_pemilihan": -6.233,
+     "rho_abs_kemiringan_galat": {
+      "T": 0.3232,
+      "ci95": [
+       0.1298,
+       0.4885
+      ]
+     },
+     "rho_abs_pemilihan_galat": {
+      "T": -0.0259,
+      "ci95": [
+       -0.1817,
+       0.1233
+      ]
+     },
+     "rho_sd_mc_abs_kemiringan": {
+      "T": 0.1543,
+      "ci95": [
+       -0.0351,
+       0.341
+      ]
+     },
+     "rho_sd_mc_abs_pemilihan": {
+      "T": 0.0314,
+      "ci95": [
+       -0.1297,
+       0.1963
+      ]
+     },
+     "selisih_acuan_hitung_vs_csv_median": 0.002,
+     "selisih_acuan_hitung_vs_csv_p95": 0.006
+    }
+   },
+   "gabung": {
+    "plafon_kalibrasi_sempurna_sd_mc": {
+     "rerata": 0.3355,
+     "p2_5_p97_5": [
+      0.2705,
+      0.3978
+     ]
+    },
+    "plafon_kalibrasi_sempurna_sd_tetap_hat": {
+     "rerata": 0.2418,
+     "p2_5_p97_5": [
+      0.1747,
+      0.3064
+     ]
+    },
+    "cv_sd_mc": 0.368,
+    "rho_sd_mc_galat": {
+     "T": -0.054,
+     "ci95": [
+      -0.1461,
+      0.0381
+     ]
+    },
+    "tetap": {
+     "rho_hat": {
+      "T": 0.2177,
+      "ci95": [
+       0.1125,
+       0.3196
+      ]
+     },
+     "rho_oracle_8titik": {
+      "T": 0.2554,
+      "ci95": [
+       0.1543,
+       0.355
+      ]
+     },
+     "plafon_oracle_8titik": {
+      "rerata": 0.4196,
+      "p2_5_p97_5": [
+       0.3606,
+       0.4796
+      ]
+     }
+    },
+    "dekomposisi": {
+     "frac_pasangan_beda": 0.8453,
+     "var_kemiringan": 96.334,
+     "var_pemilihan": 39.008,
+     "var_total_signed": 75.58,
+     "rerata_pemilihan": -6.097,
+     "rho_abs_kemiringan_galat": {
+      "T": 0.4412,
+      "ci95": [
+       0.3546,
+       0.5192
+      ]
+     },
+     "rho_abs_pemilihan_galat": {
+      "T": 0.0198,
+      "ci95": [
+       -0.0701,
+       0.109
+      ]
+     },
+     "rho_sd_mc_abs_kemiringan": {
+      "T": 0.1609,
+      "ci95": [
+       0.0475,
+       0.2659
+      ]
+     },
+     "rho_sd_mc_abs_pemilihan": {
+      "T": 0.1491,
+      "ci95": [
+       0.0371,
+       0.2532
+      ]
+     },
+     "selisih_acuan_hitung_vs_csv_median": 0.002,
+     "selisih_acuan_hitung_vs_csv_p95": 0.006
+    }
+   }
+  },
+  "p-resnet": {
+   "uji": {
+    "plafon_kalibrasi_sempurna_sd_mc": {
+     "rerata": 0.3272,
+     "p2_5_p97_5": [
+      0.2191,
+      0.4286
+     ]
+    },
+    "plafon_kalibrasi_sempurna_sd_tetap_hat": {
+     "rerata": 0.2496,
+     "p2_5_p97_5": [
+      0.137,
+      0.3698
+     ]
+    },
+    "cv_sd_mc": 0.308,
+    "rho_sd_mc_galat": {
+     "T": -0.2162,
+     "ci95": [
+      -0.3761,
+      -0.0243
+     ]
+    },
+    "tetap": {
+     "rho_hat": {
+      "T": 0.23,
+      "ci95": [
+       0.0938,
+       0.3715
+      ]
+     },
+     "rho_oracle_8titik": {
+      "T": 0.1905,
+      "ci95": [
+       -0.0162,
+       0.388
+      ]
+     },
+     "plafon_oracle_8titik": {
+      "rerata": 0.4392,
+      "p2_5_p97_5": [
+       0.3387,
+       0.5424
+      ]
+     }
+    },
+    "dekomposisi": {
+     "frac_pasangan_beda": 0.872,
+     "var_kemiringan": 102.048,
+     "var_pemilihan": 32.86,
+     "var_total_signed": 61.763,
+     "rerata_pemilihan": -5.805,
+     "rho_abs_kemiringan_galat": {
+      "T": 0.3112,
+      "ci95": [
+       0.1259,
+       0.479
+      ]
+     },
+     "rho_abs_pemilihan_galat": {
+      "T": 0.0735,
+      "ci95": [
+       -0.0842,
+       0.2362
+      ]
+     },
+     "rho_sd_mc_abs_kemiringan": {
+      "T": -0.0017,
+      "ci95": [
+       -0.2182,
+       0.2205
+      ]
+     },
+     "rho_sd_mc_abs_pemilihan": {
+      "T": 0.1371,
+      "ci95": [
+       -0.0718,
+       0.3227
+      ]
+     },
+     "selisih_acuan_hitung_vs_csv_median": 0.002,
+     "selisih_acuan_hitung_vs_csv_p95": 0.006
+    }
+   },
+   "gabung": {
+    "plafon_kalibrasi_sempurna_sd_mc": {
+     "rerata": 0.3097,
+     "p2_5_p97_5": [
+      0.2431,
+      0.371
+     ]
+    },
+    "plafon_kalibrasi_sempurna_sd_tetap_hat": {
+     "rerata": 0.2279,
+     "p2_5_p97_5": [
+      0.1604,
+      0.2949
+     ]
+    },
+    "cv_sd_mc": 0.293,
+    "rho_sd_mc_galat": {
+     "T": -0.1857,
+     "ci95": [
+      -0.2803,
+      -0.0907
+     ]
+    },
+    "tetap": {
+     "rho_hat": {
+      "T": 0.2371,
+      "ci95": [
+       0.1403,
+       0.3281
+      ]
+     },
+     "rho_oracle_8titik": {
+      "T": 0.2362,
+      "ci95": [
+       0.1379,
+       0.3358
+      ]
+     },
+     "plafon_oracle_8titik": {
+      "rerata": 0.4218,
+      "p2_5_p97_5": [
+       0.3645,
+       0.483
+      ]
+     }
+    },
+    "dekomposisi": {
+     "frac_pasangan_beda": 0.8493,
+     "var_kemiringan": 91.256,
+     "var_pemilihan": 38.247,
+     "var_total_signed": 61.634,
+     "rerata_pemilihan": -5.577,
+     "rho_abs_kemiringan_galat": {
+      "T": 0.4316,
+      "ci95": [
+       0.3326,
+       0.5129
+      ]
+     },
+     "rho_abs_pemilihan_galat": {
+      "T": 0.0656,
+      "ci95": [
+       -0.0188,
+       0.1444
+      ]
+     },
+     "rho_sd_mc_abs_kemiringan": {
+      "T": 0.0216,
+      "ci95": [
+       -0.0878,
+       0.1288
+      ]
+     },
+     "rho_sd_mc_abs_pemilihan": {
+      "T": 0.1239,
+      "ci95": [
+       0.0173,
+       0.2354
+      ]
+     },
+     "selisih_acuan_hitung_vs_csv_median": 0.002,
+     "selisih_acuan_hitung_vs_csv_p95": 0.006
+    }
+   }
+  },
+  "m-dropout": {
+   "uji": {
+    "plafon_kalibrasi_sempurna_sd_mc": {
+     "rerata": 0.2331,
+     "p2_5_p97_5": [
+      0.1119,
+      0.3479
+     ]
+    },
+    "plafon_kalibrasi_sempurna_sd_tetap_hat": {
+     "rerata": 0.2626,
+     "p2_5_p97_5": [
+      0.1435,
+      0.3734
+     ]
+    },
+    "cv_sd_mc": 0.253,
+    "rho_sd_mc_galat": {
+     "T": -0.0341,
+     "ci95": [
+      -0.2095,
+      0.1627
+     ]
+    },
+    "tetap": {
+     "rho_hat": {
+      "T": 0.085,
+      "ci95": [
+       -0.1016,
+       0.2706
+      ]
+     },
+     "rho_oracle_8titik": {
+      "T": 0.208,
+      "ci95": [
+       0.0353,
+       0.3709
+      ]
+     },
+     "plafon_oracle_8titik": {
+      "rerata": 0.4253,
+      "p2_5_p97_5": [
+       0.3232,
+       0.5229
+      ]
+     }
+    },
+    "dekomposisi": {
+     "frac_pasangan_beda": 0.848,
+     "var_kemiringan": 96.256,
+     "var_pemilihan": 28.214,
+     "var_total_signed": 85.103,
+     "rerata_pemilihan": -5.613,
+     "rho_abs_kemiringan_galat": {
+      "T": 0.4196,
+      "ci95": [
+       0.253,
+       0.5811
+      ]
+     },
+     "rho_abs_pemilihan_galat": {
+      "T": -0.0243,
+      "ci95": [
+       -0.1813,
+       0.1444
+      ]
+     },
+     "rho_sd_mc_abs_kemiringan": {
+      "T": 0.1033,
+      "ci95": [
+       -0.0809,
+       0.2819
+      ]
+     },
+     "rho_sd_mc_abs_pemilihan": {
+      "T": 0.1463,
+      "ci95": [
+       -0.0131,
+       0.307
+      ]
+     },
+     "selisih_acuan_hitung_vs_csv_median": 0.002,
+     "selisih_acuan_hitung_vs_csv_p95": 0.006
+    }
+   },
+   "gabung": {
+    "plafon_kalibrasi_sempurna_sd_mc": {
+     "rerata": 0.2029,
+     "p2_5_p97_5": [
+      0.1338,
+      0.2726
+     ]
+    },
+    "plafon_kalibrasi_sempurna_sd_tetap_hat": {
+     "rerata": 0.228,
+     "p2_5_p97_5": [
+      0.1632,
+      0.2948
+     ]
+    },
+    "cv_sd_mc": 0.215,
+    "rho_sd_mc_galat": {
+     "T": -0.0184,
+     "ci95": [
+      -0.1288,
+      0.0828
+     ]
+    },
+    "tetap": {
+     "rho_hat": {
+      "T": 0.1452,
+      "ci95": [
+       0.0394,
+       0.2441
+      ]
+     },
+     "rho_oracle_8titik": {
+      "T": 0.2097,
+      "ci95": [
+       0.1045,
+       0.3099
+      ]
+     },
+     "plafon_oracle_8titik": {
+      "rerata": 0.4133,
+      "p2_5_p97_5": [
+       0.3556,
+       0.4738
+      ]
+     }
+    },
+    "dekomposisi": {
+     "frac_pasangan_beda": 0.8547,
+     "var_kemiringan": 100.997,
+     "var_pemilihan": 34.479,
+     "var_total_signed": 83.306,
+     "rerata_pemilihan": -5.655,
+     "rho_abs_kemiringan_galat": {
+      "T": 0.4972,
+      "ci95": [
+       0.3985,
+       0.5802
+      ]
+     },
+     "rho_abs_pemilihan_galat": {
+      "T": 0.0474,
+      "ci95": [
+       -0.0566,
+       0.1492
+      ]
+     },
+     "rho_sd_mc_abs_kemiringan": {
+      "T": 0.1646,
+      "ci95": [
+       0.0561,
+       0.265
+      ]
+     },
+     "rho_sd_mc_abs_pemilihan": {
+      "T": 0.1844,
+      "ci95": [
+       0.084,
+       0.2825
+      ]
+     },
+     "selisih_acuan_hitung_vs_csv_median": 0.002,
+     "selisih_acuan_hitung_vs_csv_p95": 0.006
+    }
+   }
+  },
+  "m-ensemble": {
+   "uji": {
+    "plafon_kalibrasi_sempurna_sd_mc": {
+     "rerata": 0.2751,
+     "p2_5_p97_5": [
+      0.1574,
+      0.389
+     ]
+    },
+    "plafon_kalibrasi_sempurna_sd_tetap_hat": {
+     "rerata": 0.2419,
+     "p2_5_p97_5": [
+      0.1229,
+      0.3606
+     ]
+    },
+    "cv_sd_mc": 0.254,
+    "rho_sd_mc_galat": {
+     "T": -0.219,
+     "ci95": [
+      -0.4888,
+      0.0735
+     ]
+    },
+    "tetap": {
+     "rho_hat": {
+      "T": 0.0031,
+      "ci95": [
+       -0.2628,
+       0.2788
+      ]
+     },
+     "rho_oracle_8titik": {
+      "T": 0.1152,
+      "ci95": [
+       -0.1716,
+       0.3858
+      ]
+     },
+     "plafon_oracle_8titik": {
+      "rerata": 0.4643,
+      "p2_5_p97_5": [
+       0.367,
+       0.5606
+      ]
+     }
+    },
+    "dekomposisi": {
+     "frac_pasangan_beda": 0.8,
+     "var_kemiringan": 72.066,
+     "var_pemilihan": 14.042,
+     "var_total_signed": 55.93,
+     "rerata_pemilihan": -3.896,
+     "rho_abs_kemiringan_galat": {
+      "T": 0.4423,
+      "ci95": [
+       0.1407,
+       0.6792
+      ]
+     },
+     "rho_abs_pemilihan_galat": {
+      "T": -0.0722,
+      "ci95": [
+       -0.351,
+       0.2049
+      ]
+     },
+     "rho_sd_mc_abs_kemiringan": {
+      "T": 0.0148,
+      "ci95": [
+       -0.268,
+       0.2811
+      ]
+     },
+     "rho_sd_mc_abs_pemilihan": {
+      "T": 0.1351,
+      "ci95": [
+       -0.1201,
+       0.373
+      ]
+     },
+     "selisih_acuan_hitung_vs_csv_median": 0.002,
+     "selisih_acuan_hitung_vs_csv_p95": 0.006
+    }
+   },
+   "gabung": {
+    "plafon_kalibrasi_sempurna_sd_mc": {
+     "rerata": 0.2551,
+     "p2_5_p97_5": [
+      0.1883,
+      0.3181
+     ]
+    },
+    "plafon_kalibrasi_sempurna_sd_tetap_hat": {
+     "rerata": 0.2278,
+     "p2_5_p97_5": [
+      0.1622,
+      0.2955
+     ]
+    },
+    "cv_sd_mc": 0.234,
+    "rho_sd_mc_galat": {
+     "T": -0.2522,
+     "ci95": [
+      -0.3907,
+      -0.0986
+     ]
+    },
+    "tetap": {
+     "rho_hat": {
+      "T": 0.0821,
+      "ci95": [
+       -0.0769,
+       0.2444
+      ]
+     },
+     "rho_oracle_8titik": {
+      "T": 0.1908,
+      "ci95": [
+       0.0321,
+       0.3435
+      ]
+     },
+     "plafon_oracle_8titik": {
+      "rerata": 0.4473,
+      "p2_5_p97_5": [
+       0.3897,
+       0.5016
+      ]
+     }
+    },
+    "dekomposisi": {
+     "frac_pasangan_beda": 0.8067,
+     "var_kemiringan": 85.771,
+     "var_pemilihan": 28.951,
+     "var_total_signed": 57.272,
+     "rerata_pemilihan": -4.41,
+     "rho_abs_kemiringan_galat": {
+      "T": 0.5608,
+      "ci95": [
+       0.4197,
+       0.6772
+      ]
+     },
+     "rho_abs_pemilihan_galat": {
+      "T": 0.0118,
+      "ci95": [
+       -0.1481,
+       0.1766
+      ]
+     },
+     "rho_sd_mc_abs_kemiringan": {
+      "T": -0.0978,
+      "ci95": [
+       -0.2495,
+       0.0573
+      ]
+     },
+     "rho_sd_mc_abs_pemilihan": {
+      "T": 0.1882,
+      "ci95": [
+       0.0339,
+       0.3306
+      ]
+     },
+     "selisih_acuan_hitung_vs_csv_median": 0.002,
+     "selisih_acuan_hitung_vs_csv_p95": 0.006
+    }
+   }
+  }
+ }
+}

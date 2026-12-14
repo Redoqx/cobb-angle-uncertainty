@@ -1,0 +1,22 @@
+parameter: backbone 927,008 | leher 73,984 | kepala 417,928 | TOTAL 1,418,920
+latih 298 | validasi 33 | uji 50 | perangkat cuda
+epoch   0  latih 0.008847  validasi 0.005343  terbaik 0.005343 (ep 0)
+epoch  10  latih 0.001170  validasi 0.003283  terbaik 0.002952 (ep 7)
+epoch  20  latih 0.000803  validasi 0.002115  terbaik 0.001862 (ep 19)
+epoch  30  latih 0.000446  validasi 0.001962  terbaik 0.001862 (ep 19)
+epoch  40  latih 0.000342  validasi 0.001737  terbaik 0.001737 (ep 40)
+epoch  50  latih 0.000280  validasi 0.001945  terbaik 0.001713 (ep 46)
+epoch  60  latih 0.000352  validasi 0.001862  terbaik 0.001681 (ep 55)
+epoch  70  latih 0.000231  validasi 0.001967  terbaik 0.001681 (ep 55)
+epoch  80  latih 0.000231  validasi 0.001704  terbaik 0.001681 (ep 55)
+epoch  90  latih 0.000186  validasi 0.001797  terbaik 0.001681 (ep 55)
+berhenti dini pada epoch 95 (terbaik 55)
+
+  galat_landmark_px    63.4955
+  mae_utama            8.4607
+  mae_atas             7.7051
+  mae_bawah            6.4924
+  mae_gabungan         7.5527
+  smape                19.9885
+
+tersimpan: C:\Users\ridho\project\skoliosis\results\t3\seed3.json

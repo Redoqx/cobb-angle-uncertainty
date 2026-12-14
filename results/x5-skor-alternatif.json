@@ -1,0 +1,2384 @@
+{
+ "lengan": {
+  "dasar": {
+   "peringkat": {
+    "uji": {
+     "sd_mc": {
+      "T": -0.0398,
+      "ci95": [
+       -0.2147,
+       0.1225
+      ],
+      "plafon": 0.3072
+     },
+     "sd_tetap": {
+      "T": -0.0402,
+      "ci95": [
+       -0.1997,
+       0.1083
+      ],
+      "plafon": 0.3086
+     },
+     "sd_identitas": {
+      "T": -0.0749,
+      "ci95": [
+       -0.2495,
+       0.0903
+      ],
+      "plafon": 0.3009
+     },
+     "keparahan": {
+      "T": 0.0798,
+      "ci95": [
+       -0.1152,
+       0.2634
+      ],
+      "plafon": 0.3667
+     },
+     "keparahan_off5": {
+      "T": 0.0798,
+      "ci95": [
+       -0.1152,
+       0.2634
+      ],
+      "plafon": 0.4059
+     },
+     "keparahan_off20": {
+      "T": 0.0798,
+      "ci95": [
+       -0.1152,
+       0.2634
+      ],
+      "plafon": 0.3038
+     }
+    },
+    "gabung": {
+     "sd_mc": {
+      "T": -0.1035,
+      "ci95": [
+       -0.2019,
+       -0.0063
+      ],
+      "plafon": 0.3042
+     },
+     "sd_tetap": {
+      "T": -0.0576,
+      "ci95": [
+       -0.1446,
+       0.028
+      ],
+      "plafon": 0.2842
+     },
+     "sd_identitas": {
+      "T": -0.0923,
+      "ci95": [
+       -0.1856,
+       -0.0021
+      ],
+      "plafon": 0.2901
+     },
+     "keparahan": {
+      "T": 0.1154,
+      "ci95": [
+       0.0045,
+       0.2208
+      ],
+      "plafon": 0.3815
+     },
+     "keparahan_off5": {
+      "T": 0.1154,
+      "ci95": [
+       0.0045,
+       0.2208
+      ],
+      "plafon": 0.4258
+     },
+     "keparahan_off20": {
+      "T": 0.1154,
+      "ci95": [
+       0.0045,
+       0.2208
+      ],
+      "plafon": 0.3165
+     }
+    }
+   },
+   "conformal": {
+    "0.1": {
+     "konstan": {
+      "picp": 0.924,
+      "mpiw": 31.259,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 31.26
+       },
+       "sedang": {
+        "picp": 0.965,
+        "mpiw": 31.26
+       },
+       "berat": {
+        "picp": 0.8,
+        "mpiw": 31.26
+       }
+      }
+     },
+     "sd_mc": {
+      "picp": 0.932,
+      "mpiw": 41.163,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 46.95
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 42.49
+       },
+       "berat": {
+        "picp": 0.8,
+        "mpiw": 33.6
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 9.904,
+       "ci95_uji": [
+        6.81,
+        12.965
+       ],
+       "ci95_ganda": [
+        3.32,
+        16.857
+       ],
+       "P_lebih_lebar": 1.0
+      }
+     },
+     "sd_tetap": {
+      "picp": 0.932,
+      "mpiw": 51.104,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 46.43
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 71.37
+       },
+       "berat": {
+        "picp": 0.85,
+        "mpiw": 34.54
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 19.844,
+       "ci95_uji": [
+        5.644,
+        45.637
+       ],
+       "ci95_ganda": [
+        4.292,
+        46.011
+       ],
+       "P_lebih_lebar": 1.0
+      }
+     },
+     "sd_identitas": {
+      "picp": 0.936,
+      "mpiw": 46.775,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 44.86
+       },
+       "sedang": {
+        "picp": 0.965,
+        "mpiw": 61.25
+       },
+       "berat": {
+        "picp": 0.838,
+        "mpiw": 33.43
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 15.516,
+       "ci95_uji": [
+        5.285,
+        33.581
+       ]
+      }
+     },
+     "keparahan": {
+      "picp": 0.948,
+      "mpiw": 35.068,
+      "tertil": {
+       "ringan": {
+        "picp": 0.976,
+        "mpiw": 23.26
+       },
+       "sedang": {
+        "picp": 0.976,
+        "mpiw": 34.77
+       },
+       "berat": {
+        "picp": 0.887,
+        "mpiw": 47.94
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 3.809,
+       "ci95_uji": [
+        0.592,
+        7.513
+       ],
+       "ci95_ganda": [
+        -1.807,
+        11.46
+       ],
+       "P_lebih_lebar": 0.918
+      }
+     },
+     "keparahan_off5": {
+      "picp": 0.936,
+      "mpiw": 36.093,
+      "tertil": {
+       "ringan": {
+        "picp": 0.965,
+        "mpiw": 22.39
+       },
+       "sedang": {
+        "picp": 0.953,
+        "mpiw": 35.72
+       },
+       "berat": {
+        "picp": 0.887,
+        "mpiw": 51.05
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 4.833,
+       "ci95_uji": [
+        1.098,
+        9.127
+       ]
+      }
+     },
+     "keparahan_off20": {
+      "picp": 0.952,
+      "mpiw": 33.587,
+      "tertil": {
+       "ringan": {
+        "picp": 0.988,
+        "mpiw": 24.35
+       },
+       "sedang": {
+        "picp": 0.976,
+        "mpiw": 33.39
+       },
+       "berat": {
+        "picp": 0.887,
+        "mpiw": 43.62
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 2.328,
+       "ci95_uji": [
+        -0.184,
+        5.225
+       ]
+      }
+     }
+    },
+    "0.05": {
+     "konstan": {
+      "picp": 0.964,
+      "mpiw": 39.236,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 39.24
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 39.24
+       },
+       "berat": {
+        "picp": 0.887,
+        "mpiw": 39.24
+       }
+      }
+     },
+     "sd_mc": {
+      "picp": 0.964,
+      "mpiw": 53.98,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 61.71
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 55.7
+       },
+       "berat": {
+        "picp": 0.887,
+        "mpiw": 43.94
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 14.744,
+       "ci95_uji": [
+        10.646,
+        18.751
+       ],
+       "ci95_ganda": [
+        7.725,
+        25.731
+       ],
+       "P_lebih_lebar": 1.0
+      }
+     },
+     "sd_tetap": {
+      "picp": 0.96,
+      "mpiw": 63.333,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 56.93
+       },
+       "sedang": {
+        "picp": 0.976,
+        "mpiw": 89.34
+       },
+       "berat": {
+        "picp": 0.9,
+        "mpiw": 42.51
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 24.097,
+       "ci95_uji": [
+        6.236,
+        56.748
+       ],
+       "ci95_ganda": [
+        5.05,
+        62.804
+       ],
+       "P_lebih_lebar": 0.998
+      }
+     },
+     "sd_identitas": {
+      "picp": 0.968,
+      "mpiw": 63.716,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 60.37
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 84.7
+       },
+       "berat": {
+        "picp": 0.9,
+        "mpiw": 44.97
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 24.48,
+       "ci95_uji": [
+        9.995,
+        50.116
+       ]
+      }
+     },
+     "keparahan": {
+      "picp": 0.964,
+      "mpiw": 48.041,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 31.84
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 47.66
+       },
+       "berat": {
+        "picp": 0.9,
+        "mpiw": 65.66
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 8.805,
+       "ci95_uji": [
+        4.42,
+        13.9
+       ],
+       "ci95_ganda": [
+        -3.852,
+        24.698
+       ],
+       "P_lebih_lebar": 0.895
+      }
+     },
+     "keparahan_off5": {
+      "picp": 0.968,
+      "mpiw": 51.068,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 31.65
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 50.59
+       },
+       "berat": {
+        "picp": 0.912,
+        "mpiw": 72.2
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 11.832,
+       "ci95_uji": [
+        6.578,
+        17.946
+       ]
+      }
+     },
+     "keparahan_off20": {
+      "picp": 0.968,
+      "mpiw": 47.186,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 34.18
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 46.93
+       },
+       "berat": {
+        "picp": 0.912,
+        "mpiw": 61.28
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 7.949,
+       "ci95_uji": [
+        4.425,
+        12.002
+       ]
+      }
+     }
+    }
+   }
+  },
+  "plafon": {
+   "peringkat": {
+    "uji": {
+     "sd_mc": {
+      "T": -0.0215,
+      "ci95": [
+       -0.1715,
+       0.1176
+      ],
+      "plafon": 0.3335
+     },
+     "sd_tetap": {
+      "T": 0.0218,
+      "ci95": [
+       -0.1275,
+       0.1682
+      ],
+      "plafon": 0.2985
+     },
+     "sd_identitas": {
+      "T": 0.0032,
+      "ci95": [
+       -0.1519,
+       0.1557
+      ],
+      "plafon": 0.3067
+     },
+     "keparahan": {
+      "T": 0.0628,
+      "ci95": [
+       -0.1044,
+       0.2344
+      ],
+      "plafon": 0.3574
+     },
+     "keparahan_off5": {
+      "T": 0.0628,
+      "ci95": [
+       -0.1044,
+       0.2344
+      ],
+      "plafon": 0.3972
+     },
+     "keparahan_off20": {
+      "T": 0.0628,
+      "ci95": [
+       -0.1044,
+       0.2344
+      ],
+      "plafon": 0.2966
+     }
+    },
+    "gabung": {
+     "sd_mc": {
+      "T": -0.054,
+      "ci95": [
+       -0.1461,
+       0.0381
+      ],
+      "plafon": 0.3353
+     },
+     "sd_tetap": {
+      "T": 0.0064,
+      "ci95": [
+       -0.0777,
+       0.089
+      ],
+      "plafon": 0.2783
+     },
+     "sd_identitas": {
+      "T": -0.0294,
+      "ci95": [
+       -0.1141,
+       0.0555
+      ],
+      "plafon": 0.3089
+     },
+     "keparahan": {
+      "T": 0.1553,
+      "ci95": [
+       0.0448,
+       0.2536
+      ],
+      "plafon": 0.3785
+     },
+     "keparahan_off5": {
+      "T": 0.1553,
+      "ci95": [
+       0.0448,
+       0.2536
+      ],
+      "plafon": 0.4192
+     },
+     "keparahan_off20": {
+      "T": 0.1553,
+      "ci95": [
+       0.0448,
+       0.2536
+      ],
+      "plafon": 0.3141
+     }
+    }
+   },
+   "conformal": {
+    "0.1": {
+     "konstan": {
+      "picp": 0.904,
+      "mpiw": 29.841,
+      "tertil": {
+       "ringan": {
+        "picp": 0.976,
+        "mpiw": 29.84
+       },
+       "sedang": {
+        "picp": 0.929,
+        "mpiw": 29.84
+       },
+       "berat": {
+        "picp": 0.8,
+        "mpiw": 29.84
+       }
+      }
+     },
+     "sd_mc": {
+      "picp": 0.928,
+      "mpiw": 38.977,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 44.57
+       },
+       "sedang": {
+        "picp": 0.953,
+        "mpiw": 40.03
+       },
+       "berat": {
+        "picp": 0.825,
+        "mpiw": 31.92
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 9.136,
+       "ci95_uji": [
+        5.909,
+        12.441
+       ],
+       "ci95_ganda": [
+        2.785,
+        14.42
+       ],
+       "P_lebih_lebar": 0.999
+      }
+     },
+     "sd_tetap": {
+      "picp": 0.92,
+      "mpiw": 37.098,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 42.11
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 36.86
+       },
+       "berat": {
+        "picp": 0.812,
+        "mpiw": 32.02
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 7.257,
+       "ci95_uji": [
+        4.098,
+        10.616
+       ],
+       "ci95_ganda": [
+        2.608,
+        12.053
+       ],
+       "P_lebih_lebar": 1.0
+      }
+     },
+     "sd_identitas": {
+      "picp": 0.92,
+      "mpiw": 37.435,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 42.09
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 38.27
+       },
+       "berat": {
+        "picp": 0.812,
+        "mpiw": 31.6
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 7.594,
+       "ci95_uji": [
+        4.549,
+        10.773
+       ]
+      }
+     },
+     "keparahan": {
+      "picp": 0.892,
+      "mpiw": 31.289,
+      "tertil": {
+       "ringan": {
+        "picp": 0.918,
+        "mpiw": 20.84
+       },
+       "sedang": {
+        "picp": 0.918,
+        "mpiw": 31.2
+       },
+       "berat": {
+        "picp": 0.838,
+        "mpiw": 42.48
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 1.449,
+       "ci95_uji": [
+        -1.368,
+        4.726
+       ],
+       "ci95_ganda": [
+        -3.766,
+        8.898
+       ],
+       "P_lebih_lebar": 0.711
+      }
+     },
+     "keparahan_off5": {
+      "picp": 0.884,
+      "mpiw": 33.268,
+      "tertil": {
+       "ringan": {
+        "picp": 0.882,
+        "mpiw": 20.81
+       },
+       "sedang": {
+        "picp": 0.929,
+        "mpiw": 33.18
+       },
+       "berat": {
+        "picp": 0.838,
+        "mpiw": 46.61
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 3.428,
+       "ci95_uji": [
+        0.08,
+        7.343
+       ]
+      }
+     },
+     "keparahan_off20": {
+      "picp": 0.884,
+      "mpiw": 29.105,
+      "tertil": {
+       "ringan": {
+        "picp": 0.941,
+        "mpiw": 21.14
+       },
+       "sedang": {
+        "picp": 0.882,
+        "mpiw": 29.05
+       },
+       "berat": {
+        "picp": 0.825,
+        "mpiw": 37.63
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": -0.735,
+       "ci95_uji": [
+        -2.887,
+        1.764
+       ]
+      }
+     }
+    },
+    "0.05": {
+     "konstan": {
+      "picp": 0.952,
+      "mpiw": 37.514,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 37.51
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 37.51
+       },
+       "berat": {
+        "picp": 0.863,
+        "mpiw": 37.51
+       }
+      }
+     },
+     "sd_mc": {
+      "picp": 0.964,
+      "mpiw": 55.222,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 63.07
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 56.78
+       },
+       "berat": {
+        "picp": 0.9,
+        "mpiw": 45.22
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 17.708,
+       "ci95_uji": [
+        13.121,
+        22.376
+       ],
+       "ci95_ganda": [
+        6.158,
+        24.15
+       ],
+       "P_lebih_lebar": 1.0
+      }
+     },
+     "sd_tetap": {
+      "picp": 0.96,
+      "mpiw": 47.684,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 53.93
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 47.47
+       },
+       "berat": {
+        "picp": 0.887,
+        "mpiw": 41.27
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 10.17,
+       "ci95_uji": [
+        6.117,
+        14.416
+       ],
+       "ci95_ganda": [
+        3.296,
+        15.66
+       ],
+       "P_lebih_lebar": 0.998
+      }
+     },
+     "sd_identitas": {
+      "picp": 0.964,
+      "mpiw": 51.844,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 58.08
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 53.23
+       },
+       "berat": {
+        "picp": 0.9,
+        "mpiw": 43.75
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 14.33,
+       "ci95_uji": [
+        10.033,
+        18.863
+       ]
+      }
+     },
+     "keparahan": {
+      "picp": 0.96,
+      "mpiw": 47.273,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 31.36
+       },
+       "sedang": {
+        "picp": 0.965,
+        "mpiw": 47.2
+       },
+       "berat": {
+        "picp": 0.912,
+        "mpiw": 64.25
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 9.759,
+       "ci95_uji": [
+        5.516,
+        14.706
+       ],
+       "ci95_ganda": [
+        -2.969,
+        18.917
+       ],
+       "P_lebih_lebar": 0.909
+      }
+     },
+     "keparahan_off5": {
+      "picp": 0.952,
+      "mpiw": 47.125,
+      "tertil": {
+       "ringan": {
+        "picp": 0.976,
+        "mpiw": 29.32
+       },
+       "sedang": {
+        "picp": 0.965,
+        "mpiw": 47.02
+       },
+       "berat": {
+        "picp": 0.912,
+        "mpiw": 66.16
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 9.611,
+       "ci95_uji": [
+        4.855,
+        15.152
+       ]
+      }
+     },
+     "keparahan_off20": {
+      "picp": 0.96,
+      "mpiw": 46.073,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 33.38
+       },
+       "sedang": {
+        "picp": 0.976,
+        "mpiw": 46.03
+       },
+       "berat": {
+        "picp": 0.9,
+        "mpiw": 59.61
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 8.559,
+       "ci95_uji": [
+        5.169,
+        12.501
+       ]
+      }
+     }
+    }
+   }
+  },
+  "p-resnet": {
+   "peringkat": {
+    "uji": {
+     "sd_mc": {
+      "T": -0.2162,
+      "ci95": [
+       -0.3761,
+       -0.0243
+      ],
+      "plafon": 0.3275
+     },
+     "sd_tetap": {
+      "T": -0.0364,
+      "ci95": [
+       -0.2031,
+       0.1335
+      ],
+      "plafon": 0.3009
+     },
+     "sd_identitas": {
+      "T": -0.1675,
+      "ci95": [
+       -0.3359,
+       0.0221
+      ],
+      "plafon": 0.2808
+     },
+     "keparahan": {
+      "T": 0.0706,
+      "ci95": [
+       -0.1243,
+       0.244
+      ],
+      "plafon": 0.4005
+     },
+     "keparahan_off5": {
+      "T": 0.0706,
+      "ci95": [
+       -0.1243,
+       0.244
+      ],
+      "plafon": 0.4454
+     },
+     "keparahan_off20": {
+      "T": 0.0706,
+      "ci95": [
+       -0.1243,
+       0.244
+      ],
+      "plafon": 0.329
+     }
+    },
+    "gabung": {
+     "sd_mc": {
+      "T": -0.1857,
+      "ci95": [
+       -0.2803,
+       -0.0907
+      ],
+      "plafon": 0.309
+     },
+     "sd_tetap": {
+      "T": 0.0448,
+      "ci95": [
+       -0.0579,
+       0.1436
+      ],
+      "plafon": 0.2685
+     },
+     "sd_identitas": {
+      "T": -0.0857,
+      "ci95": [
+       -0.1861,
+       0.0116
+      ],
+      "plafon": 0.2676
+     },
+     "keparahan": {
+      "T": 0.1371,
+      "ci95": [
+       0.0228,
+       0.2456
+      ],
+      "plafon": 0.3923
+     },
+     "keparahan_off5": {
+      "T": 0.1371,
+      "ci95": [
+       0.0228,
+       0.2456
+      ],
+      "plafon": 0.4374
+     },
+     "keparahan_off20": {
+      "T": 0.1371,
+      "ci95": [
+       0.0228,
+       0.2456
+      ],
+      "plafon": 0.3248
+     }
+    }
+   },
+   "conformal": {
+    "0.1": {
+     "konstan": {
+      "picp": 0.92,
+      "mpiw": 27.876,
+      "tertil": {
+       "ringan": {
+        "picp": 0.965,
+        "mpiw": 27.88
+       },
+       "sedang": {
+        "picp": 0.965,
+        "mpiw": 27.88
+       },
+       "berat": {
+        "picp": 0.825,
+        "mpiw": 27.88
+       }
+      }
+     },
+     "sd_mc": {
+      "picp": 0.916,
+      "mpiw": 36.188,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 43.74
+       },
+       "sedang": {
+        "picp": 0.976,
+        "mpiw": 37.44
+       },
+       "berat": {
+        "picp": 0.762,
+        "mpiw": 26.84
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 8.313,
+       "ci95_uji": [
+        5.268,
+        11.113
+       ],
+       "ci95_ganda": [
+        3.066,
+        14.077
+       ],
+       "P_lebih_lebar": 0.999
+      }
+     },
+     "sd_tetap": {
+      "picp": 0.928,
+      "mpiw": 35.201,
+      "tertil": {
+       "ringan": {
+        "picp": 0.976,
+        "mpiw": 42.95
+       },
+       "sedang": {
+        "picp": 0.953,
+        "mpiw": 31.13
+       },
+       "berat": {
+        "picp": 0.85,
+        "mpiw": 31.29
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 7.325,
+       "ci95_uji": [
+        2.768,
+        13.652
+       ],
+       "ci95_ganda": [
+        0.061,
+        13.639
+       ],
+       "P_lebih_lebar": 0.976
+      }
+     },
+     "sd_identitas": {
+      "picp": 0.94,
+      "mpiw": 34.879,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 41.79
+       },
+       "sedang": {
+        "picp": 0.965,
+        "mpiw": 33.21
+       },
+       "berat": {
+        "picp": 0.85,
+        "mpiw": 29.31
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 7.003,
+       "ci95_uji": [
+        3.481,
+        11.111
+       ]
+      }
+     },
+     "keparahan": {
+      "picp": 0.872,
+      "mpiw": 28.578,
+      "tertil": {
+       "ringan": {
+        "picp": 0.776,
+        "mpiw": 17.61
+       },
+       "sedang": {
+        "picp": 0.953,
+        "mpiw": 28.24
+       },
+       "berat": {
+        "picp": 0.887,
+        "mpiw": 40.59
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 0.702,
+       "ci95_uji": [
+        -2.222,
+        4.074
+       ],
+       "ci95_ganda": [
+        -4.775,
+        7.147
+       ],
+       "P_lebih_lebar": 0.617
+      }
+     },
+     "keparahan_off5": {
+      "picp": 0.864,
+      "mpiw": 30.366,
+      "tertil": {
+       "ringan": {
+        "picp": 0.765,
+        "mpiw": 17.22
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 29.97
+       },
+       "berat": {
+        "picp": 0.887,
+        "mpiw": 44.76
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 2.49,
+       "ci95_uji": [
+        -1.009,
+        6.533
+       ]
+      }
+     },
+     "keparahan_off20": {
+      "picp": 0.872,
+      "mpiw": 27.216,
+      "tertil": {
+       "ringan": {
+        "picp": 0.788,
+        "mpiw": 18.69
+       },
+       "sedang": {
+        "picp": 0.953,
+        "mpiw": 26.93
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 36.57
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": -0.659,
+       "ci95_uji": [
+        -2.933,
+        1.962
+       ]
+      }
+     }
+    },
+    "0.05": {
+     "konstan": {
+      "picp": 0.964,
+      "mpiw": 37.463,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 37.46
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 37.46
+       },
+       "berat": {
+        "picp": 0.9,
+        "mpiw": 37.46
+       }
+      }
+     },
+     "sd_mc": {
+      "picp": 0.952,
+      "mpiw": 48.751,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 59.04
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 50.37
+       },
+       "berat": {
+        "picp": 0.85,
+        "mpiw": 36.1
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 11.288,
+       "ci95_uji": [
+        7.158,
+        15.07
+       ],
+       "ci95_ganda": [
+        5.422,
+        18.141
+       ],
+       "P_lebih_lebar": 1.0
+      }
+     },
+     "sd_tetap": {
+      "picp": 0.968,
+      "mpiw": 45.317,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 55.53
+       },
+       "sedang": {
+        "picp": 0.976,
+        "mpiw": 40.07
+       },
+       "berat": {
+        "picp": 0.925,
+        "mpiw": 40.04
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 7.854,
+       "ci95_uji": [
+        1.924,
+        16.046
+       ],
+       "ci95_ganda": [
+        -1.179,
+        16.773
+       ],
+       "P_lebih_lebar": 0.945
+      }
+     },
+     "sd_identitas": {
+      "picp": 0.968,
+      "mpiw": 47.431,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 56.79
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 45.12
+       },
+       "berat": {
+        "picp": 0.912,
+        "mpiw": 39.94
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 9.968,
+       "ci95_uji": [
+        5.171,
+        15.627
+       ]
+      }
+     },
+     "keparahan": {
+      "picp": 0.924,
+      "mpiw": 37.922,
+      "tertil": {
+       "ringan": {
+        "picp": 0.871,
+        "mpiw": 23.29
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 37.49
+       },
+       "berat": {
+        "picp": 0.912,
+        "mpiw": 53.93
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 0.459,
+       "ci95_uji": [
+        -3.458,
+        4.912
+       ],
+       "ci95_ganda": [
+        -6.071,
+        19.825
+       ],
+       "P_lebih_lebar": 0.709
+      }
+     },
+     "keparahan_off5": {
+      "picp": 0.92,
+      "mpiw": 39.282,
+      "tertil": {
+       "ringan": {
+        "picp": 0.859,
+        "mpiw": 22.24
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 38.78
+       },
+       "berat": {
+        "picp": 0.912,
+        "mpiw": 57.93
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 1.819,
+       "ci95_uji": [
+        -2.752,
+        7.03
+       ]
+      }
+     },
+     "keparahan_off20": {
+      "picp": 0.944,
+      "mpiw": 37.708,
+      "tertil": {
+       "ringan": {
+        "picp": 0.929,
+        "mpiw": 25.84
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 37.34
+       },
+       "berat": {
+        "picp": 0.912,
+        "mpiw": 50.71
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 0.245,
+       "ci95_uji": [
+        -2.929,
+        3.868
+       ]
+      }
+     }
+    }
+   }
+  },
+  "m-dropout": {
+   "peringkat": {
+    "uji": {
+     "sd_mc": {
+      "T": -0.0341,
+      "ci95": [
+       -0.2095,
+       0.1627
+      ],
+      "plafon": 0.2355
+     },
+     "sd_tetap": {
+      "T": -0.0027,
+      "ci95": [
+       -0.1853,
+       0.1906
+      ],
+      "plafon": 0.2724
+     },
+     "sd_identitas": {
+      "T": -0.0274,
+      "ci95": [
+       -0.2043,
+       0.1642
+      ],
+      "plafon": 0.2804
+     },
+     "keparahan": {
+      "T": 0.0492,
+      "ci95": [
+       -0.1661,
+       0.2623
+      ],
+      "plafon": 0.3866
+     },
+     "keparahan_off5": {
+      "T": 0.0492,
+      "ci95": [
+       -0.1661,
+       0.2623
+      ],
+      "plafon": 0.4319
+     },
+     "keparahan_off20": {
+      "T": 0.0492,
+      "ci95": [
+       -0.1661,
+       0.2623
+      ],
+      "plafon": 0.3196
+     }
+    },
+    "gabung": {
+     "sd_mc": {
+      "T": -0.0184,
+      "ci95": [
+       -0.1288,
+       0.0828
+      ],
+      "plafon": 0.2034
+     },
+     "sd_tetap": {
+      "T": -0.0253,
+      "ci95": [
+       -0.1308,
+       0.077
+      ],
+      "plafon": 0.2366
+     },
+     "sd_identitas": {
+      "T": -0.0569,
+      "ci95": [
+       -0.1616,
+       0.045
+      ],
+      "plafon": 0.2473
+     },
+     "keparahan": {
+      "T": 0.1385,
+      "ci95": [
+       0.0123,
+       0.2651
+      ],
+      "plafon": 0.4009
+     },
+     "keparahan_off5": {
+      "T": 0.1385,
+      "ci95": [
+       0.0123,
+       0.2651
+      ],
+      "plafon": 0.448
+     },
+     "keparahan_off20": {
+      "T": 0.1385,
+      "ci95": [
+       0.0123,
+       0.2651
+      ],
+      "plafon": 0.3337
+     }
+    }
+   },
+   "conformal": {
+    "0.1": {
+     "konstan": {
+      "picp": 0.912,
+      "mpiw": 31.918,
+      "tertil": {
+       "ringan": {
+        "picp": 0.988,
+        "mpiw": 31.92
+       },
+       "sedang": {
+        "picp": 0.965,
+        "mpiw": 31.92
+       },
+       "berat": {
+        "picp": 0.775,
+        "mpiw": 31.92
+       }
+      }
+     },
+     "sd_mc": {
+      "picp": 0.908,
+      "mpiw": 34.831,
+      "tertil": {
+       "ringan": {
+        "picp": 0.988,
+        "mpiw": 35.55
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 35.38
+       },
+       "berat": {
+        "picp": 0.787,
+        "mpiw": 33.49
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 2.913,
+       "ci95_uji": [
+        0.77,
+        5.219
+       ],
+       "ci95_ganda": [
+        0.268,
+        7.747
+       ],
+       "P_lebih_lebar": 0.983
+      }
+     },
+     "sd_tetap": {
+      "picp": 0.924,
+      "mpiw": 36.525,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 38.18
+       },
+       "sedang": {
+        "picp": 0.953,
+        "mpiw": 35.81
+       },
+       "berat": {
+        "picp": 0.812,
+        "mpiw": 35.52
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 4.607,
+       "ci95_uji": [
+        2.152,
+        7.07
+       ],
+       "ci95_ganda": [
+        1.308,
+        11.157
+       ],
+       "P_lebih_lebar": 0.995
+      }
+     },
+     "sd_identitas": {
+      "picp": 0.928,
+      "mpiw": 38.797,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 41.5
+       },
+       "sedang": {
+        "picp": 0.953,
+        "mpiw": 38.45
+       },
+       "berat": {
+        "picp": 0.825,
+        "mpiw": 36.29
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 6.879,
+       "ci95_uji": [
+        4.135,
+        9.695
+       ]
+      }
+     },
+     "keparahan": {
+      "picp": 0.892,
+      "mpiw": 32.072,
+      "tertil": {
+       "ringan": {
+        "picp": 0.894,
+        "mpiw": 20.39
+       },
+       "sedang": {
+        "picp": 0.929,
+        "mpiw": 32.22
+       },
+       "berat": {
+        "picp": 0.85,
+        "mpiw": 44.32
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 0.155,
+       "ci95_uji": [
+        -3.052,
+        3.867
+       ],
+       "ci95_ganda": [
+        -5.291,
+        13.768
+       ],
+       "P_lebih_lebar": 0.626
+      }
+     },
+     "keparahan_off5": {
+      "picp": 0.896,
+      "mpiw": 34.403,
+      "tertil": {
+       "ringan": {
+        "picp": 0.894,
+        "mpiw": 20.28
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 34.59
+       },
+       "berat": {
+        "picp": 0.85,
+        "mpiw": 49.21
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 2.485,
+       "ci95_uji": [
+        -1.389,
+        6.97
+       ]
+      }
+     },
+     "keparahan_off20": {
+      "picp": 0.904,
+      "mpiw": 30.718,
+      "tertil": {
+       "ringan": {
+        "picp": 0.918,
+        "mpiw": 21.58
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 30.84
+       },
+       "berat": {
+        "picp": 0.85,
+        "mpiw": 40.29
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": -1.199,
+       "ci95_uji": [
+        -3.705,
+        1.709
+       ]
+      }
+     }
+    },
+    "0.05": {
+     "konstan": {
+      "picp": 0.936,
+      "mpiw": 40.761,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 40.76
+       },
+       "sedang": {
+        "picp": 0.976,
+        "mpiw": 40.76
+       },
+       "berat": {
+        "picp": 0.825,
+        "mpiw": 40.76
+       }
+      }
+     },
+     "sd_mc": {
+      "picp": 0.96,
+      "mpiw": 46.566,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 47.58
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 47.2
+       },
+       "berat": {
+        "picp": 0.887,
+        "mpiw": 44.81
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 5.805,
+       "ci95_uji": [
+        2.953,
+        8.886
+       ],
+       "ci95_ganda": [
+        0.83,
+        14.606
+       ],
+       "P_lebih_lebar": 0.983
+      }
+     },
+     "sd_tetap": {
+      "picp": 0.964,
+      "mpiw": 49.85,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 52.06
+       },
+       "sedang": {
+        "picp": 0.988,
+        "mpiw": 48.86
+       },
+       "berat": {
+        "picp": 0.9,
+        "mpiw": 48.56
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 9.089,
+       "ci95_uji": [
+        5.767,
+        12.463
+       ],
+       "ci95_ganda": [
+        -0.048,
+        15.189
+       ],
+       "P_lebih_lebar": 0.974
+      }
+     },
+     "sd_identitas": {
+      "picp": 0.96,
+      "mpiw": 51.978,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 55.56
+       },
+       "sedang": {
+        "picp": 0.976,
+        "mpiw": 51.47
+       },
+       "berat": {
+        "picp": 0.9,
+        "mpiw": 48.71
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 11.216,
+       "ci95_uji": [
+        7.553,
+        14.992
+       ]
+      }
+     },
+     "keparahan": {
+      "picp": 0.952,
+      "mpiw": 52.583,
+      "tertil": {
+       "ringan": {
+        "picp": 0.965,
+        "mpiw": 33.45
+       },
+       "sedang": {
+        "picp": 0.976,
+        "mpiw": 52.79
+       },
+       "berat": {
+        "picp": 0.912,
+        "mpiw": 72.69
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 11.822,
+       "ci95_uji": [
+        6.572,
+        17.894
+       ],
+       "ci95_ganda": [
+        -4.919,
+        40.612
+       ],
+       "P_lebih_lebar": 0.871
+      }
+     },
+     "keparahan_off5": {
+      "picp": 0.952,
+      "mpiw": 54.955,
+      "tertil": {
+       "ringan": {
+        "picp": 0.965,
+        "mpiw": 32.41
+       },
+       "sedang": {
+        "picp": 0.976,
+        "mpiw": 55.23
+       },
+       "berat": {
+        "picp": 0.912,
+        "mpiw": 78.62
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 14.194,
+       "ci95_uji": [
+        8.004,
+        21.369
+       ]
+      }
+     },
+     "keparahan_off20": {
+      "picp": 0.944,
+      "mpiw": 47.733,
+      "tertil": {
+       "ringan": {
+        "picp": 0.976,
+        "mpiw": 33.53
+       },
+       "sedang": {
+        "picp": 0.965,
+        "mpiw": 47.9
+       },
+       "berat": {
+        "picp": 0.887,
+        "mpiw": 62.64
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 6.972,
+       "ci95_uji": [
+        3.085,
+        11.479
+       ]
+      }
+     }
+    }
+   }
+  },
+  "m-ensemble": {
+   "peringkat": {
+    "uji": {
+     "sd_mc": {
+      "T": -0.219,
+      "ci95": [
+       -0.4888,
+       0.0735
+      ],
+      "plafon": 0.2758
+     },
+     "sd_tetap": {
+      "T": -0.0344,
+      "ci95": [
+       -0.3055,
+       0.246
+      ],
+      "plafon": 0.3141
+     },
+     "sd_identitas": {
+      "T": -0.0722,
+      "ci95": [
+       -0.3464,
+       0.2068
+      ],
+      "plafon": 0.2645
+     },
+     "keparahan": {
+      "T": 0.3258,
+      "ci95": [
+       0.0346,
+       0.5829
+      ],
+      "plafon": 0.3897
+     },
+     "keparahan_off5": {
+      "T": 0.3258,
+      "ci95": [
+       0.0346,
+       0.5829
+      ],
+      "plafon": 0.433
+     },
+     "keparahan_off20": {
+      "T": 0.3258,
+      "ci95": [
+       0.0346,
+       0.5829
+      ],
+      "plafon": 0.3165
+     }
+    },
+    "gabung": {
+     "sd_mc": {
+      "T": -0.2522,
+      "ci95": [
+       -0.3907,
+       -0.0986
+      ],
+      "plafon": 0.253
+     },
+     "sd_tetap": {
+      "T": -0.1296,
+      "ci95": [
+       -0.2884,
+       0.0246
+      ],
+      "plafon": 0.2811
+     },
+     "sd_identitas": {
+      "T": -0.1593,
+      "ci95": [
+       -0.3122,
+       -0.0048
+      ],
+      "plafon": 0.2417
+     },
+     "keparahan": {
+      "T": 0.219,
+      "ci95": [
+       0.0566,
+       0.3687
+      ],
+      "plafon": 0.402
+     },
+     "keparahan_off5": {
+      "T": 0.219,
+      "ci95": [
+       0.0566,
+       0.3687
+      ],
+      "plafon": 0.4527
+     },
+     "keparahan_off20": {
+      "T": 0.219,
+      "ci95": [
+       0.0566,
+       0.3687
+      ],
+      "plafon": 0.3307
+     }
+    }
+   },
+   "conformal": {
+    "0.1": {
+     "konstan": {
+      "picp": 0.94,
+      "mpiw": 28.562,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 28.56
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 28.56
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 28.56
+       }
+      }
+     },
+     "sd_mc": {
+      "picp": 0.924,
+      "mpiw": 34.384,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 40.17
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 34.64
+       },
+       "berat": {
+        "picp": 0.762,
+        "mpiw": 27.97
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 5.823,
+       "ci95_uji": [
+        3.43,
+        8.159
+       ],
+       "ci95_ganda": [
+        0.23,
+        18.354
+       ],
+       "P_lebih_lebar": 0.978
+      }
+     },
+     "sd_tetap": {
+      "picp": 0.92,
+      "mpiw": 36.173,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 40.92
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 34.25
+       },
+       "berat": {
+        "picp": 0.812,
+        "mpiw": 33.17
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 7.611,
+       "ci95_uji": [
+        4.123,
+        11.342
+       ],
+       "ci95_ganda": [
+        0.259,
+        16.772
+       ],
+       "P_lebih_lebar": 0.983
+      }
+     },
+     "sd_identitas": {
+      "picp": 0.92,
+      "mpiw": 33.476,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 36.39
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 32.68
+       },
+       "berat": {
+        "picp": 0.812,
+        "mpiw": 31.23
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 4.915,
+       "ci95_uji": [
+        2.509,
+        7.465
+       ]
+      }
+     },
+     "keparahan": {
+      "picp": 0.92,
+      "mpiw": 33.07,
+      "tertil": {
+       "ringan": {
+        "picp": 0.941,
+        "mpiw": 20.74
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 32.92
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 46.33
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 4.509,
+       "ci95_uji": [
+        1.178,
+        8.383
+       ],
+       "ci95_ganda": [
+        -3.767,
+        15.301
+       ],
+       "P_lebih_lebar": 0.849
+      }
+     },
+     "keparahan_off5": {
+      "picp": 0.92,
+      "mpiw": 34.415,
+      "tertil": {
+       "ringan": {
+        "picp": 0.941,
+        "mpiw": 19.85
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 34.24
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 50.08
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 5.854,
+       "ci95_uji": [
+        1.919,
+        10.43
+       ]
+      }
+     },
+     "keparahan_off20": {
+      "picp": 0.92,
+      "mpiw": 31.113,
+      "tertil": {
+       "ringan": {
+        "picp": 0.941,
+        "mpiw": 21.75
+       },
+       "sedang": {
+        "picp": 0.941,
+        "mpiw": 31.0
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 41.19
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 2.552,
+       "ci95_uji": [
+        0.021,
+        5.495
+       ]
+      }
+     }
+    },
+    "0.05": {
+     "konstan": {
+      "picp": 0.96,
+      "mpiw": 37.965,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 37.96
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 37.96
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 37.96
+       }
+      }
+     },
+     "sd_mc": {
+      "picp": 0.96,
+      "mpiw": 48.976,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 57.21
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 49.34
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 39.84
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 11.011,
+       "ci95_uji": [
+        7.602,
+        14.338
+       ],
+       "ci95_ganda": [
+        -0.74,
+        20.214
+       ],
+       "P_lebih_lebar": 0.96
+      }
+     },
+     "sd_tetap": {
+      "picp": 0.96,
+      "mpiw": 50.65,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 57.3
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 47.96
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 46.45
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 12.686,
+       "ci95_uji": [
+        7.801,
+        17.91
+       ],
+       "ci95_ganda": [
+        0.731,
+        20.191
+       ],
+       "P_lebih_lebar": 0.985
+      }
+     },
+     "sd_identitas": {
+      "picp": 0.96,
+      "mpiw": 45.093,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 49.01
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 44.02
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 42.07
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 7.129,
+       "ci95_uji": [
+        3.888,
+        10.565
+       ]
+      }
+     },
+     "keparahan": {
+      "picp": 0.96,
+      "mpiw": 53.262,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 33.41
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 53.02
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 74.61
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 15.297,
+       "ci95_uji": [
+        9.933,
+        21.537
+       ],
+       "ci95_ganda": [
+        -6.426,
+        33.053
+       ],
+       "P_lebih_lebar": 0.803
+      }
+     },
+     "keparahan_off5": {
+      "picp": 0.96,
+      "mpiw": 51.802,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 29.88
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 51.53
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 75.38
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 13.837,
+       "ci95_uji": [
+        7.915,
+        20.726
+       ]
+      }
+     },
+     "keparahan_off20": {
+      "picp": 0.96,
+      "mpiw": 43.738,
+      "tertil": {
+       "ringan": {
+        "picp": 1.0,
+        "mpiw": 30.57
+       },
+       "sedang": {
+        "picp": 1.0,
+        "mpiw": 43.58
+       },
+       "berat": {
+        "picp": 0.875,
+        "mpiw": 57.9
+       }
+      },
+      "selisih_mpiw_vs_konstan": {
+       "T": 5.774,
+       "ci95_uji": [
+        2.216,
+        9.912
+       ]
+      }
+     }
+    }
+   }
+  }
+ }
+}

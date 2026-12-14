@@ -1,0 +1,52 @@
+{
+ "keterangan": "Konfigurasi acuan, lipatan 0, seed 0, dilatih ulang empat kali dari klon bersih salinan publik (13 Des 2026), GPU dan pustaka yang sama. Benih dikunci; operasi GPU tidak deterministik. Hanya galat yang dibandingkan; jaringan ini tidak dipakai di analisis.",
+ "tercatat": {
+  "mae_utama": 8.90571914398289,
+  "mae_atas": 7.033472831971777,
+  "mae_bawah": 7.865940468207713,
+  "galat_landmark_px": 59.545467791419334,
+  "epoch_terbaik": 148,
+  "spearman_per_citra": 0.25549976519885853
+ },
+ "ulang": [
+  {
+   "mae_utama": 10.083069088663507,
+   "mae_atas": 9.312603285584405,
+   "mae_bawah": 8.940622027096309,
+   "galat_landmark_px": 61.52456238445773,
+   "epoch_terbaik": 111,
+   "spearman_per_citra": 0.44053751399776037
+  },
+  {
+   "mae_utama": 9.132889737854262,
+   "mae_atas": 7.947225325946646,
+   "mae_bawah": 7.952745267182499,
+   "galat_landmark_px": 59.69987608970249,
+   "epoch_terbaik": 208,
+   "spearman_per_citra": 0.20117039338222012
+  },
+  {
+   "mae_utama": 9.451201908459936,
+   "mae_atas": 7.513937645614155,
+   "mae_bawah": 8.213612685026362,
+   "galat_landmark_px": 58.46794554138269,
+   "epoch_terbaik": 216,
+   "spearman_per_citra": 0.3036014882780046
+  },
+  {
+   "mae_utama": 10.087924048652942,
+   "mae_atas": 7.987156737516898,
+   "mae_bawah": 9.460417291498626,
+   "galat_landmark_px": 68.88795253875371,
+   "epoch_terbaik": 57,
+   "spearman_per_citra": 0.14156702669508364
+  }
+ ],
+ "mae_utama_lima_seed_tercatat": [
+  8.90571914398289,
+  9.251969943343987,
+  8.525964109406608,
+  9.653195967966798,
+  9.31405783594393
+ ]
+}

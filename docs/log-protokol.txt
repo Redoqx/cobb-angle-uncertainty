@@ -1,0 +1,23 @@
+Commit log of the protocol, the amendments, the analysis code and the results
+=============================================================================
+Taken from the private development repository. That repository is not published, because its
+history contains radiographs. Hashes below, and commit hashes quoted elsewhere in docs/, refer
+to it and do not exist in this repository. This repository is a snapshot without that history,
+so the dates cannot be verified from it.
+
+SHA-256 of docs/k1-protokol-konfirmatori.md
+  as first committed : eceec5644443d764b8ffade54623a799edf4d6f238a4fcb6cbac5eafbb11f4da
+  in this snapshot   : eceec5644443d764b8ffade54623a799edf4d6f238a4fcb6cbac5eafbb11f4da
+
+cd2d305  2026-11-30 02:15:14 +0700  K1: protokol konfirmatori per pasien dan lipatan, sebelum pelatihan
+93e6871  2026-11-30 02:18:12 +0700  K1: skrip inferensi, ditulis sebelum hasil K1 ada
+c8c07a2  2026-11-30 11:28:07 +0700  K1: hasil konfirmatori per pasien (25 uji), apa adanya
+470e6d0  2026-12-01 07:26:51 +0700  Revisi 2: audit radiograf kembar, sensitivitas pengelompokan, lantai dan batas interval, benchmark 500, rilis per lipatan; naskah EN/ID
+cf4abd3  2026-12-06 14:00:37 +0700  Amandemen K1u sebelum pelatihan: lipatan komponen audit (>=12 inlier), validasi berkelompok, 110 jaringan
+f6dea2f  2026-12-06 15:06:17 +0700  Adendum K1u sebelum dijalankan: acuan Kordon dan uji eksternal Spinal-AI2024; pipeline per putaran
+276c3b8  2026-12-06 15:09:58 +0700  K1u: skrip pasca-latih; catatan uji kode k3_spinal
+0822e95  2026-12-07 15:21:10 +0700  K1u: 110 jaringan selesai; hasil utama, acuan Kordon, dan Spinal-AI2024
+714bb9b  2026-12-07 15:39:38 +0700  Revisi 4: K1u jadi analisis utama; acuan Kordon dan uji eksternal Spinal-AI2024 di naskah
+41802a2  2026-12-07 16:15:18 +0700  Daftar pustaka: DOI dicetak; URL resmi untuk rujukan tanpa DOI; asal Spinal-AI2024 dikoreksi
+84a1d70  2026-12-13 22:41:51 +0700  K4: definisi analisis hasil baca ulang (pasca-hoc), dikunci sebelum dihitung
+0370651  2026-12-13 22:42:32 +0700  K4: hasil baca ulang dihitung sesudah definisi dikunci (84a1d70)

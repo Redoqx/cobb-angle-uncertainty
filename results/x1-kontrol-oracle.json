@@ -1,0 +1,2610 @@
+{
+ "rancangan": {
+  "varian": [
+   "hat",
+   "oracle_aniso",
+   "oracle_iso",
+   "oracle_skalar",
+   "hat_pola_oracle_besar",
+   "oracle_pola_hat_besar",
+   "konstan",
+   "oracle_aniso_penuh"
+  ],
+  "T": 1000,
+  "B": 2000,
+  "dosis": "RMS sigma disamakan dengan sigma-hat per lengan-seed",
+  "pemeriksaan_sd_mc_maks": 0.0
+ },
+ "lengan": {
+  "dasar": {
+   "uji": {
+    "hat": {
+     "rho_galat_utama": {
+      "T": -0.0398,
+      "ci95": [
+       -0.2147,
+       0.1225
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.0403,
+      "ci95": [
+       -0.2254,
+       0.1388
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.4761,
+      "ci95": [
+       -0.629,
+       -0.2784
+      ]
+     },
+     "frac_plafon89": 0.0577,
+     "median_sd_utama": 8.9
+    },
+    "oracle_aniso": {
+     "rho_galat_utama": {
+      "T": 0.0487,
+      "ci95": [
+       -0.1273,
+       0.2171
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.0205,
+      "ci95": [
+       -0.2108,
+       0.171
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2857,
+      "ci95": [
+       -0.4847,
+       -0.0532
+      ]
+     },
+     "frac_plafon89": 0.0538,
+     "median_sd_utama": 6.66,
+     "selisih_vs_hat_utama": {
+      "T": 0.0885,
+      "ci95": [
+       -0.0562,
+       0.2381
+      ]
+     }
+    },
+    "oracle_iso": {
+     "rho_galat_utama": {
+      "T": 0.0728,
+      "ci95": [
+       -0.1096,
+       0.2375
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0121,
+      "ci95": [
+       -0.1642,
+       0.1794
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.194,
+      "ci95": [
+       -0.4039,
+       0.0488
+      ]
+     },
+     "frac_plafon89": 0.0592,
+     "median_sd_utama": 6.1,
+     "selisih_vs_hat_utama": {
+      "T": 0.1126,
+      "ci95": [
+       -0.0458,
+       0.2788
+      ]
+     }
+    },
+    "oracle_skalar": {
+     "rho_galat_utama": {
+      "T": 0.1413,
+      "ci95": [
+       -0.0418,
+       0.3021
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0634,
+      "ci95": [
+       -0.1217,
+       0.237
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.031,
+      "ci95": [
+       -0.2664,
+       0.2089
+      ]
+     },
+     "frac_plafon89": 0.0713,
+     "median_sd_utama": 5.568,
+     "selisih_vs_hat_utama": {
+      "T": 0.1811,
+      "ci95": [
+       0.0078,
+       0.3594
+      ]
+     }
+    },
+    "hat_pola_oracle_besar": {
+     "rho_galat_utama": {
+      "T": 0.0584,
+      "ci95": [
+       -0.1158,
+       0.2341
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.051,
+      "ci95": [
+       -0.1389,
+       0.2346
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3111,
+      "ci95": [
+       -0.5136,
+       -0.0716
+      ]
+     },
+     "frac_plafon89": 0.0552,
+     "median_sd_utama": 6.31,
+     "selisih_vs_hat_utama": {
+      "T": 0.0982,
+      "ci95": [
+       -0.0471,
+       0.2487
+      ]
+     }
+    },
+    "oracle_pola_hat_besar": {
+     "rho_galat_utama": {
+      "T": -0.0576,
+      "ci95": [
+       -0.2316,
+       0.1121
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.1101,
+      "ci95": [
+       -0.3032,
+       0.0882
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3688,
+      "ci95": [
+       -0.5584,
+       -0.1414
+      ]
+     },
+     "frac_plafon89": 0.0727,
+     "median_sd_utama": 9.054,
+     "selisih_vs_hat_utama": {
+      "T": -0.0178,
+      "ci95": [
+       -0.1209,
+       0.0772
+      ]
+     }
+    },
+    "konstan": {
+     "rho_galat_utama": {
+      "T": -0.0155,
+      "ci95": [
+       -0.2106,
+       0.1615
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0409,
+      "ci95": [
+       -0.144,
+       0.2184
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1496,
+      "ci95": [
+       -0.3531,
+       0.0693
+      ]
+     },
+     "frac_plafon89": 0.0643,
+     "median_sd_utama": 9.168,
+     "selisih_vs_hat_utama": {
+      "T": 0.0243,
+      "ci95": [
+       -0.1135,
+       0.1625
+      ]
+     }
+    },
+    "oracle_aniso_penuh": {
+     "rho_galat_utama": {
+      "T": 0.0344,
+      "ci95": [
+       -0.1351,
+       0.2088
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.1114,
+      "ci95": [
+       -0.2766,
+       0.063
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.222,
+      "ci95": [
+       -0.4463,
+       0.0402
+      ]
+     },
+     "frac_plafon89": 0.3101,
+     "median_sd_utama": 9.313,
+     "selisih_vs_hat_utama": {
+      "T": 0.0741,
+      "ci95": [
+       -0.1576,
+       0.3258
+      ]
+     }
+    },
+    "_rho_galat_acuan_utama": {
+     "T": 0.2427,
+     "ci95": [
+      0.0586,
+      0.411
+     ]
+    }
+   },
+   "gabung": {
+    "hat": {
+     "rho_galat_utama": {
+      "T": -0.1035,
+      "ci95": [
+       -0.2019,
+       -0.0063
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0157,
+      "ci95": [
+       -0.0931,
+       0.1314
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.5063,
+      "ci95": [
+       -0.5926,
+       -0.3937
+      ]
+     },
+     "frac_plafon89": 0.0459,
+     "median_sd_utama": 8.701
+    },
+    "oracle_aniso": {
+     "rho_galat_utama": {
+      "T": 0.0361,
+      "ci95": [
+       -0.0629,
+       0.1344
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.043,
+      "ci95": [
+       -0.0658,
+       0.1511
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2732,
+      "ci95": [
+       -0.3876,
+       -0.1534
+      ]
+     },
+     "frac_plafon89": 0.0452,
+     "median_sd_utama": 6.527,
+     "selisih_vs_hat_utama": {
+      "T": 0.1395,
+      "ci95": [
+       0.0482,
+       0.24
+      ]
+     }
+    },
+    "oracle_iso": {
+     "rho_galat_utama": {
+      "T": 0.0709,
+      "ci95": [
+       -0.0237,
+       0.1667
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0906,
+      "ci95": [
+       -0.0147,
+       0.1986
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1725,
+      "ci95": [
+       -0.2955,
+       -0.0437
+      ]
+     },
+     "frac_plafon89": 0.05,
+     "median_sd_utama": 5.924,
+     "selisih_vs_hat_utama": {
+      "T": 0.1743,
+      "ci95": [
+       0.0798,
+       0.2773
+      ]
+     }
+    },
+    "oracle_skalar": {
+     "rho_galat_utama": {
+      "T": 0.076,
+      "ci95": [
+       -0.027,
+       0.1705
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1054,
+      "ci95": [
+       -0.0024,
+       0.2138
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.0333,
+      "ci95": [
+       -0.1634,
+       0.1015
+      ]
+     },
+     "frac_plafon89": 0.0594,
+     "median_sd_utama": 5.566,
+     "selisih_vs_hat_utama": {
+      "T": 0.1794,
+      "ci95": [
+       0.0699,
+       0.2855
+      ]
+     }
+    },
+    "hat_pola_oracle_besar": {
+     "rho_galat_utama": {
+      "T": 0.0244,
+      "ci95": [
+       -0.0791,
+       0.122
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0882,
+      "ci95": [
+       -0.0216,
+       0.1984
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.334,
+      "ci95": [
+       -0.4464,
+       -0.2145
+      ]
+     },
+     "frac_plafon89": 0.0447,
+     "median_sd_utama": 6.164,
+     "selisih_vs_hat_utama": {
+      "T": 0.1279,
+      "ci95": [
+       0.0371,
+       0.2198
+      ]
+     }
+    },
+    "oracle_pola_hat_besar": {
+     "rho_galat_utama": {
+      "T": -0.1025,
+      "ci95": [
+       -0.1971,
+       -0.0038
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.031,
+      "ci95": [
+       -0.1471,
+       0.0809
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.4092,
+      "ci95": [
+       -0.5076,
+       -0.2895
+      ]
+     },
+     "frac_plafon89": 0.0601,
+     "median_sd_utama": 8.824,
+     "selisih_vs_hat_utama": {
+      "T": 0.001,
+      "ci95": [
+       -0.0503,
+       0.0529
+      ]
+     }
+    },
+    "konstan": {
+     "rho_galat_utama": {
+      "T": -0.0864,
+      "ci95": [
+       -0.1896,
+       0.0146
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0372,
+      "ci95": [
+       -0.0773,
+       0.1512
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2064,
+      "ci95": [
+       -0.3307,
+       -0.0718
+      ]
+     },
+     "frac_plafon89": 0.065,
+     "median_sd_utama": 9.077,
+     "selisih_vs_hat_utama": {
+      "T": 0.0171,
+      "ci95": [
+       -0.0684,
+       0.1014
+      ]
+     }
+    },
+    "oracle_aniso_penuh": {
+     "rho_galat_utama": {
+      "T": 0.0067,
+      "ci95": [
+       -0.0951,
+       0.1111
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0603,
+      "ci95": [
+       -0.0618,
+       0.1795
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2551,
+      "ci95": [
+       -0.3839,
+       -0.1144
+      ]
+     },
+     "frac_plafon89": 0.2736,
+     "median_sd_utama": 9.614,
+     "selisih_vs_hat_utama": {
+      "T": 0.1102,
+      "ci95": [
+       -0.023,
+       0.2549
+      ]
+     }
+    },
+    "_rho_galat_acuan_utama": {
+     "T": 0.2835,
+     "ci95": [
+      0.1801,
+      0.3851
+     ]
+    }
+   }
+  },
+  "plafon": {
+   "uji": {
+    "hat": {
+     "rho_galat_utama": {
+      "T": -0.0215,
+      "ci95": [
+       -0.1715,
+       0.1176
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.011,
+      "ci95": [
+       -0.1624,
+       0.141
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.4106,
+      "ci95": [
+       -0.5775,
+       -0.2012
+      ]
+     },
+     "frac_plafon89": 0.0529,
+     "median_sd_utama": 8.159
+    },
+    "oracle_aniso": {
+     "rho_galat_utama": {
+      "T": 0.0869,
+      "ci95": [
+       -0.0807,
+       0.2459
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0696,
+      "ci95": [
+       -0.1118,
+       0.2308
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2807,
+      "ci95": [
+       -0.5112,
+       -0.0069
+      ]
+     },
+     "frac_plafon89": 0.0582,
+     "median_sd_utama": 6.697,
+     "selisih_vs_hat_utama": {
+      "T": 0.1084,
+      "ci95": [
+       -0.0648,
+       0.2801
+      ]
+     }
+    },
+    "oracle_iso": {
+     "rho_galat_utama": {
+      "T": 0.1026,
+      "ci95": [
+       -0.0741,
+       0.2694
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0815,
+      "ci95": [
+       -0.0964,
+       0.2343
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1952,
+      "ci95": [
+       -0.4364,
+       0.0838
+      ]
+     },
+     "frac_plafon89": 0.0625,
+     "median_sd_utama": 6.006,
+     "selisih_vs_hat_utama": {
+      "T": 0.1241,
+      "ci95": [
+       -0.057,
+       0.3007
+      ]
+     }
+    },
+    "oracle_skalar": {
+     "rho_galat_utama": {
+      "T": 0.1209,
+      "ci95": [
+       -0.0464,
+       0.278
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0904,
+      "ci95": [
+       -0.0774,
+       0.2396
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.0659,
+      "ci95": [
+       -0.3295,
+       0.2184
+      ]
+     },
+     "frac_plafon89": 0.0734,
+     "median_sd_utama": 5.881,
+     "selisih_vs_hat_utama": {
+      "T": 0.1424,
+      "ci95": [
+       -0.0372,
+       0.3256
+      ]
+     }
+    },
+    "hat_pola_oracle_besar": {
+     "rho_galat_utama": {
+      "T": 0.0954,
+      "ci95": [
+       -0.06,
+       0.2519
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0548,
+      "ci95": [
+       -0.1119,
+       0.2087
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3167,
+      "ci95": [
+       -0.5378,
+       -0.0486
+      ]
+     },
+     "frac_plafon89": 0.0604,
+     "median_sd_utama": 6.441,
+     "selisih_vs_hat_utama": {
+      "T": 0.1169,
+      "ci95": [
+       -0.042,
+       0.286
+      ]
+     }
+    },
+    "oracle_pola_hat_besar": {
+     "rho_galat_utama": {
+      "T": -0.0538,
+      "ci95": [
+       -0.2026,
+       0.0905
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.0048,
+      "ci95": [
+       -0.1667,
+       0.1574
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3141,
+      "ci95": [
+       -0.4988,
+       -0.0964
+      ]
+     },
+     "frac_plafon89": 0.067,
+     "median_sd_utama": 8.251,
+     "selisih_vs_hat_utama": {
+      "T": -0.0323,
+      "ci95": [
+       -0.1119,
+       0.0408
+      ]
+     }
+    },
+    "konstan": {
+     "rho_galat_utama": {
+      "T": -0.0215,
+      "ci95": [
+       -0.2113,
+       0.156
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0289,
+      "ci95": [
+       -0.1422,
+       0.2017
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1985,
+      "ci95": [
+       -0.4402,
+       0.0608
+      ]
+     },
+     "frac_plafon89": 0.0693,
+     "median_sd_utama": 9.565,
+     "selisih_vs_hat_utama": {
+      "T": 0.0,
+      "ci95": [
+       -0.1534,
+       0.1442
+      ]
+     }
+    },
+    "oracle_aniso_penuh": {
+     "rho_galat_utama": {
+      "T": 0.0249,
+      "ci95": [
+       -0.1503,
+       0.1954
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0773,
+      "ci95": [
+       -0.0916,
+       0.2319
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1991,
+      "ci95": [
+       -0.4513,
+       0.0849
+      ]
+     },
+     "frac_plafon89": 0.3438,
+     "median_sd_utama": 9.109,
+     "selisih_vs_hat_utama": {
+      "T": 0.0464,
+      "ci95": [
+       -0.1655,
+       0.2713
+      ]
+     }
+    },
+    "_rho_galat_acuan_utama": {
+     "T": 0.1691,
+     "ci95": [
+      -0.0137,
+      0.3373
+     ]
+    }
+   },
+   "gabung": {
+    "hat": {
+     "rho_galat_utama": {
+      "T": -0.054,
+      "ci95": [
+       -0.1461,
+       0.0381
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0707,
+      "ci95": [
+       -0.0352,
+       0.1715
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.4464,
+      "ci95": [
+       -0.5427,
+       -0.328
+      ]
+     },
+     "frac_plafon89": 0.0397,
+     "median_sd_utama": 7.785
+    },
+    "oracle_aniso": {
+     "rho_galat_utama": {
+      "T": 0.0548,
+      "ci95": [
+       -0.0352,
+       0.1482
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1139,
+      "ci95": [
+       0.0149,
+       0.212
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2628,
+      "ci95": [
+       -0.3837,
+       -0.1325
+      ]
+     },
+     "frac_plafon89": 0.0476,
+     "median_sd_utama": 6.338,
+     "selisih_vs_hat_utama": {
+      "T": 0.1088,
+      "ci95": [
+       0.013,
+       0.2057
+      ]
+     }
+    },
+    "oracle_iso": {
+     "rho_galat_utama": {
+      "T": 0.0928,
+      "ci95": [
+       -0.0024,
+       0.1883
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1482,
+      "ci95": [
+       0.0492,
+       0.2466
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1631,
+      "ci95": [
+       -0.289,
+       -0.0209
+      ]
+     },
+     "frac_plafon89": 0.0522,
+     "median_sd_utama": 5.761,
+     "selisih_vs_hat_utama": {
+      "T": 0.1468,
+      "ci95": [
+       0.043,
+       0.2492
+      ]
+     }
+    },
+    "oracle_skalar": {
+     "rho_galat_utama": {
+      "T": 0.066,
+      "ci95": [
+       -0.0366,
+       0.1639
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1347,
+      "ci95": [
+       0.033,
+       0.2316
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.0489,
+      "ci95": [
+       -0.1871,
+       0.0997
+      ]
+     },
+     "frac_plafon89": 0.0602,
+     "median_sd_utama": 5.597,
+     "selisih_vs_hat_utama": {
+      "T": 0.12,
+      "ci95": [
+       0.002,
+       0.2324
+      ]
+     }
+    },
+    "hat_pola_oracle_besar": {
+     "rho_galat_utama": {
+      "T": 0.0185,
+      "ci95": [
+       -0.0788,
+       0.1157
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.135,
+      "ci95": [
+       0.0296,
+       0.237
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2953,
+      "ci95": [
+       -0.4169,
+       -0.1631
+      ]
+     },
+     "frac_plafon89": 0.0474,
+     "median_sd_utama": 5.983,
+     "selisih_vs_hat_utama": {
+      "T": 0.0725,
+      "ci95": [
+       -0.0289,
+       0.1693
+      ]
+     }
+    },
+    "oracle_pola_hat_besar": {
+     "rho_galat_utama": {
+      "T": -0.0459,
+      "ci95": [
+       -0.1376,
+       0.0534
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0421,
+      "ci95": [
+       -0.0687,
+       0.1494
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.4036,
+      "ci95": [
+       -0.4984,
+       -0.2868
+      ]
+     },
+     "frac_plafon89": 0.0525,
+     "median_sd_utama": 7.877,
+     "selisih_vs_hat_utama": {
+      "T": 0.0081,
+      "ci95": [
+       -0.0365,
+       0.0572
+      ]
+     }
+    },
+    "konstan": {
+     "rho_galat_utama": {
+      "T": -0.0477,
+      "ci95": [
+       -0.153,
+       0.0564
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0697,
+      "ci95": [
+       -0.0412,
+       0.1718
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2557,
+      "ci95": [
+       -0.3856,
+       -0.1099
+      ]
+     },
+     "frac_plafon89": 0.0698,
+     "median_sd_utama": 9.381,
+     "selisih_vs_hat_utama": {
+      "T": 0.0063,
+      "ci95": [
+       -0.0795,
+       0.0903
+      ]
+     }
+    },
+    "oracle_aniso_penuh": {
+     "rho_galat_utama": {
+      "T": -0.0434,
+      "ci95": [
+       -0.1497,
+       0.0661
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1518,
+      "ci95": [
+       0.0487,
+       0.2592
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2582,
+      "ci95": [
+       -0.3944,
+       -0.1157
+      ]
+     },
+     "frac_plafon89": 0.3033,
+     "median_sd_utama": 9.451,
+     "selisih_vs_hat_utama": {
+      "T": 0.0106,
+      "ci95": [
+       -0.1242,
+       0.1517
+      ]
+     }
+    },
+    "_rho_galat_acuan_utama": {
+     "T": 0.2407,
+     "ci95": [
+      0.1343,
+      0.338
+     ]
+    }
+   }
+  },
+  "p-resnet": {
+   "uji": {
+    "hat": {
+     "rho_galat_utama": {
+      "T": -0.2162,
+      "ci95": [
+       -0.3761,
+       -0.0243
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0366,
+      "ci95": [
+       -0.1346,
+       0.1968
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.6495,
+      "ci95": [
+       -0.784,
+       -0.4561
+      ]
+     },
+     "frac_plafon89": 0.1211,
+     "median_sd_utama": 11.947
+    },
+    "oracle_aniso": {
+     "rho_galat_utama": {
+      "T": -0.1337,
+      "ci95": [
+       -0.2961,
+       0.0418
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0565,
+      "ci95": [
+       -0.1303,
+       0.2407
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2899,
+      "ci95": [
+       -0.4985,
+       -0.0393
+      ]
+     },
+     "frac_plafon89": 0.0878,
+     "median_sd_utama": 7.928,
+     "selisih_vs_hat_utama": {
+      "T": 0.0825,
+      "ci95": [
+       -0.0928,
+       0.2588
+      ]
+     }
+    },
+    "oracle_iso": {
+     "rho_galat_utama": {
+      "T": -0.1251,
+      "ci95": [
+       -0.284,
+       0.0498
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0564,
+      "ci95": [
+       -0.1255,
+       0.2385
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2212,
+      "ci95": [
+       -0.4455,
+       0.0422
+      ]
+     },
+     "frac_plafon89": 0.0901,
+     "median_sd_utama": 7.419,
+     "selisih_vs_hat_utama": {
+      "T": 0.0911,
+      "ci95": [
+       -0.0887,
+       0.2701
+      ]
+     }
+    },
+    "oracle_skalar": {
+     "rho_galat_utama": {
+      "T": -0.0591,
+      "ci95": [
+       -0.2382,
+       0.1408
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0389,
+      "ci95": [
+       -0.1517,
+       0.2405
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.0632,
+      "ci95": [
+       -0.3055,
+       0.2076
+      ]
+     },
+     "frac_plafon89": 0.1082,
+     "median_sd_utama": 6.59,
+     "selisih_vs_hat_utama": {
+      "T": 0.157,
+      "ci95": [
+       -0.0492,
+       0.3682
+      ]
+     }
+    },
+    "hat_pola_oracle_besar": {
+     "rho_galat_utama": {
+      "T": -0.1422,
+      "ci95": [
+       -0.3181,
+       0.056
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1415,
+      "ci95": [
+       -0.051,
+       0.3196
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3847,
+      "ci95": [
+       -0.5818,
+       -0.1271
+      ]
+     },
+     "frac_plafon89": 0.0796,
+     "median_sd_utama": 8.309,
+     "selisih_vs_hat_utama": {
+      "T": 0.074,
+      "ci95": [
+       -0.0758,
+       0.229
+      ]
+     }
+    },
+    "oracle_pola_hat_besar": {
+     "rho_galat_utama": {
+      "T": -0.081,
+      "ci95": [
+       -0.2122,
+       0.0651
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.0509,
+      "ci95": [
+       -0.2325,
+       0.1293
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.5412,
+      "ci95": [
+       -0.6817,
+       -0.3565
+      ]
+     },
+     "frac_plafon89": 0.1902,
+     "median_sd_utama": 9.98,
+     "selisih_vs_hat_utama": {
+      "T": 0.1352,
+      "ci95": [
+       -0.0061,
+       0.2721
+      ]
+     }
+    },
+    "konstan": {
+     "rho_galat_utama": {
+      "T": -0.2486,
+      "ci95": [
+       -0.3975,
+       -0.0794
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.1419,
+      "ci95": [
+       -0.3361,
+       0.0683
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.5568,
+      "ci95": [
+       -0.7089,
+       -0.3475
+      ]
+     },
+     "frac_plafon89": 0.1647,
+     "median_sd_utama": 11.332,
+     "selisih_vs_hat_utama": {
+      "T": -0.0324,
+      "ci95": [
+       -0.1501,
+       0.0869
+      ]
+     }
+    },
+    "oracle_aniso_penuh": {
+     "rho_galat_utama": {
+      "T": 0.0995,
+      "ci95": [
+       -0.0658,
+       0.2635
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0446,
+      "ci95": [
+       -0.1332,
+       0.2232
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3168,
+      "ci95": [
+       -0.5155,
+       -0.0826
+      ]
+     },
+     "frac_plafon89": 0.294,
+     "median_sd_utama": 9.499,
+     "selisih_vs_hat_utama": {
+      "T": 0.3157,
+      "ci95": [
+       0.1189,
+       0.5226
+      ]
+     }
+    },
+    "_rho_galat_acuan_utama": {
+     "T": 0.2192,
+     "ci95": [
+      0.0191,
+      0.394
+     ]
+    }
+   },
+   "gabung": {
+    "hat": {
+     "rho_galat_utama": {
+      "T": -0.1857,
+      "ci95": [
+       -0.2803,
+       -0.0907
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0858,
+      "ci95": [
+       -0.0222,
+       0.1935
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.6052,
+      "ci95": [
+       -0.6936,
+       -0.4857
+      ]
+     },
+     "frac_plafon89": 0.0916,
+     "median_sd_utama": 11.684
+    },
+    "oracle_aniso": {
+     "rho_galat_utama": {
+      "T": 0.0183,
+      "ci95": [
+       -0.0789,
+       0.1162
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1332,
+      "ci95": [
+       0.0318,
+       0.2386
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2324,
+      "ci95": [
+       -0.3498,
+       -0.1084
+      ]
+     },
+     "frac_plafon89": 0.0684,
+     "median_sd_utama": 7.479,
+     "selisih_vs_hat_utama": {
+      "T": 0.2041,
+      "ci95": [
+       0.0875,
+       0.321
+      ]
+     }
+    },
+    "oracle_iso": {
+     "rho_galat_utama": {
+      "T": 0.0371,
+      "ci95": [
+       -0.0569,
+       0.1334
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1513,
+      "ci95": [
+       0.045,
+       0.2583
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1491,
+      "ci95": [
+       -0.2714,
+       -0.0174
+      ]
+     },
+     "frac_plafon89": 0.0731,
+     "median_sd_utama": 6.97,
+     "selisih_vs_hat_utama": {
+      "T": 0.2229,
+      "ci95": [
+       0.1092,
+       0.3394
+      ]
+     }
+    },
+    "oracle_skalar": {
+     "rho_galat_utama": {
+      "T": 0.0631,
+      "ci95": [
+       -0.0391,
+       0.1634
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1105,
+      "ci95": [
+       0.0018,
+       0.2231
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.0046,
+      "ci95": [
+       -0.1358,
+       0.1307
+      ]
+     },
+     "frac_plafon89": 0.0853,
+     "median_sd_utama": 6.471,
+     "selisih_vs_hat_utama": {
+      "T": 0.2489,
+      "ci95": [
+       0.1217,
+       0.3786
+      ]
+     }
+    },
+    "hat_pola_oracle_besar": {
+     "rho_galat_utama": {
+      "T": -0.0451,
+      "ci95": [
+       -0.146,
+       0.0501
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1645,
+      "ci95": [
+       0.0545,
+       0.2708
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.369,
+      "ci95": [
+       -0.4773,
+       -0.2503
+      ]
+     },
+     "frac_plafon89": 0.0563,
+     "median_sd_utama": 7.822,
+     "selisih_vs_hat_utama": {
+      "T": 0.1406,
+      "ci95": [
+       0.043,
+       0.2399
+      ]
+     }
+    },
+    "oracle_pola_hat_besar": {
+     "rho_galat_utama": {
+      "T": -0.1256,
+      "ci95": [
+       -0.2048,
+       -0.0414
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0168,
+      "ci95": [
+       -0.0971,
+       0.1267
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.4633,
+      "ci95": [
+       -0.5551,
+       -0.3601
+      ]
+     },
+     "frac_plafon89": 0.1575,
+     "median_sd_utama": 10.023,
+     "selisih_vs_hat_utama": {
+      "T": 0.0601,
+      "ci95": [
+       -0.006,
+       0.1279
+      ]
+     }
+    },
+    "konstan": {
+     "rho_galat_utama": {
+      "T": -0.1975,
+      "ci95": [
+       -0.2845,
+       -0.1035
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.0411,
+      "ci95": [
+       -0.1534,
+       0.0705
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.5133,
+      "ci95": [
+       -0.6109,
+       -0.401
+      ]
+     },
+     "frac_plafon89": 0.1501,
+     "median_sd_utama": 11.296,
+     "selisih_vs_hat_utama": {
+      "T": -0.0118,
+      "ci95": [
+       -0.0784,
+       0.0555
+      ]
+     }
+    },
+    "oracle_aniso_penuh": {
+     "rho_galat_utama": {
+      "T": -0.0027,
+      "ci95": [
+       -0.0991,
+       0.0903
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1443,
+      "ci95": [
+       0.0388,
+       0.2522
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.263,
+      "ci95": [
+       -0.3846,
+       -0.1335
+      ]
+     },
+     "frac_plafon89": 0.271,
+     "median_sd_utama": 9.531,
+     "selisih_vs_hat_utama": {
+      "T": 0.183,
+      "ci95": [
+       0.0575,
+       0.3067
+      ]
+     }
+    },
+    "_rho_galat_acuan_utama": {
+     "T": 0.2785,
+     "ci95": [
+      0.1721,
+      0.3776
+     ]
+    }
+   }
+  },
+  "m-dropout": {
+   "uji": {
+    "hat": {
+     "rho_galat_utama": {
+      "T": -0.0341,
+      "ci95": [
+       -0.2095,
+       0.1627
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0377,
+      "ci95": [
+       -0.1494,
+       0.2301
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.0748,
+      "ci95": [
+       -0.3015,
+       0.1746
+      ]
+     },
+     "frac_plafon89": 0.0119,
+     "median_sd_utama": 4.864
+    },
+    "oracle_aniso": {
+     "rho_galat_utama": {
+      "T": 0.0253,
+      "ci95": [
+       -0.1644,
+       0.2197
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0067,
+      "ci95": [
+       -0.1803,
+       0.183
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2018,
+      "ci95": [
+       -0.4296,
+       0.0586
+      ]
+     },
+     "frac_plafon89": 0.0125,
+     "median_sd_utama": 3.63,
+     "selisih_vs_hat_utama": {
+      "T": 0.0594,
+      "ci95": [
+       -0.1314,
+       0.2493
+      ]
+     }
+    },
+    "oracle_iso": {
+     "rho_galat_utama": {
+      "T": 0.0639,
+      "ci95": [
+       -0.125,
+       0.2576
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0567,
+      "ci95": [
+       -0.1293,
+       0.2307
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.0636,
+      "ci95": [
+       -0.3109,
+       0.2037
+      ]
+     },
+     "frac_plafon89": 0.0171,
+     "median_sd_utama": 3.092,
+     "selisih_vs_hat_utama": {
+      "T": 0.098,
+      "ci95": [
+       -0.0892,
+       0.2879
+      ]
+     }
+    },
+    "oracle_skalar": {
+     "rho_galat_utama": {
+      "T": 0.0932,
+      "ci95": [
+       -0.0823,
+       0.2807
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1006,
+      "ci95": [
+       -0.0711,
+       0.2523
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": 0.0181,
+      "ci95": [
+       -0.226,
+       0.2797
+      ]
+     },
+     "frac_plafon89": 0.0201,
+     "median_sd_utama": 3.28,
+     "selisih_vs_hat_utama": {
+      "T": 0.1273,
+      "ci95": [
+       -0.0599,
+       0.3138
+      ]
+     }
+    },
+    "hat_pola_oracle_besar": {
+     "rho_galat_utama": {
+      "T": 0.0687,
+      "ci95": [
+       -0.1166,
+       0.2598
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0655,
+      "ci95": [
+       -0.1045,
+       0.2163
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1308,
+      "ci95": [
+       -0.361,
+       0.1426
+      ]
+     },
+     "frac_plafon89": 0.0161,
+     "median_sd_utama": 3.409,
+     "selisih_vs_hat_utama": {
+      "T": 0.1028,
+      "ci95": [
+       -0.0791,
+       0.2866
+      ]
+     }
+    },
+    "oracle_pola_hat_besar": {
+     "rho_galat_utama": {
+      "T": -0.1396,
+      "ci95": [
+       -0.3053,
+       0.0389
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0119,
+      "ci95": [
+       -0.1913,
+       0.208
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2461,
+      "ci95": [
+       -0.4489,
+       -0.0115
+      ]
+     },
+     "frac_plafon89": 0.011,
+     "median_sd_utama": 5.287,
+     "selisih_vs_hat_utama": {
+      "T": -0.1055,
+      "ci95": [
+       -0.2117,
+       -0.0028
+      ]
+     }
+    },
+    "konstan": {
+     "rho_galat_utama": {
+      "T": -0.0717,
+      "ci95": [
+       -0.2759,
+       0.1394
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1062,
+      "ci95": [
+       -0.0997,
+       0.3182
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": 0.2135,
+      "ci95": [
+       -0.0481,
+       0.4517
+      ]
+     },
+     "frac_plafon89": 0.0112,
+     "median_sd_utama": 4.564,
+     "selisih_vs_hat_utama": {
+      "T": -0.0376,
+      "ci95": [
+       -0.205,
+       0.1185
+      ]
+     }
+    },
+    "oracle_aniso_penuh": {
+     "rho_galat_utama": {
+      "T": -0.0803,
+      "ci95": [
+       -0.2858,
+       0.1301
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0917,
+      "ci95": [
+       -0.103,
+       0.2738
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2412,
+      "ci95": [
+       -0.4771,
+       0.0304
+      ]
+     },
+     "frac_plafon89": 0.3611,
+     "median_sd_utama": 9.095,
+     "selisih_vs_hat_utama": {
+      "T": -0.0462,
+      "ci95": [
+       -0.3655,
+       0.2663
+      ]
+     }
+    },
+    "_rho_galat_acuan_utama": {
+     "T": 0.2055,
+     "ci95": [
+      0.0094,
+      0.4013
+     ]
+    }
+   },
+   "gabung": {
+    "hat": {
+     "rho_galat_utama": {
+      "T": -0.0184,
+      "ci95": [
+       -0.1288,
+       0.0828
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1071,
+      "ci95": [
+       -0.011,
+       0.2148
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1198,
+      "ci95": [
+       -0.2391,
+       0.0075
+      ]
+     },
+     "frac_plafon89": 0.0092,
+     "median_sd_utama": 4.698
+    },
+    "oracle_aniso": {
+     "rho_galat_utama": {
+      "T": 0.0549,
+      "ci95": [
+       -0.0489,
+       0.161
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0858,
+      "ci95": [
+       -0.022,
+       0.1966
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.176,
+      "ci95": [
+       -0.3025,
+       -0.044
+      ]
+     },
+     "frac_plafon89": 0.0104,
+     "median_sd_utama": 3.232,
+     "selisih_vs_hat_utama": {
+      "T": 0.0733,
+      "ci95": [
+       -0.0374,
+       0.1848
+      ]
+     }
+    },
+    "oracle_iso": {
+     "rho_galat_utama": {
+      "T": 0.1218,
+      "ci95": [
+       0.0131,
+       0.2262
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1478,
+      "ci95": [
+       0.0439,
+       0.2584
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.0374,
+      "ci95": [
+       -0.1698,
+       0.0991
+      ]
+     },
+     "frac_plafon89": 0.0143,
+     "median_sd_utama": 2.873,
+     "selisih_vs_hat_utama": {
+      "T": 0.1402,
+      "ci95": [
+       0.0253,
+       0.2511
+      ]
+     }
+    },
+    "oracle_skalar": {
+     "rho_galat_utama": {
+      "T": 0.138,
+      "ci95": [
+       0.0208,
+       0.2415
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1781,
+      "ci95": [
+       0.0769,
+       0.2791
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": 0.0728,
+      "ci95": [
+       -0.06,
+       0.2054
+      ]
+     },
+     "frac_plafon89": 0.0187,
+     "median_sd_utama": 3.011,
+     "selisih_vs_hat_utama": {
+      "T": 0.1564,
+      "ci95": [
+       0.0509,
+       0.2561
+      ]
+     }
+    },
+    "hat_pola_oracle_besar": {
+     "rho_galat_utama": {
+      "T": 0.1056,
+      "ci95": [
+       -0.005,
+       0.2077
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1349,
+      "ci95": [
+       0.0329,
+       0.2382
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1098,
+      "ci95": [
+       -0.2365,
+       0.0265
+      ]
+     },
+     "frac_plafon89": 0.0148,
+     "median_sd_utama": 3.11,
+     "selisih_vs_hat_utama": {
+      "T": 0.124,
+      "ci95": [
+       0.0161,
+       0.2266
+      ]
+     }
+    },
+    "oracle_pola_hat_besar": {
+     "rho_galat_utama": {
+      "T": -0.1173,
+      "ci95": [
+       -0.2168,
+       -0.0204
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0583,
+      "ci95": [
+       -0.0565,
+       0.1783
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3011,
+      "ci95": [
+       -0.4014,
+       -0.1818
+      ]
+     },
+     "frac_plafon89": 0.0095,
+     "median_sd_utama": 5.011,
+     "selisih_vs_hat_utama": {
+      "T": -0.0988,
+      "ci95": [
+       -0.1739,
+       -0.0243
+      ]
+     }
+    },
+    "konstan": {
+     "rho_galat_utama": {
+      "T": -0.0594,
+      "ci95": [
+       -0.1834,
+       0.0648
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1246,
+      "ci95": [
+       0.0013,
+       0.2368
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": 0.1952,
+      "ci95": [
+       0.0621,
+       0.3252
+      ]
+     },
+     "frac_plafon89": 0.0094,
+     "median_sd_utama": 4.478,
+     "selisih_vs_hat_utama": {
+      "T": -0.041,
+      "ci95": [
+       -0.1271,
+       0.0452
+      ]
+     }
+    },
+    "oracle_aniso_penuh": {
+     "rho_galat_utama": {
+      "T": -0.0816,
+      "ci95": [
+       -0.1937,
+       0.0315
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.1689,
+      "ci95": [
+       0.0511,
+       0.2811
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2992,
+      "ci95": [
+       -0.4254,
+       -0.1645
+      ]
+     },
+     "frac_plafon89": 0.32,
+     "median_sd_utama": 9.86,
+     "selisih_vs_hat_utama": {
+      "T": -0.0631,
+      "ci95": [
+       -0.2266,
+       0.1167
+      ]
+     }
+    },
+    "_rho_galat_acuan_utama": {
+     "T": 0.3006,
+     "ci95": [
+      0.1847,
+      0.4027
+     ]
+    }
+   }
+  },
+  "m-ensemble": {
+   "uji": {
+    "hat": {
+     "rho_galat_utama": {
+      "T": -0.219,
+      "ci95": [
+       -0.4888,
+       0.0735
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.1802,
+      "ci95": [
+       -0.4219,
+       0.0816
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.6047,
+      "ci95": [
+       -0.7604,
+       -0.3885
+      ]
+     },
+     "frac_plafon89": 0.1136,
+     "median_sd_utama": 10.994
+    },
+    "oracle_aniso": {
+     "rho_galat_utama": {
+      "T": -0.1008,
+      "ci95": [
+       -0.3807,
+       0.1928
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.1533,
+      "ci95": [
+       -0.4322,
+       0.1213
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3912,
+      "ci95": [
+       -0.621,
+       -0.1194
+      ]
+     },
+     "frac_plafon89": 0.0854,
+     "median_sd_utama": 7.944,
+     "selisih_vs_hat_utama": {
+      "T": 0.1182,
+      "ci95": [
+       -0.139,
+       0.3842
+      ]
+     }
+    },
+    "oracle_iso": {
+     "rho_galat_utama": {
+      "T": -0.0827,
+      "ci95": [
+       -0.346,
+       0.2152
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.1165,
+      "ci95": [
+       -0.3893,
+       0.1439
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3763,
+      "ci95": [
+       -0.5994,
+       -0.0974
+      ]
+     },
+     "frac_plafon89": 0.0915,
+     "median_sd_utama": 8.178,
+     "selisih_vs_hat_utama": {
+      "T": 0.1363,
+      "ci95": [
+       -0.1296,
+       0.4077
+      ]
+     }
+    },
+    "oracle_skalar": {
+     "rho_galat_utama": {
+      "T": 0.0891,
+      "ci95": [
+       -0.1974,
+       0.3853
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.0375,
+      "ci95": [
+       -0.3268,
+       0.2361
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.1907,
+      "ci95": [
+       -0.4697,
+       0.1293
+      ]
+     },
+     "frac_plafon89": 0.1009,
+     "median_sd_utama": 6.964,
+     "selisih_vs_hat_utama": {
+      "T": 0.3081,
+      "ci95": [
+       -0.0004,
+       0.6186
+      ]
+     }
+    },
+    "hat_pola_oracle_besar": {
+     "rho_galat_utama": {
+      "T": -0.0509,
+      "ci95": [
+       -0.3327,
+       0.246
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.1052,
+      "ci95": [
+       -0.3921,
+       0.1781
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3807,
+      "ci95": [
+       -0.6091,
+       -0.0969
+      ]
+     },
+     "frac_plafon89": 0.0788,
+     "median_sd_utama": 7.246,
+     "selisih_vs_hat_utama": {
+      "T": 0.1681,
+      "ci95": [
+       -0.0891,
+       0.4401
+      ]
+     }
+    },
+    "oracle_pola_hat_besar": {
+     "rho_galat_utama": {
+      "T": -0.2082,
+      "ci95": [
+       -0.4619,
+       0.0803
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.0939,
+      "ci95": [
+       -0.3509,
+       0.1869
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.4611,
+      "ci95": [
+       -0.6596,
+       -0.1918
+      ]
+     },
+     "frac_plafon89": 0.1422,
+     "median_sd_utama": 10.681,
+     "selisih_vs_hat_utama": {
+      "T": 0.0108,
+      "ci95": [
+       -0.1727,
+       0.193
+      ]
+     }
+    },
+    "konstan": {
+     "rho_galat_utama": {
+      "T": -0.2307,
+      "ci95": [
+       -0.4867,
+       0.0728
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.0286,
+      "ci95": [
+       -0.282,
+       0.2223
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.5511,
+      "ci95": [
+       -0.7365,
+       -0.3033
+      ]
+     },
+     "frac_plafon89": 0.1401,
+     "median_sd_utama": 11.826,
+     "selisih_vs_hat_utama": {
+      "T": -0.0117,
+      "ci95": [
+       -0.1926,
+       0.1692
+      ]
+     }
+    },
+    "oracle_aniso_penuh": {
+     "rho_galat_utama": {
+      "T": 0.0239,
+      "ci95": [
+       -0.2707,
+       0.3284
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.1377,
+      "ci95": [
+       -0.4063,
+       0.1423
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2563,
+      "ci95": [
+       -0.5111,
+       0.0553
+      ]
+     },
+     "frac_plafon89": 0.2674,
+     "median_sd_utama": 9.248,
+     "selisih_vs_hat_utama": {
+      "T": 0.2428,
+      "ci95": [
+       -0.0826,
+       0.5814
+      ]
+     }
+    },
+    "_rho_galat_acuan_utama": {
+     "T": 0.5225,
+     "ci95": [
+      0.2574,
+      0.7334
+     ]
+    }
+   },
+   "gabung": {
+    "hat": {
+     "rho_galat_utama": {
+      "T": -0.2522,
+      "ci95": [
+       -0.3907,
+       -0.0986
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.1538,
+      "ci95": [
+       -0.2957,
+       -0.0026
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.6318,
+      "ci95": [
+       -0.7178,
+       -0.5165
+      ]
+     },
+     "frac_plafon89": 0.0925,
+     "median_sd_utama": 10.822
+    },
+    "oracle_aniso": {
+     "rho_galat_utama": {
+      "T": -0.0778,
+      "ci95": [
+       -0.2382,
+       0.0903
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.017,
+      "ci95": [
+       -0.1345,
+       0.1726
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.3076,
+      "ci95": [
+       -0.4441,
+       -0.1618
+      ]
+     },
+     "frac_plafon89": 0.0682,
+     "median_sd_utama": 7.598,
+     "selisih_vs_hat_utama": {
+      "T": 0.1744,
+      "ci95": [
+       0.0258,
+       0.322
+      ]
+     }
+    },
+    "oracle_iso": {
+     "rho_galat_utama": {
+      "T": -0.0468,
+      "ci95": [
+       -0.2048,
+       0.1234
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0471,
+      "ci95": [
+       -0.1055,
+       0.2028
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2427,
+      "ci95": [
+       -0.3907,
+       -0.0872
+      ]
+     },
+     "frac_plafon89": 0.0757,
+     "median_sd_utama": 7.16,
+     "selisih_vs_hat_utama": {
+      "T": 0.2055,
+      "ci95": [
+       0.0561,
+       0.3509
+      ]
+     }
+    },
+    "oracle_skalar": {
+     "rho_galat_utama": {
+      "T": -0.0209,
+      "ci95": [
+       -0.1856,
+       0.1478
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0187,
+      "ci95": [
+       -0.1366,
+       0.1781
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.077,
+      "ci95": [
+       -0.2325,
+       0.0812
+      ]
+     },
+     "frac_plafon89": 0.0876,
+     "median_sd_utama": 6.923,
+     "selisih_vs_hat_utama": {
+      "T": 0.2313,
+      "ci95": [
+       0.056,
+       0.3986
+      ]
+     }
+    },
+    "hat_pola_oracle_besar": {
+     "rho_galat_utama": {
+      "T": -0.1154,
+      "ci95": [
+       -0.2768,
+       0.0458
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0009,
+      "ci95": [
+       -0.1522,
+       0.1572
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.353,
+      "ci95": [
+       -0.4803,
+       -0.2158
+      ]
+     },
+     "frac_plafon89": 0.0645,
+     "median_sd_utama": 7.119,
+     "selisih_vs_hat_utama": {
+      "T": 0.1368,
+      "ci95": [
+       -0.0003,
+       0.2692
+      ]
+     }
+    },
+    "oracle_pola_hat_besar": {
+     "rho_galat_utama": {
+      "T": -0.1248,
+      "ci95": [
+       -0.2791,
+       0.039
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.0564,
+      "ci95": [
+       -0.2076,
+       0.0979
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.4967,
+      "ci95": [
+       -0.6153,
+       -0.3543
+      ]
+     },
+     "frac_plafon89": 0.1132,
+     "median_sd_utama": 10.813,
+     "selisih_vs_hat_utama": {
+      "T": 0.1275,
+      "ci95": [
+       0.0221,
+       0.2352
+      ]
+     }
+    },
+    "konstan": {
+     "rho_galat_utama": {
+      "T": -0.2111,
+      "ci95": [
+       -0.3541,
+       -0.0554
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": -0.1656,
+      "ci95": [
+       -0.3148,
+       -0.0086
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.5493,
+      "ci95": [
+       -0.6623,
+       -0.4066
+      ]
+     },
+     "frac_plafon89": 0.1363,
+     "median_sd_utama": 11.826,
+     "selisih_vs_hat_utama": {
+      "T": 0.0411,
+      "ci95": [
+       -0.0802,
+       0.1524
+      ]
+     }
+    },
+    "oracle_aniso_penuh": {
+     "rho_galat_utama": {
+      "T": -0.0442,
+      "ci95": [
+       -0.21,
+       0.129
+      ]
+     },
+     "rho_galat_tiga": {
+      "T": 0.0247,
+      "ci95": [
+       -0.1306,
+       0.1819
+      ]
+     },
+     "rho_acuan_utama": {
+      "T": -0.2297,
+      "ci95": [
+       -0.3842,
+       -0.0671
+      ]
+     },
+     "frac_plafon89": 0.2354,
+     "median_sd_utama": 9.483,
+     "selisih_vs_hat_utama": {
+      "T": 0.208,
+      "ci95": [
+       0.0257,
+       0.3874
+      ]
+     }
+    },
+    "_rho_galat_acuan_utama": {
+     "T": 0.4622,
+     "ci95": [
+      0.3218,
+      0.5842
+     ]
+    }
+   }
+  }
+ }
+}

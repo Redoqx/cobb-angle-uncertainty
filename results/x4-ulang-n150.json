@@ -1,0 +1,1264 @@
+{
+ "lengan": {
+  "dasar": {
+   "uji": {
+    "utama": {
+     "rho_sd_galat": {
+      "T": -0.0398,
+      "ci95": [
+       -0.2147,
+       0.1225
+      ]
+     },
+     "plafon": 0.3024,
+     "plafon_p2_5_p97_5": [
+      0.187,
+      0.4145
+     ],
+     "rasio_terhadap_plafon": -0.132,
+     "rho_sd_keparahan": {
+      "T": -0.4761,
+      "ci95": [
+       -0.629,
+       -0.2784
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2427,
+      "ci95": [
+       0.0586,
+       0.411
+      ]
+     }
+    },
+    "atas": {
+     "rho_sd_galat": {
+      "T": -0.0509,
+      "ci95": [
+       -0.2141,
+       0.123
+      ]
+     },
+     "plafon": 0.2385,
+     "plafon_p2_5_p97_5": [
+      0.1229,
+      0.3527
+     ],
+     "rasio_terhadap_plafon": -0.213,
+     "rho_sd_keparahan": {
+      "T": 0.0972,
+      "ci95": [
+       -0.1206,
+       0.3143
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.0884,
+      "ci95": [
+       -0.1054,
+       0.2538
+      ]
+     }
+    },
+    "bawah": {
+     "rho_sd_galat": {
+      "T": 0.0239,
+      "ci95": [
+       -0.129,
+       0.1626
+      ]
+     },
+     "plafon": 0.2648,
+     "plafon_p2_5_p97_5": [
+      0.1438,
+      0.3778
+     ],
+     "rasio_terhadap_plafon": 0.09,
+     "rho_sd_keparahan": {
+      "T": 0.1769,
+      "ci95": [
+       -0.0865,
+       0.4142
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.289,
+      "ci95": [
+       0.0835,
+       0.475
+      ]
+     }
+    },
+    "tiga": {
+     "rho_sd_galat": {
+      "T": -0.0403,
+      "ci95": [
+       -0.2254,
+       0.1388
+      ]
+     },
+     "plafon": 0.2206,
+     "plafon_p2_5_p97_5": [
+      0.093,
+      0.3361
+     ],
+     "rasio_terhadap_plafon": -0.183,
+     "rho_sd_keparahan": {
+      "T": 0.0514,
+      "ci95": [
+       -0.2098,
+       0.3039
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.24,
+      "ci95": [
+       0.0222,
+       0.4243
+      ]
+     }
+    }
+   },
+   "gabung": {
+    "utama": {
+     "rho_sd_galat": {
+      "T": -0.1035,
+      "ci95": [
+       -0.2019,
+       -0.0063
+      ]
+     },
+     "plafon": 0.3055,
+     "plafon_p2_5_p97_5": [
+      0.242,
+      0.3719
+     ],
+     "rasio_terhadap_plafon": -0.339,
+     "rho_sd_keparahan": {
+      "T": -0.5063,
+      "ci95": [
+       -0.5926,
+       -0.3937
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2835,
+      "ci95": [
+       0.1801,
+       0.3851
+      ]
+     }
+    },
+    "atas": {
+     "rho_sd_galat": {
+      "T": 0.0444,
+      "ci95": [
+       -0.0621,
+       0.1441
+      ]
+     },
+     "plafon": 0.2416,
+     "plafon_p2_5_p97_5": [
+      0.1729,
+      0.3091
+     ],
+     "rasio_terhadap_plafon": 0.184,
+     "rho_sd_keparahan": {
+      "T": 0.1137,
+      "ci95": [
+       -0.0101,
+       0.2433
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2661,
+      "ci95": [
+       0.1477,
+       0.3766
+      ]
+     }
+    },
+    "bawah": {
+     "rho_sd_galat": {
+      "T": 0.1104,
+      "ci95": [
+       0.0098,
+       0.2036
+      ]
+     },
+     "plafon": 0.2709,
+     "plafon_p2_5_p97_5": [
+      0.2028,
+      0.3366
+     ],
+     "rasio_terhadap_plafon": 0.408,
+     "rho_sd_keparahan": {
+      "T": 0.0853,
+      "ci95": [
+       -0.0694,
+       0.2294
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2791,
+      "ci95": [
+       0.142,
+       0.4028
+      ]
+     }
+    },
+    "tiga": {
+     "rho_sd_galat": {
+      "T": 0.0157,
+      "ci95": [
+       -0.0931,
+       0.1314
+      ]
+     },
+     "plafon": 0.2295,
+     "plafon_p2_5_p97_5": [
+      0.1621,
+      0.2979
+     ],
+     "rasio_terhadap_plafon": 0.068,
+     "rho_sd_keparahan": {
+      "T": 0.0143,
+      "ci95": [
+       -0.1168,
+       0.155
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3599,
+      "ci95": [
+       0.2435,
+       0.4638
+      ]
+     }
+    },
+    "per_cabang_eksploratif": {
+     "C": {
+      "n_rerata": 23.0,
+      "utama": -0.094,
+      "atas": 0.0882,
+      "bawah": -0.1007
+     },
+     "S": {
+      "n_rerata": 127.0,
+      "utama": -0.1158,
+      "atas": 0.0422,
+      "bawah": 0.141
+     }
+    }
+   }
+  },
+  "plafon": {
+   "uji": {
+    "utama": {
+     "rho_sd_galat": {
+      "T": -0.0215,
+      "ci95": [
+       -0.1715,
+       0.1176
+      ]
+     },
+     "plafon": 0.3294,
+     "plafon_p2_5_p97_5": [
+      0.2136,
+      0.4386
+     ],
+     "rasio_terhadap_plafon": -0.065,
+     "rho_sd_keparahan": {
+      "T": -0.4106,
+      "ci95": [
+       -0.5775,
+       -0.2012
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.1691,
+      "ci95": [
+       -0.0137,
+       0.3373
+      ]
+     }
+    },
+    "atas": {
+     "rho_sd_galat": {
+      "T": -0.0046,
+      "ci95": [
+       -0.1756,
+       0.1603
+      ]
+     },
+     "plafon": 0.2775,
+     "plafon_p2_5_p97_5": [
+      0.1636,
+      0.3848
+     ],
+     "rasio_terhadap_plafon": -0.017,
+     "rho_sd_keparahan": {
+      "T": 0.0518,
+      "ci95": [
+       -0.1647,
+       0.2709
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2007,
+      "ci95": [
+       0.0042,
+       0.3642
+      ]
+     }
+    },
+    "bawah": {
+     "rho_sd_galat": {
+      "T": 0.097,
+      "ci95": [
+       -0.0683,
+       0.2604
+      ]
+     },
+     "plafon": 0.2949,
+     "plafon_p2_5_p97_5": [
+      0.1818,
+      0.4073
+     ],
+     "rasio_terhadap_plafon": 0.329,
+     "rho_sd_keparahan": {
+      "T": 0.1948,
+      "ci95": [
+       -0.0754,
+       0.4419
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.1421,
+      "ci95": [
+       -0.0768,
+       0.354
+      ]
+     }
+    },
+    "tiga": {
+     "rho_sd_galat": {
+      "T": -0.011,
+      "ci95": [
+       -0.1624,
+       0.141
+      ]
+     },
+     "plafon": 0.2546,
+     "plafon_p2_5_p97_5": [
+      0.1365,
+      0.3662
+     ],
+     "rasio_terhadap_plafon": -0.043,
+     "rho_sd_keparahan": {
+      "T": 0.0454,
+      "ci95": [
+       -0.2224,
+       0.3008
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2237,
+      "ci95": [
+       0.0601,
+       0.361
+      ]
+     }
+    }
+   },
+   "gabung": {
+    "utama": {
+     "rho_sd_galat": {
+      "T": -0.054,
+      "ci95": [
+       -0.1461,
+       0.0381
+      ]
+     },
+     "plafon": 0.3358,
+     "plafon_p2_5_p97_5": [
+      0.2673,
+      0.3977
+     ],
+     "rasio_terhadap_plafon": -0.161,
+     "rho_sd_keparahan": {
+      "T": -0.4464,
+      "ci95": [
+       -0.5427,
+       -0.328
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2407,
+      "ci95": [
+       0.1343,
+       0.338
+      ]
+     }
+    },
+    "atas": {
+     "rho_sd_galat": {
+      "T": 0.0538,
+      "ci95": [
+       -0.0444,
+       0.1484
+      ]
+     },
+     "plafon": 0.2786,
+     "plafon_p2_5_p97_5": [
+      0.2123,
+      0.3478
+     ],
+     "rasio_terhadap_plafon": 0.193,
+     "rho_sd_keparahan": {
+      "T": 0.1174,
+      "ci95": [
+       -0.0104,
+       0.2475
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2501,
+      "ci95": [
+       0.138,
+       0.3582
+      ]
+     }
+    },
+    "bawah": {
+     "rho_sd_galat": {
+      "T": 0.168,
+      "ci95": [
+       0.0624,
+       0.2659
+      ]
+     },
+     "plafon": 0.2924,
+     "plafon_p2_5_p97_5": [
+      0.2265,
+      0.3567
+     ],
+     "rasio_terhadap_plafon": 0.575,
+     "rho_sd_keparahan": {
+      "T": 0.1084,
+      "ci95": [
+       -0.049,
+       0.2595
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.1667,
+      "ci95": [
+       0.032,
+       0.2891
+      ]
+     }
+    },
+    "tiga": {
+     "rho_sd_galat": {
+      "T": 0.0707,
+      "ci95": [
+       -0.0352,
+       0.1715
+      ]
+     },
+     "plafon": 0.2622,
+     "plafon_p2_5_p97_5": [
+      0.1955,
+      0.3291
+     ],
+     "rasio_terhadap_plafon": 0.27,
+     "rho_sd_keparahan": {
+      "T": 0.0016,
+      "ci95": [
+       -0.1357,
+       0.1469
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3079,
+      "ci95": [
+       0.1998,
+       0.4086
+      ]
+     }
+    },
+    "per_cabang_eksploratif": {
+     "C": {
+      "n_rerata": 19.2,
+      "utama": -0.1822,
+      "atas": -0.0756,
+      "bawah": 0.0886
+     },
+     "S": {
+      "n_rerata": 130.8,
+      "utama": -0.0412,
+      "atas": 0.0599,
+      "bawah": 0.1675
+     }
+    }
+   }
+  },
+  "p-resnet": {
+   "uji": {
+    "utama": {
+     "rho_sd_galat": {
+      "T": -0.2162,
+      "ci95": [
+       -0.3761,
+       -0.0243
+      ]
+     },
+     "plafon": 0.3307,
+     "plafon_p2_5_p97_5": [
+      0.2189,
+      0.437
+     ],
+     "rasio_terhadap_plafon": -0.654,
+     "rho_sd_keparahan": {
+      "T": -0.6495,
+      "ci95": [
+       -0.784,
+       -0.4561
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2192,
+      "ci95": [
+       0.0191,
+       0.394
+      ]
+     }
+    },
+    "atas": {
+     "rho_sd_galat": {
+      "T": 0.1292,
+      "ci95": [
+       -0.0638,
+       0.3089
+      ]
+     },
+     "plafon": 0.286,
+     "plafon_p2_5_p97_5": [
+      0.1682,
+      0.4002
+     ],
+     "rasio_terhadap_plafon": 0.452,
+     "rho_sd_keparahan": {
+      "T": 0.1408,
+      "ci95": [
+       -0.1103,
+       0.383
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2159,
+      "ci95": [
+       0.0,
+       0.389
+      ]
+     }
+    },
+    "bawah": {
+     "rho_sd_galat": {
+      "T": 0.2769,
+      "ci95": [
+       0.0976,
+       0.418
+      ]
+     },
+     "plafon": 0.2799,
+     "plafon_p2_5_p97_5": [
+      0.1597,
+      0.3877
+     ],
+     "rasio_terhadap_plafon": 0.989,
+     "rho_sd_keparahan": {
+      "T": 0.4698,
+      "ci95": [
+       0.2618,
+       0.6337
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.334,
+      "ci95": [
+       0.0908,
+       0.5237
+      ]
+     }
+    },
+    "tiga": {
+     "rho_sd_galat": {
+      "T": 0.0366,
+      "ci95": [
+       -0.1346,
+       0.1968
+      ]
+     },
+     "plafon": 0.2089,
+     "plafon_p2_5_p97_5": [
+      0.0919,
+      0.326
+     ],
+     "rasio_terhadap_plafon": 0.175,
+     "rho_sd_keparahan": {
+      "T": 0.1864,
+      "ci95": [
+       -0.0702,
+       0.4217
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3598,
+      "ci95": [
+       0.1496,
+       0.5274
+      ]
+     }
+    }
+   },
+   "gabung": {
+    "utama": {
+     "rho_sd_galat": {
+      "T": -0.1857,
+      "ci95": [
+       -0.2803,
+       -0.0907
+      ]
+     },
+     "plafon": 0.3086,
+     "plafon_p2_5_p97_5": [
+      0.2422,
+      0.372
+     ],
+     "rasio_terhadap_plafon": -0.602,
+     "rho_sd_keparahan": {
+      "T": -0.6052,
+      "ci95": [
+       -0.6936,
+       -0.4857
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2785,
+      "ci95": [
+       0.1721,
+       0.3776
+      ]
+     }
+    },
+    "atas": {
+     "rho_sd_galat": {
+      "T": 0.1419,
+      "ci95": [
+       0.0283,
+       0.2453
+      ]
+     },
+     "plafon": 0.2827,
+     "plafon_p2_5_p97_5": [
+      0.2165,
+      0.3494
+     ],
+     "rasio_terhadap_plafon": 0.502,
+     "rho_sd_keparahan": {
+      "T": 0.2481,
+      "ci95": [
+       0.1041,
+       0.3845
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3289,
+      "ci95": [
+       0.2212,
+       0.4267
+      ]
+     }
+    },
+    "bawah": {
+     "rho_sd_galat": {
+      "T": 0.2612,
+      "ci95": [
+       0.1695,
+       0.3527
+      ]
+     },
+     "plafon": 0.2846,
+     "plafon_p2_5_p97_5": [
+      0.2162,
+      0.3505
+     ],
+     "rasio_terhadap_plafon": 0.918,
+     "rho_sd_keparahan": {
+      "T": 0.387,
+      "ci95": [
+       0.2464,
+       0.5116
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2455,
+      "ci95": [
+       0.1049,
+       0.3651
+      ]
+     }
+    },
+    "tiga": {
+     "rho_sd_galat": {
+      "T": 0.0858,
+      "ci95": [
+       -0.0222,
+       0.1935
+      ]
+     },
+     "plafon": 0.2174,
+     "plafon_p2_5_p97_5": [
+      0.1482,
+      0.2836
+     ],
+     "rasio_terhadap_plafon": 0.395,
+     "rho_sd_keparahan": {
+      "T": 0.2336,
+      "ci95": [
+       0.093,
+       0.37
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3844,
+      "ci95": [
+       0.2795,
+       0.4782
+      ]
+     }
+    },
+    "per_cabang_eksploratif": {
+     "C": {
+      "n_rerata": 23.0,
+      "utama": -0.1413,
+      "atas": 0.2668,
+      "bawah": 0.1126
+     },
+     "S": {
+      "n_rerata": 127.0,
+      "utama": -0.1973,
+      "atas": 0.1225,
+      "bawah": 0.2904
+     }
+    }
+   }
+  },
+  "m-dropout": {
+   "uji": {
+    "utama": {
+     "rho_sd_galat": {
+      "T": -0.0341,
+      "ci95": [
+       -0.2095,
+       0.1627
+      ]
+     },
+     "plafon": 0.2311,
+     "plafon_p2_5_p97_5": [
+      0.1118,
+      0.3475
+     ],
+     "rasio_terhadap_plafon": -0.148,
+     "rho_sd_keparahan": {
+      "T": -0.0748,
+      "ci95": [
+       -0.3015,
+       0.1746
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2055,
+      "ci95": [
+       0.0094,
+       0.4013
+      ]
+     }
+    },
+    "atas": {
+     "rho_sd_galat": {
+      "T": -0.0573,
+      "ci95": [
+       -0.2054,
+       0.1092
+      ]
+     },
+     "plafon": 0.2583,
+     "plafon_p2_5_p97_5": [
+      0.142,
+      0.373
+     ],
+     "rasio_terhadap_plafon": -0.222,
+     "rho_sd_keparahan": {
+      "T": 0.0649,
+      "ci95": [
+       -0.156,
+       0.2746
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.1683,
+      "ci95": [
+       -0.0321,
+       0.3438
+      ]
+     }
+    },
+    "bawah": {
+     "rho_sd_galat": {
+      "T": 0.172,
+      "ci95": [
+       -0.0221,
+       0.3552
+      ]
+     },
+     "plafon": 0.2932,
+     "plafon_p2_5_p97_5": [
+      0.1723,
+      0.4053
+     ],
+     "rasio_terhadap_plafon": 0.587,
+     "rho_sd_keparahan": {
+      "T": 0.0206,
+      "ci95": [
+       -0.2265,
+       0.2623
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.1386,
+      "ci95": [
+       -0.1084,
+       0.3651
+      ]
+     }
+    },
+    "tiga": {
+     "rho_sd_galat": {
+      "T": 0.0377,
+      "ci95": [
+       -0.1494,
+       0.2301
+      ]
+     },
+     "plafon": 0.2344,
+     "plafon_p2_5_p97_5": [
+      0.1159,
+      0.3489
+     ],
+     "rasio_terhadap_plafon": 0.161,
+     "rho_sd_keparahan": {
+      "T": 0.1195,
+      "ci95": [
+       -0.0917,
+       0.3152
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.2248,
+      "ci95": [
+       0.0008,
+       0.4284
+      ]
+     }
+    }
+   },
+   "gabung": {
+    "utama": {
+     "rho_sd_galat": {
+      "T": -0.0184,
+      "ci95": [
+       -0.1288,
+       0.0828
+      ]
+     },
+     "plafon": 0.2033,
+     "plafon_p2_5_p97_5": [
+      0.1358,
+      0.2703
+     ],
+     "rasio_terhadap_plafon": -0.091,
+     "rho_sd_keparahan": {
+      "T": -0.1198,
+      "ci95": [
+       -0.2391,
+       0.0075
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3006,
+      "ci95": [
+       0.1847,
+       0.4027
+      ]
+     }
+    },
+    "atas": {
+     "rho_sd_galat": {
+      "T": 0.051,
+      "ci95": [
+       -0.0583,
+       0.1629
+      ]
+     },
+     "plafon": 0.2811,
+     "plafon_p2_5_p97_5": [
+      0.2159,
+      0.3481
+     ],
+     "rasio_terhadap_plafon": 0.181,
+     "rho_sd_keparahan": {
+      "T": 0.1457,
+      "ci95": [
+       0.0222,
+       0.2749
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3085,
+      "ci95": [
+       0.1839,
+       0.4204
+      ]
+     }
+    },
+    "bawah": {
+     "rho_sd_galat": {
+      "T": 0.1807,
+      "ci95": [
+       0.0697,
+       0.2819
+      ]
+     },
+     "plafon": 0.2918,
+     "plafon_p2_5_p97_5": [
+      0.2249,
+      0.3567
+     ],
+     "rasio_terhadap_plafon": 0.619,
+     "rho_sd_keparahan": {
+      "T": 0.0079,
+      "ci95": [
+       -0.1461,
+       0.158
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.235,
+      "ci95": [
+       0.0858,
+       0.3673
+      ]
+     }
+    },
+    "tiga": {
+     "rho_sd_galat": {
+      "T": 0.1071,
+      "ci95": [
+       -0.011,
+       0.2148
+      ]
+     },
+     "plafon": 0.2374,
+     "plafon_p2_5_p97_5": [
+      0.1711,
+      0.3039
+     ],
+     "rasio_terhadap_plafon": 0.451,
+     "rho_sd_keparahan": {
+      "T": 0.1355,
+      "ci95": [
+       0.0096,
+       0.2602
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3827,
+      "ci95": [
+       0.2582,
+       0.4936
+      ]
+     }
+    },
+    "per_cabang_eksploratif": {
+     "C": {
+      "n_rerata": 21.0,
+      "utama": -0.2705,
+      "atas": 0.1303,
+      "bawah": 0.0733
+     },
+     "S": {
+      "n_rerata": 129.0,
+      "utama": 0.0172,
+      "atas": 0.0383,
+      "bawah": 0.1958
+     }
+    }
+   }
+  },
+  "m-ensemble": {
+   "uji": {
+    "utama": {
+     "rho_sd_galat": {
+      "T": -0.219,
+      "ci95": [
+       -0.4888,
+       0.0735
+      ]
+     },
+     "plafon": 0.2739,
+     "plafon_p2_5_p97_5": [
+      0.1566,
+      0.3887
+     ],
+     "rasio_terhadap_plafon": -0.799,
+     "rho_sd_keparahan": {
+      "T": -0.6047,
+      "ci95": [
+       -0.7604,
+       -0.3885
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.5225,
+      "ci95": [
+       0.2574,
+       0.7334
+      ]
+     }
+    },
+    "atas": {
+     "rho_sd_galat": {
+      "T": -0.1471,
+      "ci95": [
+       -0.4144,
+       0.1536
+      ]
+     },
+     "plafon": 0.2063,
+     "plafon_p2_5_p97_5": [
+      0.0784,
+      0.3253
+     ],
+     "rasio_terhadap_plafon": -0.713,
+     "rho_sd_keparahan": {
+      "T": 0.027,
+      "ci95": [
+       -0.233,
+       0.2919
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.0991,
+      "ci95": [
+       -0.1918,
+       0.3636
+      ]
+     }
+    },
+    "bawah": {
+     "rho_sd_galat": {
+      "T": 0.0138,
+      "ci95": [
+       -0.2705,
+       0.2796
+      ]
+     },
+     "plafon": 0.235,
+     "plafon_p2_5_p97_5": [
+      0.1183,
+      0.3509
+     ],
+     "rasio_terhadap_plafon": 0.059,
+     "rho_sd_keparahan": {
+      "T": 0.1029,
+      "ci95": [
+       -0.1873,
+       0.3704
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3423,
+      "ci95": [
+       0.034,
+       0.6091
+      ]
+     }
+    },
+    "tiga": {
+     "rho_sd_galat": {
+      "T": -0.1802,
+      "ci95": [
+       -0.4219,
+       0.0816
+      ]
+     },
+     "plafon": 0.1832,
+     "plafon_p2_5_p97_5": [
+      0.0628,
+      0.3024
+     ],
+     "rasio_terhadap_plafon": -0.984,
+     "rho_sd_keparahan": {
+      "T": 0.0423,
+      "ci95": [
+       -0.2636,
+       0.3264
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.4105,
+      "ci95": [
+       0.1013,
+       0.6475
+      ]
+     }
+    }
+   },
+   "gabung": {
+    "utama": {
+     "rho_sd_galat": {
+      "T": -0.2522,
+      "ci95": [
+       -0.3907,
+       -0.0986
+      ]
+     },
+     "plafon": 0.2535,
+     "plafon_p2_5_p97_5": [
+      0.1852,
+      0.323
+     ],
+     "rasio_terhadap_plafon": -0.995,
+     "rho_sd_keparahan": {
+      "T": -0.6318,
+      "ci95": [
+       -0.7178,
+       -0.5165
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.4622,
+      "ci95": [
+       0.3218,
+       0.5842
+      ]
+     }
+    },
+    "atas": {
+     "rho_sd_galat": {
+      "T": -0.0939,
+      "ci95": [
+       -0.2465,
+       0.0687
+      ]
+     },
+     "plafon": 0.2009,
+     "plafon_p2_5_p97_5": [
+      0.1307,
+      0.2664
+     ],
+     "rasio_terhadap_plafon": -0.467,
+     "rho_sd_keparahan": {
+      "T": 0.0496,
+      "ci95": [
+       -0.11,
+       0.2115
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3283,
+      "ci95": [
+       0.171,
+       0.4721
+      ]
+     }
+    },
+    "bawah": {
+     "rho_sd_galat": {
+      "T": 0.0143,
+      "ci95": [
+       -0.1457,
+       0.1785
+      ]
+     },
+     "plafon": 0.2236,
+     "plafon_p2_5_p97_5": [
+      0.1541,
+      0.2941
+     ],
+     "rasio_terhadap_plafon": 0.064,
+     "rho_sd_keparahan": {
+      "T": 0.0089,
+      "ci95": [
+       -0.1584,
+       0.1771
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.3629,
+      "ci95": [
+       0.1919,
+       0.517
+      ]
+     }
+    },
+    "tiga": {
+     "rho_sd_galat": {
+      "T": -0.1538,
+      "ci95": [
+       -0.2957,
+       -0.0026
+      ]
+     },
+     "plafon": 0.1819,
+     "plafon_p2_5_p97_5": [
+      0.1124,
+      0.2509
+     ],
+     "rasio_terhadap_plafon": -0.846,
+     "rho_sd_keparahan": {
+      "T": -0.0412,
+      "ci95": [
+       -0.1847,
+       0.1061
+      ]
+     },
+     "rho_galat_keparahan": {
+      "T": 0.4692,
+      "ci95": [
+       0.3296,
+       0.5942
+      ]
+     }
+    },
+    "per_cabang_eksploratif": {
+     "C": {
+      "n_rerata": 27.0,
+      "utama": -0.2772,
+      "atas": -0.1081,
+      "bawah": -0.0239
+     },
+     "S": {
+      "n_rerata": 123.0,
+      "utama": -0.2574,
+      "atas": -0.0557,
+      "bawah": 0.0333
+     }
+    }
+   }
+  }
+ }
+}

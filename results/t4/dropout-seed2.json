@@ -1,0 +1,23 @@
+{
+  "seed": 2,
+  "anotasi": "asli",
+  "galat_landmark_px": 68.52767344174453,
+  "smape": 19.518818475109928,
+  "epoch_terbaik": 33,
+  "pemanasan": 30,
+  "rugi_validasi_terbaik": 0.0018113562061140935,
+  "detik": 195.15928580006585,
+  "parameter": {
+    "backbone": 927008,
+    "leher": 73984,
+    "kepala": 417928,
+    "total": 1418920
+  },
+  "gagal": [],
+  "mae_utama": 7.867525627956052,
+  "mae_atas": 8.081162067742596,
+  "mae_bawah": 7.875642287883501,
+  "mae_gabungan": 7.941443327860716,
+  "dropout": 0.2,
+  "rugi": "mse"
+}

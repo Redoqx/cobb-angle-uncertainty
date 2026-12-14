@@ -1,0 +1,54 @@
+{
+  "mesin": {
+    "prosesor": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+    "sistem": "Windows-10-10.0.26200-SP0",
+    "torch": "2.11.0+cu128"
+  },
+  "masukan": [
+    1,
+    1,
+    1024,
+    384
+  ],
+  "heteroskedastik": false,
+  "parameter": {
+    "backbone": 927008,
+    "leher": 73984,
+    "kepala": 417928,
+    "total": 1418920
+  },
+  "flops": 911605760,
+  "gflops": 0.91160576,
+  "konvensi": "1 MAC = 2 FLOPs (torch.utils.flop_counter)",
+  "latensi_jaringan": [
+    {
+      "utas": 1,
+      "rerata_ms": 18.773458022624254,
+      "sd_ms": 0.9870705022327562,
+      "median_ms": 18.683400005102158,
+      "p95_ms": 20.668819919228554,
+      "ulangan": 100
+    },
+    {
+      "utas": 4,
+      "rerata_ms": 10.979528981260955,
+      "sd_ms": 1.4125418347911454,
+      "median_ms": 10.456900112330914,
+      "p95_ms": 13.794705225154757,
+      "ulangan": 100
+    }
+  ],
+  "latensi_praproses": {
+    "rerata_ms": 4.93567599914968,
+    "citra": "2000 x 750",
+    "clahe_clip": 2.0,
+    "clahe_petak": [
+      8,
+      8
+    ]
+  },
+  "latensi_perambatan": {
+    "cuplikan": 1000,
+    "rerata_ms": 13.139364984817803
+  }
+}

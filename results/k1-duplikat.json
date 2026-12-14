@@ -1,0 +1,228 @@
+{
+ "ambang": 30,
+ "n_pasang": 115440,
+ "antar_kelompok": [
+  [
+   "sunhl-1th-22-Nov-2016-153 B AP.jpg",
+   "sunhl-1th-26-Jul-2016-78 B AP.jpg",
+   598
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-5 A AP.jpg",
+   "sunhl-1th-20-Jul-2016-coronal8.jpg",
+   560
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-coronal12.jpg",
+   "sunhl-1th-25-Jul-2016-48 A AP.jpg",
+   549
+  ],
+  [
+   "sunhl-1th-26-Jul-2016-79 C AP.jpg",
+   "sunhl-1th-29-Dec-2016-157 A AP.jpg",
+   528
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-1 A AP.jpg",
+   "sunhl-1th-20-Jul-2016-coronal4.jpg",
+   527
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-coronal9.jpg",
+   "sunhl-1th-24-Jul-2016-35 D AP.jpg",
+   489
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 A AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 A AP.jpg",
+   484
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 C AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 C AP.jpg",
+   453
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 B AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 B AP.jpg",
+   441
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 D AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 D AP.jpg",
+   418
+  ],
+  [
+   "sunhl-1th-22-Nov-2016-153 A AP.jpg",
+   "sunhl-1th-26-Jul-2016-78 A AP.jpg",
+   414
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-16 C AP.jpg",
+   "sunhl-1th-20-Jul-2016-coronal15.jpg",
+   412
+  ],
+  [
+   "sunhl-1th-22-Nov-2016-141 D AP.jpg",
+   "sunhl-1th-26-Jul-2016-77 D AP.jpg",
+   409
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-coronal11.jpg",
+   "sunhl-1th-25-Jul-2016-63 C AP.jpg",
+   404
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-12 A AP.jpg",
+   "sunhl-1th-26-Jul-2016-85 A AP.jpg",
+   398
+  ],
+  [
+   "sunhl-1th-22-Nov-2016-141 B AP.jpg",
+   "sunhl-1th-26-Jul-2016-77 C AP.jpg",
+   382
+  ],
+  [
+   "sunhl-1th-22-Nov-2016-141 A AP.jpg",
+   "sunhl-1th-26-Jul-2016-77 A AP.jpg",
+   311
+  ],
+  [
+   "sunhl-1th-05-Jan-2017-167 A AP.jpg",
+   "sunhl-1th-26-Jul-2016-82 A AP.jpg",
+   235
+  ],
+  [
+   "sunhl-1th-26-Jul-2016-80 A AP.jpg",
+   "sunhl-1th-30-Dec-2016-159 A AP2.jpg",
+   186
+  ],
+  [
+   "sunhl-1th-22-Nov-2016-153 A AP.jpg",
+   "sunhl-1th-26-Jul-2016-78 B AP.jpg",
+   74
+  ],
+  [
+   "sunhl-1th-22-Nov-2016-153 B AP.jpg",
+   "sunhl-1th-26-Jul-2016-78 A AP.jpg",
+   72
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 C AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 B AP.jpg",
+   68
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-249 B AP.jpg",
+   "sunhl-1th-10-Jan-2017-250 C AP.jpg",
+   56
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 B AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 C AP.jpg",
+   43
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-coronal9.jpg",
+   "sunhl-1th-24-Jul-2016-35 E AP.jpg",
+   43
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-249 A AP.jpg",
+   "sunhl-1th-10-Jan-2017-250 E AP.jpg",
+   33
+  ],
+  [
+   "sunhl-1th-26-Jul-2016-79 B AP.jpg",
+   "sunhl-1th-29-Dec-2016-157 A AP.jpg",
+   31
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-coronal9.jpg",
+   "sunhl-1th-24-Jul-2016-35 C AP.jpg",
+   29
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 D AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 B AP.jpg",
+   27
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 B AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 D AP.jpg",
+   26
+  ],
+  [
+   "sunhl-1th-26-Jul-2016-79 A AP.jpg",
+   "sunhl-1th-30-Dec-2016-158 A AP.jpg",
+   23
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 A AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 B AP.jpg",
+   20
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-coronal11.jpg",
+   "sunhl-1th-25-Jul-2016-63 B AP.jpg",
+   20
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-coronal9.jpg",
+   "sunhl-1th-24-Jul-2016-35 A AP.jpg",
+   19
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 B AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 A AP.jpg",
+   18
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 C AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 D AP.jpg",
+   18
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-249 A AP.jpg",
+   "sunhl-1th-10-Jan-2017-250 C AP.jpg",
+   17
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-16 A AP.jpg",
+   "sunhl-1th-20-Jul-2016-coronal15.jpg",
+   15
+  ],
+  [
+   "sunhl-1th-22-Nov-2016-141 B AP.jpg",
+   "sunhl-1th-26-Jul-2016-77 D AP.jpg",
+   15
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-221 B AP.jpg",
+   "sunhl-1th-11-Jan-2017-255 A AP.jpg",
+   14
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 D AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 C AP.jpg",
+   14
+  ],
+  [
+   "sunhl-1th-10-Jan-2017-238 A AP.jpg",
+   "sunhl-1th-10-Jan-2017-239 D AP.jpg",
+   13
+  ],
+  [
+   "sunhl-1th-20-Jul-2016-coronal9.jpg",
+   "sunhl-1th-24-Jul-2016-35 B AP.jpg",
+   13
+  ],
+  [
+   "sunhl-1th-26-Jul-2016-80 A AP.jpg",
+   "sunhl-1th-30-Dec-2016-159 C AP.jpg",
+   13
+  ]
+ ],
+ "dalam_kelompok_ge_ambang": 70,
+ "pasang_dalam_kelompok": 670
+}
